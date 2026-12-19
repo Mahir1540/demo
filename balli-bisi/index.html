@@ -4,434 +4,359 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Balli Bisi — Cake Boutique · Bakı daxili çatdırılma | Bakı</title>
+<title>Balli Bisi tortları</title>
+<meta name="claude:search" content="Balli Bisi şirniyyat evinin demo saytı: tort konstruktoru, qiymət kalkulyatoru, menyu, Yeni il sifarişi və korporativ sifariş forması. Sifarişlər WhatsApp-a göndərilir. Moruq rəngli, şəkilli, premium şirniyyat butiki üslubunda.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#fff8f1;--ink:#3b2a22;--muted:#7a6558;--line:#f0e2d6;--rose:#e8a0a8;--rose-d:#c96f7b;--honey:#e9b44c}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2}
-.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-.demo-badge{position:fixed;left:12px;bottom:12px;z-index:60;background:rgba(59,42,34,.85);color:#fff;font-size:12px;padding:6px 10px;border-radius:999px}
-nav{position:sticky;top:0;z-index:50;background:rgba(255,248,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:"Playfair Display",serif;font-size:24px;font-weight:700;color:var(--rose-d);text-decoration:none}.logo span{color:var(--honey)}
-.btn{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-weight:600;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;font:600 15px Inter,sans-serif;text-decoration:none}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
-.hero{padding:56px 0 40px}.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--rose-d);font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px;margin-bottom:16px}
-.hero h1{font-size:clamp(34px,5vw,54px);margin-bottom:16px}.hero h1 em{font-style:normal;color:var(--rose-d)}
-.hero p{font-size:18px;color:var(--muted);max-width:500px;margin-bottom:26px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap;font-size:14px;color:var(--muted)}.facts b{display:block;font-size:18px;color:var(--ink)}
-.hero-img{border-radius:28px;overflow:hidden;aspect-ratio:1;box-shadow:0 24px 60px rgba(59,42,34,.15)}.hero-img img{width:100%;height:100%;object-fit:cover}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-img{max-width:440px}}
-#menyu{padding:40px 0 70px}
-.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}.head h2{font-size:clamp(28px,4vw,40px)}
+:root{color-scheme:light;--berry:#6d1a36;--berry2:#8e2448;--blush:#f7dfe3;--blush2:#fbeef0;--honey:#f0b23a;--ink:#2a1018;--muted:#7b5a63;--line:#ecd3d8;--white:#fff}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--white);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;font-weight:700}
+h2{font-size:clamp(32px,4.4vw,48px)}
+a{color:inherit}
+button,input,select,textarea{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--honey);outline-offset:2px}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--muted);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:0;cursor:pointer;font-weight:700;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.wa{background:#1fae54;color:#fff}.btn.wa:hover{background:#178f45}
+.btn.honey{background:var(--honey);color:var(--ink)}
+.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn svg{width:20px;height:20px;fill:currentColor}
+
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:rgba(109,26,54,.96);backdrop-filter:blur(10px);color:#fff}
+nav .in{display:flex;align-items:center;gap:20px;height:68px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font:700 26px Fraunces,serif;text-decoration:none;letter-spacing:-.01em}.logo b{color:var(--honey);font-weight:700}
+.links{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
+.lang{display:flex;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;padding:6px 10px;font-size:13px;font-weight:700;cursor:pointer;min-height:34px}
+.lang button.on{background:#fff;color:var(--berry)}
+nav .btn{min-height:42px;padding:0 18px}
+@media(max-width:900px){.links{display:none}.lang{margin-left:auto}}
+@media(max-width:480px){nav .btn span{display:none}nav .btn{padding:0 12px}}
+
+/* hero */
+.hero{background:var(--berry);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:min(86vh,780px)}
+.hero .txt{padding:clamp(40px,6vw,88px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero h1{font-size:clamp(40px,5.6vw,72px)}
+.hero p{font-size:19px;color:#f3cfd8;max-width:46ch}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:12px;color:#f3cfd8;font-size:14px}
+.stats b{display:block;font:700 28px Fraunces,serif;color:#fff}
+.hero .pic{position:relative;overflow:hidden;background:var(--blush)}
+.hero .pic img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:24px;bottom:24px;background:#fff;color:var(--ink);border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px rgba(42,16,24,.25);max-width:260px}
+.badge small{display:block;color:var(--muted);font-size:13px}.badge b{font:700 20px Fraunces,serif}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .pic{aspect-ratio:4/3;order:-1}}
+
+/* new year */
+.ny{background:var(--honey);color:var(--ink)}
+.ny .in{display:flex;align-items:center;gap:28px;flex-wrap:wrap;justify-content:space-between}
+.ny h2{font-size:clamp(28px,3.6vw,40px)}
+.ny p{max-width:52ch}
+.count{display:flex;gap:10px}
+.count div{background:var(--ink);color:#fff;border-radius:16px;padding:12px 16px;text-align:center;min-width:78px}
+.count b{display:block;font:700 34px Fraunces,serif;line-height:1}.count small{font-size:13px;opacity:.8}
+
+/* builder */
+.builder{background:var(--blush2)}
+.bgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:28px;margin-top:34px;align-items:start}
+@media(max-width:900px){.bgrid{grid-template-columns:1fr}}
+.step{background:#fff;border-radius:22px;padding:24px;margin-bottom:18px;border:1px solid var(--line)}
+.step h3{font-size:22px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.step h3 i{font-style:normal;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--berry);color:#fff;font:700 15px Manrope,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px 14px;cursor:pointer;min-height:44px;font-weight:600;color:var(--ink);text-align:left}
+.chip small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.chip.on{border-color:var(--berry);background:var(--berry);color:#fff}.chip.on small{color:#f3cfd8}
+.chip:disabled{opacity:.4;cursor:not-allowed}
+.flav{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+.flav button{border:2px solid transparent;background:var(--blush2);border-radius:16px;overflow:hidden;cursor:pointer;padding:0;text-align:left;color:var(--ink)}
+.flav img{aspect-ratio:1;object-fit:cover;width:100%}
+.flav span{display:block;padding:8px 10px;font-weight:700;font-size:14px}
+.flav button.on{border-color:var(--berry);box-shadow:0 8px 20px rgba(109,26,54,.2)}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+input,select,textarea{width:100%;min-height:48px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+.drop{display:flex;align-items:center;gap:14px;border:2px dashed var(--line);border-radius:16px;padding:14px;cursor:pointer}
+.drop img{width:64px;height:64px;object-fit:cover;border-radius:12px}
+.drop input{display:none}
+.sum{position:sticky;top:88px;background:var(--berry);color:#fff;border-radius:24px;padding:26px;overflow:hidden}
+.sum img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;margin-bottom:18px}
+.sum h3{font-size:26px;margin-bottom:12px}
+.sum ul{list-style:none;display:grid;gap:8px;margin-bottom:18px;font-size:15px}
+.sum li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.15);padding-bottom:8px;color:#f3cfd8}
+.sum li b{color:#fff;text-align:right}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.total b{font:700 40px Fraunces,serif;color:var(--honey)}
+.sum .btn{width:100%}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.sum .note{color:#e9b9c6}
+
+/* menu */
+.mhead{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:26px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap}
-.tab{border:1px solid var(--line);background:#fff;padding:9px 16px;border-radius:999px;font:500 14px Inter,sans-serif;cursor:pointer;color:var(--ink)}
-.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(59,42,34,.08)}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#f6eee6}
-.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h3{font-size:17px}.card p{font-size:13.5px;color:var(--muted);flex:1}
-.card .row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}.card .row b{font-size:18px}
-.buy{background:var(--rose-d);color:#fff;border:0;border-radius:999px;padding:8px 14px;font:600 13px Inter,sans-serif;cursor:pointer}
-.info{background:#fff;border-top:1px solid var(--line);padding:56px 0}
-.info .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.box{background:var(--cream);border-radius:16px;padding:20px}.box small{display:block;color:var(--muted)}.box b{font-size:17px}
-footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
-.wa-float svg{width:30px;height:30px;fill:#fff}
+.tab{border:0;background:var(--blush2);color:var(--ink);padding:0 18px;min-height:44px;border-radius:999px;font-weight:700;cursor:pointer}
+.tab.on{background:var(--berry);color:#fff}
+.search{max-width:280px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.card{border-radius:22px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(42,16,24,.1)}
+.card img{aspect-ratio:1;object-fit:cover;width:100%;background:var(--blush)}
+.card .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:19px}
+.card p{font-size:14px;color:var(--muted);flex:1}
+.card .r{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.card .r b{font:700 22px Fraunces,serif;color:var(--berry)}
+.add{border:0;background:var(--berry);color:#fff;border-radius:999px;min-height:42px;padding:0 16px;font-weight:700;cursor:pointer}
+.empty{grid-column:1/-1;color:var(--muted)}
+
+/* corporate + delivery */
+.corp{background:var(--ink);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+.corp .lead{color:#d9b7c0}
+.corp ul{list-style:none;display:grid;gap:12px;margin-top:22px}
+.corp li{display:flex;gap:12px;align-items:flex-start}
+.corp li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--honey);margin-top:9px}
+.form{background:#fff;color:var(--ink);border-radius:24px;padding:26px;display:grid;gap:14px}
+.deliv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:860px){.deliv{grid-template-columns:1fr}}
+.dres{background:var(--blush2);border-radius:22px;padding:24px}
+.dres b{font:700 44px Fraunces,serif;color:var(--berry);display:block}
+
+/* remind */
+.remind{background:var(--blush)}
+.remind .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+@media(max-width:860px){.remind .in{grid-template-columns:1fr}}
+.soon{display:inline-block;background:var(--berry);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+
+/* branches */
+.br{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.br div{border:1px solid var(--line);border-radius:20px;padding:22px}
+.br small{display:block;color:var(--muted);font-weight:600}
+.br b{font:700 20px Fraunces,serif;display:block;margin:6px 0}
+
+footer{background:var(--berry);color:#f3cfd8;padding:36px max(5vw,16px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+footer .logo{color:#fff;font-size:22px}
+.demo{position:fixed;left:12px;bottom:12px;z-index:40;background:rgba(42,16,24,.85);color:#fff;font-size:12px;padding:6px 10px;border-radius:999px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.fab svg{width:30px;height:30px;fill:#fff}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;z-index:50;transition:transform .3s}
+.toast.show{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="demo-badge">Demo nümunə</div>
-<nav><div class="wrap"><a href="#" class="logo">Balli<span>Bisi</span></a>
-<button class="btn" data-wa="Salam! Sifariş vermək istəyirəm.">WhatsApp</button></div></nav>
-<header class="hero"><div class="wrap"><div>
-<span class="eyebrow">Cake Boutique · Bakı daxili çatdırılma</span>
-<h1>Hər bayram üçün <em>öz tortunuz</em></h1><p>Tortlar, əl işi şokoladlar və quru meyvə dəstləri. Seçin, bir kliklə WhatsApp-dan sifariş edin.</p>
-<div class="actions"><a class="btn" href="#menyu">Menyuya bax</a><button class="btn ghost" data-wa="Salam! Xüsusi tort sifariş etmək istəyirəm.">Xüsusi sifariş</button></div>
-<div class="facts"><div><b>08:15–22:00</b>hər gün</div><div><b>71 məhsul</b>qiymətləri ilə</div><div><b>WhatsApp</b>bir kliklə sifariş</div></div>
-</div><div class="hero-img"><img src="img/63ff38b7706bdcedb4ee6309.jpg" alt="Parlament Tort 12 Nəfərlik"></div></div></header>
-<section id="menyu"><div class="wrap">
-<div class="head"><h2>Menyu</h2><div class="tabs"><button class="tab on" data-cat="Tortlar">Tortlar</button><button class="tab" data-cat="Şokolad">Şokolad</button><button class="tab" data-cat="Quru meyvə">Quru meyvə</button><button class="tab" data-cat="Digər">Digər</button></div></div>
-<div class="grid" id="grid">
-<article class="card" data-cat="Şokolad">
-  <img src="img/63e67f64f343db22d86370d4.jpg" alt="Küncütlü Şokoladlı Alma Qurusu (170 q)" loading="lazy">
-  <div class="body"><h3>Küncütlü Şokoladlı Alma Qurusu (170 q)</h3><p>Alma qurusu, küncüt və südlü şokolad</p>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Küncütlü Şokoladlı Alma Qurusu (170 q) (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/63e67f64f343db22d86370d5.jpg" alt="Medalyon Tünd Şokoladlı (170 q)" loading="lazy">
-  <div class="body"><h3>Medalyon Tünd Şokoladlı (170 q)</h3><p>Püstə, badam, kişmiş, fındıq və tünd şokolad</p>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Medalyon Tünd Şokoladlı (170 q) (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/63e67f64f343db22d86370ee.jpg" alt="Medalyon Südlü Şokoladlı (170 q)" loading="lazy">
-  <div class="body"><h3>Medalyon Südlü Şokoladlı (170 q)</h3><p>Püstə, badam, kişmiş, fındıq və südlü şokolad</p>
-  <div class="row"><b>25 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Medalyon Südlü Şokoladlı (170 q) (25 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/63ff38b7706bdcedb4ee6309.jpg" alt="Parlament Tort 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Parlament Tort 12 Nəfərlik</h3><p>Tortun diametri - 20sm, hündürlüyü -7sm</p>
-  <div class="row"><b>59 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Parlament Tort 12 Nəfərlik (59 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/63ff391ed3bfc64d4bc5b0ea.jpg" alt="Karamelli 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Karamelli 12 Nəfərlik</h3><p>Tortun diametri - 20sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>61 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Karamelli 12 Nəfərlik (61 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/63ff392a4321901ada88fd59.jpg" alt="Sebastian 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Sebastian 12 Nəfərlik</h3><p>Çizkeykin diametri -20sm, hündürlüyü -7sm.</p>
-  <div class="row"><b>77 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Sebastian 12 Nəfərlik (77 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/63ff393ee3828f5f0d5fea87.jpg" alt="Black Forest 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Black Forest 12 Nəfərlik</h3><p>Tortun diametri- 20 sm, hündürlüyü-7 sm</p>
-  <div class="row"><b>76 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Black Forest 12 Nəfərlik (76 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/63ff39638bfa3caa3d64c6ef.jpg" alt="Moruqlu 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Moruqlu 12 Nəfərlik</h3><p>Tortun diametri - 20sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>63 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Moruqlu 12 Nəfərlik (63 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/63ff397e33e12e14109b98fa.jpg" alt="Premium Şokolad 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Premium Şokolad 12 Nəfərlik</h3><p>Tortun diametri-20 sm, hündürlüyü 7 sm</p>
-  <div class="row"><b>89 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Premium Şokolad 12 Nəfərlik (89 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/63ff398bcf7264a293b1bf2a.jpg" alt="Mozaik 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Mozaik 12 Nəfərlik</h3><p>Tortun diametri-20sm, hündürlüyü 7sm</p>
-  <div class="row"><b>73 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Mozaik 12 Nəfərlik (73 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/63ff3994cb6f43d35403947a.jpg" alt="Profitrol 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Profitrol 12 Nəfərlik</h3><p>Tortun diametri -20 sm, hündürlüyü -7 sm</p>
-  <div class="row"><b>68 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Profitrol 12 Nəfərlik (68 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c11.jpg" alt="Draje Fındıqlı (200 q)" loading="lazy">
-  <div class="body"><h3>Draje Fındıqlı (200 q)</h3><p>Kakao, karamelləşdirilmiş fındıq və südlü şokolad</p>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Draje Fındıqlı (200 q) (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c12.jpg" alt="Ürək Formalı Şokolad 115qr" loading="lazy">
-  <div class="body"><h3>Ürək Formalı Şokolad 115qr</h3><p>Südlü şokolad</p>
-  <div class="row"><b>18 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ürək Formalı Şokolad 115qr (18 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c13.jpg" alt="Şokoladlı Xurma 470qr" loading="lazy">
-  <div class="body"><h3>Şokoladlı Xurma 470qr</h3><p>Xurma, qoz, südlü şokolad, karamel, gül ləçəyi</p>
-  <div class="row"><b>62 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şokoladlı Xurma 470qr (62 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c14.jpg" alt="Moruq 100 q" loading="lazy">
-  <div class="body"><h3>Moruq 100 q</h3><p>Moruq dolğusu və qara şokolad</p>
-  <div class="row"><b>10.8 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Moruq 100 q (10.8 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c15.jpg" alt="Medalyon Karamelli Şokoladlı (170 q)" loading="lazy">
-  <div class="body"><h3>Medalyon Karamelli Şokoladlı (170 q)</h3><p>Püstə, badam, kişmiş, fındıq və karamelli şokolad</p>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Medalyon Karamelli Şokoladlı (170 q) (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c19.jpg" alt="Şokoladlı Gavalı 115qr" loading="lazy">
-  <div class="body"><h3>Şokoladlı Gavalı 115qr</h3><p>Gavalı qurusu, qoz, südlü şokolad</p>
-  <div class="row"><b>12 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şokoladlı Gavalı 115qr (12 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c1d.jpg" alt="Profitrol 6 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Profitrol 6 Nəfərlik</h3><p>Tortun diametri -15 sm, hündürlüyü -7 sm</p>
-  <div class="row"><b>38 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Profitrol 6 Nəfərlik (38 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c1e.jpg" alt="Red Velvet 6 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Red Velvet 6 Nəfərlik</h3><p>Tortun diametri-15 sm, hündürlüyü -7 sm</p>
-  <div class="row"><b>40 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Red Velvet 6 Nəfərlik (40 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c20.jpg" alt="Draje Badamlı (200 q)" loading="lazy">
-  <div class="body"><h3>Draje Badamlı (200 q)</h3><p>Kakao, karamelləşdirilmiş badam və tünd şokolad</p>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Draje Badamlı (200 q) (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c24.jpg" alt="Mozaik 6 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Mozaik 6 Nəfərlik</h3><p>Tortun diametri-15sm, hündürlüyü 7sm</p>
-  <div class="row"><b>46 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Mozaik 6 Nəfərlik (46 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c26.jpg" alt="Spliter (100 q)" loading="lazy">
-  <div class="body"><h3>Spliter (100 q)</h3><p>Badam filesi, fındıq, fıstıq və südlü şokolad</p>
-  <div class="row"><b>15.6 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Spliter (100 q) (15.6 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c29.jpg" alt="Çinar klassik 100q" loading="lazy">
-  <div class="body"><h3>Çinar klassik 100q</h3><p>Bal, fındıq, qoz və qara şokolad</p>
-  <div class="row"><b>12.4 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Çinar klassik 100q (12.4 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c2a.jpg" alt="Moruqlu 6 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Moruqlu 6 Nəfərlik</h3><p>Tortun diametri - 15sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>44 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Moruqlu 6 Nəfərlik (44 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c2b.jpg" alt="Red Velvet 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Red Velvet 12 Nəfərlik</h3><p>Tortun diametri-20 sm, hündürlüyü -7 sm</p>
-  <div class="row"><b>70 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Red Velvet 12 Nəfərlik (70 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c2c.jpg" alt="Ballı Tort 6 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Ballı Tort 6 Nəfərlik</h3><p>Tortun diametri - 15 sm, hündürlüyü - 7 sm</p>
-  <div class="row"><b>32 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı Tort 6 Nəfərlik (32 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c2d.jpg" alt="Ballı Tort 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Ballı Tort 12 Nəfərlik</h3><p>Tortun diametri - 20 sm, hündürlüyü - 7 sm</p>
-  <div class="row"><b>57 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı Tort 12 Nəfərlik (57 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c30.jpg" alt="Xurma-Qrilyaj  (100qr)" loading="lazy">
-  <div class="body"><h3>Xurma-Qrilyaj  (100qr)</h3><p>Хurma, fındıq, püstə, badam, hind qozu, tünd və südlü şokolad</p>
-  <div class="row"><b>13.7 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Xurma-Qrilyaj  (100qr) (13.7 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c31.jpg" alt="Spartak Tort 12 Nəfər" loading="lazy">
-  <div class="body"><h3>Spartak Tort 12 Nəfər</h3><p>Tortun diametri -20 sm, hündürülüyü -7 sm</p>
-  <div class="row"><b>59 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Spartak Tort 12 Nəfər (59 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6426df2c6242e95f84c08c33.jpg" alt="İdeal Tort 12 Nəfər" loading="lazy">
-  <div class="body"><h3>İdeal Tort 12 Nəfər</h3><p>Tortun diametri - 20 sm, hündürlüyü-7 sm</p>
-  <div class="row"><b>67 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: İdeal Tort 12 Nəfər (67 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c35.jpg" alt="Karamelli Peçenka 200 qr" loading="lazy">
-  <div class="body"><h3>Karamelli Peçenka 200 qr</h3>
-  <div class="row"><b>18 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Karamelli Peçenka 200 qr (18 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c36.jpg" alt="Şokolad Happy Birthday - Ürək Formalı (1 ədəd)" loading="lazy">
-  <div class="body"><h3>Şokolad Happy Birthday - Ürək Formalı (1 ədəd)</h3><p>Südlü şokolad</p>
-  <div class="row"><b>17 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şokolad Happy Birthday - Ürək Formalı (1 ədəd) (17 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c39.jpg" alt="Draje - Fındıqlı Südlü Draje - 200 qr" loading="lazy">
-  <div class="body"><h3>Draje - Fındıqlı Südlü Draje - 200 qr</h3>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Draje - Fındıqlı Südlü Draje - 200 qr (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c3b.jpg" alt="Sobada Xurma 100 qr" loading="lazy">
-  <div class="body"><h3>Sobada Xurma 100 qr</h3><p>Tərkibi: xurma, yumurta ağı, qoz, südlü şokolad</p>
-  <div class="row"><b>12.4 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Sobada Xurma 100 qr (12.4 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c3c.jpg" alt="Şokolad - Love (Qızılı) (1 ədəd)" loading="lazy">
-  <div class="body"><h3>Şokolad - Love (Qızılı) (1 ədəd)</h3><p>Südlü şokolad qovrulmuş findıq</p>
-  <div class="row"><b>16 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şokolad - Love (Qızılı) (1 ədəd) (16 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c3d.jpg" alt="Gavalı Südlü Şokolad 175 qr" loading="lazy">
-  <div class="body"><h3>Gavalı Südlü Şokolad 175 qr</h3><p>Gavalı qurusu, südlü şokolad və qoz</p>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Gavalı Südlü Şokolad 175 qr (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c3e.jpg" alt="Şokolad Happy Birthday - Ağ (1 ədəd)" loading="lazy">
-  <div class="body"><h3>Şokolad Happy Birthday - Ağ (1 ədəd)</h3><p>Südlü şokolad püstə dənəcikləri ilə</p>
-  <div class="row"><b>20 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şokolad Happy Birthday - Ağ (1 ədəd) (20 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c3f.jpg" alt="Şokolad Lollipop Dovşan (1 ədəd)" loading="lazy">
-  <div class="body"><h3>Şokolad Lollipop Dovşan (1 ədəd)</h3><p>Südlü şokolad</p>
-  <div class="row"><b>8 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şokolad Lollipop Dovşan (1 ədəd) (8 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c40.jpg" alt="Draje - Badamlı Karamelli Üzəri Kakao 200 qr" loading="lazy">
-  <div class="body"><h3>Draje - Badamlı Karamelli Üzəri Kakao 200 qr</h3>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Draje - Badamlı Karamelli Üzəri Kakao 200 qr (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c41.jpg" alt="Şokolad - Love (Qırmızı-Ağ) (1 ədəd)" loading="lazy">
-  <div class="body"><h3>Şokolad - Love (Qırmızı-Ağ) (1 ədəd)</h3><p>Südlü şokolad qovrulmuş findıq Love yazısı ilə</p>
-  <div class="row"><b>16 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şokolad - Love (Qırmızı-Ağ) (1 ədəd) (16 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c42.jpg" alt="Krem Brule 100 qr" loading="lazy">
-  <div class="body"><h3>Krem Brule 100 qr</h3><p>Tərkibi:südlü şokolad, krem brule dolğu</p>
-  <div class="row"><b>10.8 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Krem Brule 100 qr (10.8 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c45.jpg" alt="Mango Tünd Şokolad 175 qr" loading="lazy">
-  <div class="body"><h3>Mango Tünd Şokolad 175 qr</h3><p>Manqo qurusu, tünd şokolad</p>
-  <div class="row"><b>26 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Mango Tünd Şokolad 175 qr (26 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/6426df2c6242e95f84c08c4a.jpg" alt="Şokolad Happy Birthday - Qırmızı (1 ədəd)" loading="lazy">
-  <div class="body"><h3>Şokolad Happy Birthday - Qırmızı (1 ədəd)</h3><p>Südlü şokolad püstə dənəcikləri ilə</p>
-  <div class="row"><b>20 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şokolad Happy Birthday - Qırmızı (1 ədəd) (20 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/643d7558ae26a22ebee4f6d3.jpg" alt="Püstə - Moruq Tortu 12 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Püstə - Moruq Tortu 12 Nəfərlik</h3><p>Tortun diametri -20 sm, hündürlüyü -7 sm</p>
-  <div class="row"><b>82 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Püstə - Moruq Tortu 12 Nəfərlik (82 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/643d75e828fff45d998c729d.jpg" alt="Püstə - Moruq 6 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Püstə - Moruq 6 Nəfərlik</h3><p>Tortun diametri -15 sm, hündürlüyü -7 sm</p>
-  <div class="row"><b>51 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Püstə - Moruq 6 Nəfərlik (51 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Quru meyvə">
-  <img src="img/643e5a2017f84db1a0e123c0.jpg" alt="Qozlu İrəvan kətəsi (mini, 5 ədəd 350 q)" loading="lazy">
-  <div class="body"><h3>Qozlu İrəvan kətəsi (mini, 5 ədəd 350 q)</h3><p>Xırçıltılı kərə yağlı umaclı xəmir, üyüdülmüş qoz</p>
-  <div class="row"><b>13 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Qozlu İrəvan kətəsi (mini, 5 ədəd 350 q) (13 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6453416d4c58889783b2cfda.jpg" alt="Double chocolatine tortu 20 nəfərlik" loading="lazy">
-  <div class="body"><h3>Double chocolatine tortu 20 nəfərlik</h3><p>Tortun diametri - 25sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>127 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Double chocolatine tortu 20 nəfərlik (127 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/64534199ce8e32acd54b5f78.jpg" alt="Double chocolatin tortu 12 nəfərlik" loading="lazy">
-  <div class="body"><h3>Double chocolatin tortu 12 nəfərlik</h3><p>Tortun diametri - 20sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>93 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Double chocolatin tortu 12 nəfərlik (93 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Quru meyvə">
-  <img src="img/64590e00448abad2f6790dc8.jpg" alt="İrəvan kətəsi (klassik, 5 ədəd 350 q)" loading="lazy">
-  <div class="body"><h3>İrəvan kətəsi (klassik, 5 ədəd 350 q)</h3><p>Xırçıltılı kərə yağlı umaclı xəmir</p>
-  <div class="row"><b>12 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: İrəvan kətəsi (klassik, 5 ədəd 350 q) (12 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/661e2907586d3e9068231245.jpg" alt="Vupi 6 nəfərlik" loading="lazy">
-  <div class="body"><h3>Vupi 6 nəfərlik</h3><p>Tortun diametri -15sm, hündürlüyü -9sm</p>
-  <div class="row"><b>40 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Vupi 6 nəfərlik (40 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/661e297f4731060582d0fc8e.jpg" alt="Vupi 12 nəfərlik" loading="lazy">
-  <div class="body"><h3>Vupi 12 nəfərlik</h3><p>Tortun diametri -20sm, hündürlüyü -9sm</p>
-  <div class="row"><b>70 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Vupi 12 nəfərlik (70 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/661e57009a5e03dda1022bd8.jpg" alt="Ballı 12 nəfərlik Buttercream Çəhrayı &quot;Sevgi ilə yaşa &quot; yazısı ilə" loading="lazy">
-  <div class="body"><h3>Ballı 12 nəfərlik Buttercream Çəhrayı &quot;Sevgi ilə yaşa &quot; yazısı ilə</h3><p>Tortun diametri-20sm, hündürlüyü 7sm</p>
-  <div class="row"><b>83 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı 12 nəfərlik Buttercream Çəhrayı &quot;Sevgi ilə yaşa &quot; yazısı ilə (83 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/661e58184433f092a5829e82.jpg" alt="Ballı 12 nəfərlik Buttercream Sarı &quot;Sevgi ilə yaşa &quot; yazısı ilə" loading="lazy">
-  <div class="body"><h3>Ballı 12 nəfərlik Buttercream Sarı &quot;Sevgi ilə yaşa &quot; yazısı ilə</h3><p>Tortun diametri-20sm, hündürlüyü 7sm</p>
-  <div class="row"><b>83 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı 12 nəfərlik Buttercream Sarı &quot;Sevgi ilə yaşa &quot; yazısı ilə (83 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/661e58c025586b213b961a65.jpg" alt="Ballı 12 nəfərlik Buttercream Yaşıl" loading="lazy">
-  <div class="body"><h3>Ballı 12 nəfərlik Buttercream Yaşıl</h3><p>Tortun diametri-20sm, hündürlüyü 7sm</p>
-  <div class="row"><b>83 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı 12 nəfərlik Buttercream Yaşıl (83 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/661e594b35dadcbec6c67417.jpg" alt="Ballı 12 nəfərlik Buttercream Bənövşəyi &quot;Sevgi ilə yaşa &quot; yazısı ilə" loading="lazy">
-  <div class="body"><h3>Ballı 12 nəfərlik Buttercream Bənövşəyi &quot;Sevgi ilə yaşa &quot; yazısı ilə</h3><p>Tortun diametri-20sm, hündürlüyü 7sm</p>
-  <div class="row"><b>83 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı 12 nəfərlik Buttercream Bənövşəyi &quot;Sevgi ilə yaşa &quot; yazısı ilə (83 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Quru meyvə">
-  <img src="img/66222a2e171cd145aa49dce9.jpg" alt="Ekler (15 ədəd)" loading="lazy">
-  <div class="body"><h3>Ekler (15 ədəd)</h3><p>3 çeşid- 5 ədəd karamelli, 5 ədəd şokoladlı, 5 ədəd qaymaqlı</p>
-  <div class="row"><b>16 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ekler (15 ədəd) (16 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/66224e69c3834697a9b1055d.jpg" alt="Püstəli Nutella  (100qr)" loading="lazy">
-  <div class="body"><h3>Püstəli Nutella  (100qr)</h3><p>Südlü şokolad, peçenya ,qovrulmuş püsrə və püstəli nutella</p>
-  <div class="row"><b>14.3 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Püstəli Nutella  (100qr) (14.3 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/66224fcda7558c79d680f2b9.jpg" alt="Fındıqlı Nutella  (100qr)" loading="lazy">
-  <div class="body"><h3>Fındıqlı Nutella  (100qr)</h3><p>Südlü şokolad, peçenya, qovrulmuş fındıq və fındıqlı nutella</p>
-  <div class="row"><b>14.3 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Fındıqlı Nutella  (100qr) (14.3 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/662baac8826800bd55b9f88b.jpg" alt="Ballı Tort Maxi (20 nəfərlik)" loading="lazy">
-  <div class="body"><h3>Ballı Tort Maxi (20 nəfərlik)</h3><p>Tortun diametri - 25 sm, hündürlüyü - 7 sm</p>
-  <div class="row"><b>84 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı Tort Maxi (20 nəfərlik) (84 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/662bab7ae247c08d07022717.jpg" alt="Spartak Tort 20 Nəfər" loading="lazy">
-  <div class="body"><h3>Spartak Tort 20 Nəfər</h3><p>Tortun diametri -25 sm, hündürülüyü -7 sm</p>
-  <div class="row"><b>88 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Spartak Tort 20 Nəfər (88 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/662bac494e6dd1be939a2592.jpg" alt="Karamelli 20 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Karamelli 20 Nəfərlik</h3><p>Tortun diametri - 25 sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>92 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Karamelli 20 Nəfərlik (92 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/662bacd2e247c08d0702276d.jpg" alt="Moruqlu 20 Nəfərlik" loading="lazy">
-  <div class="body"><h3>Moruqlu 20 Nəfərlik</h3><p>Tortun diametri - 25 sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>98 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Moruqlu 20 Nəfərlik (98 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6639fcd80f6e9f56f1d3e460.jpg" alt="Ballı 12 nəfərlik Buttercream Yaşıl&quot;Happy Bithday &quot; yazısı ilə" loading="lazy">
-  <div class="body"><h3>Ballı 12 nəfərlik Buttercream Yaşıl&quot;Happy Bithday &quot; yazısı ilə</h3><p>Tortun diametri-20sm, hündürlüyü 7sm</p>
-  <div class="row"><b>83 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı 12 nəfərlik Buttercream Yaşıl&quot;Happy Bithday &quot; yazısı ilə (83 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Quru meyvə">
-  <img src="img/663a083bb69c54c95e650b02.jpg" alt="Milli Paxlava (ədəd)" loading="lazy">
-  <div class="body"><h3>Milli Paxlava (ədəd)</h3><p>Tərkib: Kərə yağlı xəmir, şəkər tozu və qovrulmuş qoz dənəcikləri</p>
-  <div class="row"><b>2.8 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Milli Paxlava (ədəd) (2.8 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Digər">
-  <img src="img/664dd6bbf39f86e7ca277edb.jpg" alt="Çəngəl Bio Organic (10 ədəd)" loading="lazy">
-  <div class="body"><h3>Çəngəl Bio Organic (10 ədəd)</h3><p>10 ədəd</p>
-  <div class="row"><b>3 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Çəngəl Bio Organic (10 ədəd) (3 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6659f6ed0791675d53296ad8.jpg" alt="Ballı 12 nəfərlik Buttercream Mavi (HBD)" loading="lazy">
-  <div class="body"><h3>Ballı 12 nəfərlik Buttercream Mavi (HBD)</h3><p>Tortun diametri - 20sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>83 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı 12 nəfərlik Buttercream Mavi (HBD) (83 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Tortlar">
-  <img src="img/6659f7640b1491ee2a3aaf4b.jpg" alt="Ballı 12 nəfərlik Buttercream Çəhrayı (HBD)" loading="lazy">
-  <div class="body"><h3>Ballı 12 nəfərlik Buttercream Çəhrayı (HBD)</h3><p>Tortun diametri - 20sm, hündürlüyü - 7sm</p>
-  <div class="row"><b>83 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Ballı 12 nəfərlik Buttercream Çəhrayı (HBD) (83 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Şokolad">
-  <img src="img/668963b56afc07fbcc3c717f.jpg" alt="Dubay şokoladı plitka (1 ədəd)" loading="lazy">
-  <div class="body"><h3>Dubay şokoladı plitka (1 ədəd)</h3><p>südlü şokolad, kərə yağı, kadayıf, püstə əzməsi və tahin</p>
-  <div class="row"><b>39 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Dubay şokoladı plitka (1 ədəd) (39 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Quru meyvə">
-  <img src="img/66a23c9d71420f8d488d8ad7.jpg" alt="Badambura (ədəd)" loading="lazy">
-  <div class="body"><h3>Badambura (ədəd)</h3>
-  <div class="row"><b>4 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Badambura (ədəd) (4 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Quru meyvə">
-  <img src="img/66a23ce199d5d78c279c494f.jpg" alt="Şəkərbura (ədəd)" loading="lazy">
-  <div class="body"><h3>Şəkərbura (ədəd)</h3>
-  <div class="row"><b>4 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Şəkərbura (ədəd) (4 AZN)">Sifariş et</button></div></div>
-</article>
-<article class="card" data-cat="Digər">
-  <img src="img/66d83b4599dc00b7efbbd11b.jpg" alt="Oxatan bürcü modeli" loading="lazy">
-  <div class="body"><h3>Oxatan bürcü modeli</h3><p>üzəri vilyur qanaj, tərkibi incə ballı yuxalar və plombir krem.</p>
-  <div class="row"><b>118 ₼</b><button class="buy" data-wa="Salam! Sifariş vermək istəyirəm: Oxatan bürcü modeli (118 AZN)">Sifariş et</button></div></div>
-</article>
-</div></div></section>
-<section class="info"><div class="wrap"><div class="grid">
-<div class="box"><small>Ünvan</small><b>Abdurrahim Bey Hagverdiyev street, Baku</b></div>
-<div class="box"><small>İş saatları</small><b>Hər gün 08:15–22:00</b></div>
-<div class="box"><small>Telefon / WhatsApp</small><b>+994 70 297 15 19</b></div>
-</div></div></section>
-<footer>© Balli Bisi · Bakı</footer>
-<a class="wa-float" href="#" data-wa="Salam! Sifariş vermək istəyirəm." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg></a>
+<div class="demo" data-t="demo">Demo nümunə</div>
+
+<nav><div class="in">
+  <a href="#" class="logo">Balli <b>Bisi</b></a>
+  <div class="links">
+    <a href="#konstruktor" data-t="nav1">Tort yığ</a>
+    <a href="#menyu" data-t="nav2">Menyu</a>
+    <a href="#korporativ" data-t="nav3">Korporativ</a>
+    <a href="#filiallar" data-t="nav4">Filiallar</a>
+  </div>
+  <div class="lang" role="group" aria-label="Dil">
+    <button data-l="az" class="on">AZ</button><button data-l="ru">RU</button><button data-l="en">EN</button>
+  </div>
+  <a class="btn wa" href="#" data-wa="hello"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a12 12 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg><span>WhatsApp</span></a>
+</div></nav>
+
+<header class="hero">
+  <div class="txt">
+    <h1 data-t="h1">Bayram süfrənizin baş tacı</h1>
+    <p data-t="hp">Ballı tortdan Red Velvet-ə qədər, hər gün təzə bişirilən tortlar. Ölçünü, dadı və yazını özünüz seçin, biz isə qapınıza çatdıraq.</p>
+    <div class="row">
+      <a class="btn honey" href="#konstruktor" data-t="cta1">Tortunu yığ</a>
+      <a class="btn line" href="#menyu" data-t="cta2">Menyuya bax</a>
+    </div>
+    <div class="stats">
+      <div><b>71</b><span data-t="s1">məhsul</span></div>
+      <div><b>08:15–22:00</b><span data-t="s2">hər gün</span></div>
+      <div><b>3</b><span data-t="s3">filial</span></div>
+    </div>
+  </div>
+  <div class="pic">
+    <img src="img/63ff393ee3828f5f0d5fea87-l.jpg" alt="Black Forest tortu">
+    <div class="badge"><small>Tripadvisor</small><b>5.0 ★</b> <small data-t="trip">31 rəy · Səbail filialı</small></div>
+  </div>
+</header>
+
+<section class="band ny"><div class="in">
+  <div>
+    <h2 data-t="nyh">Yeni il tortunu indidən sifariş edin</h2>
+    <p data-t="nyp">31 dekabr həftəsi ən sıx günlərdir. Tortunuzu indi rezerv edin, bayram günü növbə gözləməyin.</p>
+  </div>
+  <div class="count" id="count"></div>
+  <a class="btn wa" href="#konstruktor" data-t="nyb">Yeni il tortu sifariş et</a>
+</div></section>
+
+<section class="band builder" id="konstruktor"><div class="in">
+  <h2 data-t="bh">Öz tortunu yığ</h2>
+  <p class="lead" data-t="bp">Dörd addım. Qiymət dərhal hesablanır, sifariş hazır mesaj kimi WhatsApp-a gedir.</p>
+  <div class="bgrid">
+    <div>
+      <div class="step"><h3><i>1</i><span data-t="st1">Dadı seçin</span></h3><div class="flav" id="flav"></div></div>
+      <div class="step"><h3><i>2</i><span data-t="st2">Ölçünü seçin</span></h3><div class="chips" id="size"></div></div>
+      <div class="step"><h3><i>3</i><span data-t="st3">Əlavələr</span></h3><div class="chips" id="extra"></div>
+        <p class="note" data-t="exn">Əlavələrin qiymətləri nümunədir.</p></div>
+      <div class="step"><h3><i>4</i><span data-t="st4">Tarix və yazı</span></h3>
+        <div class="two">
+          <div><label for="date" data-t="ld">Tarix</label><input type="date" id="date"></div>
+          <div><label for="how" data-t="lh">Necə alacaqsınız?</label><select id="how"><option value="pick" data-t="o1">Gəlib götürəcəm</option><option value="del" data-t="o2">Çatdırılma</option></select></div>
+        </div>
+        <div style="margin-top:14px"><label for="text" data-t="lt">Tortun üzərindəki yazı</label><input id="text" maxlength="40" placeholder="Ad günün mübarək, Aysel!"></div>
+        <div style="margin-top:14px"><label for="file" data-t="lf">Nümunə şəkil (istəyə görə)</label>
+          <label class="drop" for="file"><img id="prev" alt="" hidden><span data-t="df">Bəyəndiyiniz dizaynın şəklini seçin. WhatsApp-da göndərəcəksiniz.</span><input type="file" id="file" accept="image/*"></label></div>
+      </div>
+    </div>
+    <aside class="sum">
+      <img id="simg" src="" alt="">
+      <h3 id="stitle"></h3>
+      <ul id="slist"></ul>
+      <div class="total"><span data-t="tot">Cəmi</span><b id="stotal"></b></div>
+      <button class="btn wa" id="send"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span data-t="send">WhatsApp ilə sifariş et</span></button>
+      <p class="note" data-t="sn">Sifarişi təsdiqləmək üçün sizinlə əlaqə saxlanılacaq.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band" id="menyu"><div class="in">
+  <div class="mhead">
+    <div><h2 data-t="mh">Menyu</h2><p class="lead" data-t="mp">Hazır tortlar, əl işi şokoladlar və quru meyvə dəstləri.</p></div>
+    <input class="search" id="q" type="search" placeholder="Axtar: şokolad, moruq..." aria-label="Axtar">
+  </div>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid" id="grid" style="margin-top:22px"></div>
+</div></section>
+
+<section class="band corp" id="korporativ"><div class="in cgrid">
+  <div>
+    <h2 data-t="ch">Ofis və tədbirlər üçün</h2>
+    <p class="lead" data-t="cp">Şirkət ad günləri, konfranslar və müştəri hədiyyələri. Böyük sifarişlər üçün xüsusi qiymət.</p>
+    <ul><li data-t="c1">Loqolu tortlar və şokolad dəstləri</li><li data-t="c2">Fakturalı ödəniş</li><li data-t="c3">Təyin olunan saatda ofisə çatdırılma</li></ul>
+  </div>
+  <form class="form" id="corp">
+    <div class="two"><div><label for="cn" data-t="l1">Şirkət</label><input id="cn" required></div><div><label for="cq" data-t="l2">Nəfər sayı</label><input id="cq" type="number" min="10" value="30"></div></div>
+    <div class="two"><div><label for="cd" data-t="ld">Tarix</label><input id="cd" type="date" required></div><div><label for="ct" data-t="l3">Nə lazımdır?</label><select id="ct"><option>Tort</option><option>Şokolad dəstləri</option><option>Desert seti</option></select></div></div>
+    <div><label for="cm" data-t="l4">Qeyd</label><textarea id="cm"></textarea></div>
+    <button class="btn wa" type="submit" data-t="cb">Təklif istə</button>
+  </form>
+</div></section>
+
+<section class="band"><div class="in deliv">
+  <div><h2 data-t="dh">Çatdırılma neçəyə olacaq?</h2><p class="lead" data-t="dp">Rayonu seçin, qiyməti dərhal görün.</p>
+    <div style="margin-top:20px;max-width:360px"><label for="zone" data-t="lz">Rayon</label><select id="zone"></select></div></div>
+  <div class="dres"><span data-t="dc">Çatdırılma</span><b id="dprice"></b><span id="dtime"></span><p class="note" data-t="dn">Qiymətlər nümunədir.</p></div>
+</div></section>
+
+<section class="band remind"><div class="in">
+  <div><span class="soon" data-t="soon">Tezliklə</span><h2 data-t="rh">Yaxınlarınızın ad gününü unutmayın</h2>
+  <p class="lead" data-t="rp">Tarixi yazın, bir həftə əvvəl sizə xatırladaq və sevdiyi tortu təklif edək.</p></div>
+  <form class="form" id="rem"><div class="two"><div><label for="rn" data-t="rn">Kimin?</label><input id="rn" placeholder="Anam"></div><div><label for="rd" data-t="ld">Tarix</label><input id="rd" type="date"></div></div>
+  <button class="btn honey" type="submit" data-t="rb">Xatırlat</button></form>
+</div></section>
+
+<section class="band" id="filiallar"><div class="in">
+  <h2 data-t="fh">Filiallar</h2>
+  <div class="br">
+    <div><small>Cake Boutique</small><b>Ə. Haqverdiyev küç. 74A</b><span data-t="f1">Yasamal · hər gün 08:15–22:00</span></div>
+    <div><small data-t="f2t">Kafe</small><b>Y. Məmmədəliyev küç. 4-10</b><span>Səbail</span></div>
+    <div><small data-t="f3t">Filial</small><b>Heydər Əliyev pr.</b><span data-t="f3">Nərimanov · 09:00–21:00</span></div>
+  </div>
+</div></section>
+
+<footer><a href="#" class="logo">Balli <b style="color:var(--honey)">Bisi</b></a><span>+994 70 297 15 19 · Bakı</span></footer>
+<a class="fab" href="#" data-wa="hello" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a12 12 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg></a>
+<div class="toast" id="toast"></div>
+
 <script>
-const WA_NUMBER="994702971519";
-function openWA(t){window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t),"_blank")}
-document.querySelectorAll("[data-wa]").forEach(el=>el.addEventListener("click",ev=>{ev.preventDefault();openWA(el.dataset.wa)}));
-const tabs=document.querySelectorAll(".tab"),cards=document.querySelectorAll(".card");
-function show(c){tabs.forEach(t=>t.classList.toggle("on",t.dataset.cat===c));cards.forEach(k=>k.style.display=k.dataset.cat===c?"":"none")}
-tabs.forEach(t=>t.addEventListener("click",()=>show(t.dataset.cat)));
-if(tabs.length)show(tabs[0].dataset.cat);
+{
+const WA="994702971519";
+const MENU=[{"n": "Parlament Tort 12 Nəfərlik", "p": 59.0, "d": "Tortun diametri - 20sm, hündürlüyü -7sm", "i": "63ff38b7706bdcedb4ee6309.jpg", "c": "Tortlar"}, {"n": "Karamelli 12 Nəfərlik", "p": 61.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "63ff391ed3bfc64d4bc5b0ea.jpg", "c": "Tortlar"}, {"n": "Sebastian 12 Nəfərlik", "p": 77.0, "d": "Çizkeykin diametri -20sm, hündürlüyü -7sm.", "i": "63ff392a4321901ada88fd59.jpg", "c": "Tortlar"}, {"n": "Black Forest 12 Nəfərlik", "p": 76.0, "d": "Tortun diametri- 20 sm, hündürlüyü-7 sm", "i": "63ff393ee3828f5f0d5fea87.jpg", "c": "Tortlar"}, {"n": "Moruqlu 12 Nəfərlik", "p": 63.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "63ff39638bfa3caa3d64c6ef.jpg", "c": "Tortlar"}, {"n": "Premium Şokolad 12 Nəfərlik", "p": 89.0, "d": "Tortun diametri-20 sm, hündürlüyü 7 sm", "i": "63ff397e33e12e14109b98fa.jpg", "c": "Tortlar"}, {"n": "Mozaik 12 Nəfərlik", "p": 73.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "63ff398bcf7264a293b1bf2a.jpg", "c": "Tortlar"}, {"n": "Profitrol 12 Nəfərlik", "p": 68.0, "d": "Tortun diametri -20 sm, hündürlüyü -7 sm", "i": "63ff3994cb6f43d35403947a.jpg", "c": "Tortlar"}, {"n": "Profitrol 6 Nəfərlik", "p": 38.0, "d": "Tortun diametri -15 sm, hündürlüyü -7 sm", "i": "6426df2c6242e95f84c08c1d.jpg", "c": "Tortlar"}, {"n": "Red Velvet 6 Nəfərlik", "p": 40.0, "d": "Tortun diametri-15 sm, hündürlüyü -7 sm", "i": "6426df2c6242e95f84c08c1e.jpg", "c": "Tortlar"}, {"n": "Mozaik 6 Nəfərlik", "p": 46.0, "d": "Tortun diametri-15sm, hündürlüyü 7sm", "i": "6426df2c6242e95f84c08c24.jpg", "c": "Tortlar"}, {"n": "Moruqlu 6 Nəfərlik", "p": 44.0, "d": "Tortun diametri - 15sm, hündürlüyü - 7sm", "i": "6426df2c6242e95f84c08c2a.jpg", "c": "Tortlar"}, {"n": "Red Velvet 12 Nəfərlik", "p": 70.0, "d": "Tortun diametri-20 sm, hündürlüyü -7 sm", "i": "6426df2c6242e95f84c08c2b.jpg", "c": "Tortlar"}, {"n": "Ballı Tort 6 Nəfərlik", "p": 32.0, "d": "Tortun diametri - 15 sm, hündürlüyü - 7 sm", "i": "6426df2c6242e95f84c08c2c.jpg", "c": "Tortlar"}, {"n": "Ballı Tort 12 Nəfərlik", "p": 57.0, "d": "Tortun diametri - 20 sm, hündürlüyü - 7 sm", "i": "6426df2c6242e95f84c08c2d.jpg", "c": "Tortlar"}, {"n": "Spartak Tort 12 Nəfər", "p": 59.0, "d": "Tortun diametri -20 sm, hündürülüyü -7 sm", "i": "6426df2c6242e95f84c08c31.jpg", "c": "Tortlar"}, {"n": "İdeal Tort 12 Nəfər", "p": 67.0, "d": "Tortun diametri - 20 sm, hündürlüyü-7 sm", "i": "6426df2c6242e95f84c08c33.jpg", "c": "Tortlar"}, {"n": "Püstə - Moruq Tortu 12 Nəfərlik", "p": 82.0, "d": "Tortun diametri -20 sm, hündürlüyü -7 sm", "i": "643d7558ae26a22ebee4f6d3.jpg", "c": "Tortlar"}, {"n": "Püstə - Moruq 6 Nəfərlik", "p": 51.0, "d": "Tortun diametri -15 sm, hündürlüyü -7 sm", "i": "643d75e828fff45d998c729d.jpg", "c": "Tortlar"}, {"n": "Double chocolatine tortu 20 nəfərlik", "p": 127.0, "d": "Tortun diametri - 25sm, hündürlüyü - 7sm", "i": "6453416d4c58889783b2cfda.jpg", "c": "Tortlar"}, {"n": "Double chocolatin tortu 12 nəfərlik", "p": 93.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "64534199ce8e32acd54b5f78.jpg", "c": "Tortlar"}, {"n": "Vupi 6 nəfərlik", "p": 40.0, "d": "Tortun diametri -15sm, hündürlüyü -9sm", "i": "661e2907586d3e9068231245.jpg", "c": "Tortlar"}, {"n": "Vupi 12 nəfərlik", "p": 70.0, "d": "Tortun diametri -20sm, hündürlüyü -9sm", "i": "661e297f4731060582d0fc8e.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Çəhrayı \"Sevgi ilə yaşa \" yazısı ilə", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "661e57009a5e03dda1022bd8.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Sarı \"Sevgi ilə yaşa \" yazısı ilə", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "661e58184433f092a5829e82.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Yaşıl", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "661e58c025586b213b961a65.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Bənövşəyi \"Sevgi ilə yaşa \" yazısı ilə", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "661e594b35dadcbec6c67417.jpg", "c": "Tortlar"}, {"n": "Ballı Tort Maxi (20 nəfərlik)", "p": 84.0, "d": "Tortun diametri - 25 sm, hündürlüyü - 7 sm", "i": "662baac8826800bd55b9f88b.jpg", "c": "Tortlar"}, {"n": "Spartak Tort 20 Nəfər", "p": 88.0, "d": "Tortun diametri -25 sm, hündürülüyü -7 sm", "i": "662bab7ae247c08d07022717.jpg", "c": "Tortlar"}, {"n": "Karamelli 20 Nəfərlik", "p": 92.0, "d": "Tortun diametri - 25 sm, hündürlüyü - 7sm", "i": "662bac494e6dd1be939a2592.jpg", "c": "Tortlar"}, {"n": "Moruqlu 20 Nəfərlik", "p": 98.0, "d": "Tortun diametri - 25 sm, hündürlüyü - 7sm", "i": "662bacd2e247c08d0702276d.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Yaşıl\"Happy Bithday \" yazısı ilə", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "6639fcd80f6e9f56f1d3e460.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Mavi (HBD)", "p": 83.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "6659f6ed0791675d53296ad8.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Çəhrayı (HBD)", "p": 83.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "6659f7640b1491ee2a3aaf4b.jpg", "c": "Tortlar"}, {"n": "Küncütlü Şokoladlı Alma Qurusu (170 q)", "p": 26.0, "d": "Alma qurusu, küncüt və südlü şokolad", "i": "63e67f64f343db22d86370d4.jpg", "c": "Şokolad"}, {"n": "Medalyon Tünd Şokoladlı (170 q)", "p": 26.0, "d": "Püstə, badam, kişmiş, fındıq və tünd şokolad", "i": "63e67f64f343db22d86370d5.jpg", "c": "Şokolad"}, {"n": "Medalyon Südlü Şokoladlı (170 q)", "p": 25.0, "d": "Püstə, badam, kişmiş, fındıq və südlü şokolad", "i": "63e67f64f343db22d86370ee.jpg", "c": "Şokolad"}, {"n": "Draje Fındıqlı (200 q)", "p": 26.0, "d": "Kakao, karamelləşdirilmiş fındıq və südlü şokolad", "i": "6426df2c6242e95f84c08c11.jpg", "c": "Şokolad"}, {"n": "Ürək Formalı Şokolad 115qr", "p": 18.0, "d": "Südlü şokolad", "i": "6426df2c6242e95f84c08c12.jpg", "c": "Şokolad"}, {"n": "Şokoladlı Xurma 470qr", "p": 62.0, "d": "Xurma, qoz, südlü şokolad, karamel, gül ləçəyi", "i": "6426df2c6242e95f84c08c13.jpg", "c": "Şokolad"}, {"n": "Moruq 100 q", "p": 10.8, "d": "Moruq dolğusu və qara şokolad", "i": "6426df2c6242e95f84c08c14.jpg", "c": "Şokolad"}, {"n": "Medalyon Karamelli Şokoladlı (170 q)", "p": 26.0, "d": "Püstə, badam, kişmiş, fındıq və karamelli şokolad", "i": "6426df2c6242e95f84c08c15.jpg", "c": "Şokolad"}, {"n": "Şokoladlı Gavalı 115qr", "p": 12.0, "d": "Gavalı qurusu, qoz, südlü şokolad", "i": "6426df2c6242e95f84c08c19.jpg", "c": "Şokolad"}, {"n": "Draje Badamlı (200 q)", "p": 26.0, "d": "Kakao, karamelləşdirilmiş badam və tünd şokolad", "i": "6426df2c6242e95f84c08c20.jpg", "c": "Şokolad"}, {"n": "Spliter (100 q)", "p": 15.6, "d": "Badam filesi, fındıq, fıstıq və südlü şokolad", "i": "6426df2c6242e95f84c08c26.jpg", "c": "Şokolad"}, {"n": "Çinar klassik 100q", "p": 12.4, "d": "Bal, fındıq, qoz və qara şokolad", "i": "6426df2c6242e95f84c08c29.jpg", "c": "Şokolad"}, {"n": "Xurma-Qrilyaj  (100qr)", "p": 13.7, "d": "Хurma, fındıq, püstə, badam, hind qozu, tünd və südlü şokolad", "i": "6426df2c6242e95f84c08c30.jpg", "c": "Şokolad"}, {"n": "Karamelli Peçenka 200 qr", "p": 18.0, "d": "", "i": "6426df2c6242e95f84c08c35.jpg", "c": "Şokolad"}, {"n": "Şokolad Happy Birthday - Ürək Formalı (1 ədəd)", "p": 17.0, "d": "Südlü şokolad", "i": "6426df2c6242e95f84c08c36.jpg", "c": "Şokolad"}, {"n": "Draje - Fındıqlı Südlü Draje - 200 qr", "p": 26.0, "d": "", "i": "6426df2c6242e95f84c08c39.jpg", "c": "Şokolad"}, {"n": "Sobada Xurma 100 qr", "p": 12.4, "d": "Tərkibi: xurma, yumurta ağı, qoz, südlü şokolad", "i": "6426df2c6242e95f84c08c3b.jpg", "c": "Şokolad"}, {"n": "Şokolad - Love (Qızılı) (1 ədəd)", "p": 16.0, "d": "Südlü şokolad qovrulmuş findıq", "i": "6426df2c6242e95f84c08c3c.jpg", "c": "Şokolad"}, {"n": "Gavalı Südlü Şokolad 175 qr", "p": 26.0, "d": "Gavalı qurusu, südlü şokolad və qoz", "i": "6426df2c6242e95f84c08c3d.jpg", "c": "Şokolad"}, {"n": "Şokolad Happy Birthday - Ağ (1 ədəd)", "p": 20.0, "d": "Südlü şokolad püstə dənəcikləri ilə", "i": "6426df2c6242e95f84c08c3e.jpg", "c": "Şokolad"}, {"n": "Şokolad Lollipop Dovşan (1 ədəd)", "p": 8.0, "d": "Südlü şokolad", "i": "6426df2c6242e95f84c08c3f.jpg", "c": "Şokolad"}, {"n": "Draje - Badamlı Karamelli Üzəri Kakao 200 qr", "p": 26.0, "d": "", "i": "6426df2c6242e95f84c08c40.jpg", "c": "Şokolad"}, {"n": "Şokolad - Love (Qırmızı-Ağ) (1 ədəd)", "p": 16.0, "d": "Südlü şokolad qovrulmuş findıq Love yazısı ilə", "i": "6426df2c6242e95f84c08c41.jpg", "c": "Şokolad"}, {"n": "Krem Brule 100 qr", "p": 10.8, "d": "Tərkibi:südlü şokolad, krem brule dolğu", "i": "6426df2c6242e95f84c08c42.jpg", "c": "Şokolad"}, {"n": "Mango Tünd Şokolad 175 qr", "p": 26.0, "d": "Manqo qurusu, tünd şokolad", "i": "6426df2c6242e95f84c08c45.jpg", "c": "Şokolad"}, {"n": "Şokolad Happy Birthday - Qırmızı (1 ədəd)", "p": 20.0, "d": "Südlü şokolad püstə dənəcikləri ilə", "i": "6426df2c6242e95f84c08c4a.jpg", "c": "Şokolad"}, {"n": "Püstəli Nutella  (100qr)", "p": 14.3, "d": "Südlü şokolad, peçenya ,qovrulmuş püsrə və püstəli nutella", "i": "66224e69c3834697a9b1055d.jpg", "c": "Şokolad"}, {"n": "Fındıqlı Nutella  (100qr)", "p": 14.3, "d": "Südlü şokolad, peçenya, qovrulmuş fındıq və fındıqlı nutella", "i": "66224fcda7558c79d680f2b9.jpg", "c": "Şokolad"}, {"n": "Dubay şokoladı plitka (1 ədəd)", "p": 39.0, "d": "südlü şokolad, kərə yağı, kadayıf, püstə əzməsi və tahin", "i": "668963b56afc07fbcc3c717f.jpg", "c": "Şokolad"}, {"n": "Qozlu İrəvan kətəsi (mini, 5 ədəd 350 q)", "p": 13.0, "d": "Xırçıltılı kərə yağlı umaclı xəmir, üyüdülmüş qoz", "i": "643e5a2017f84db1a0e123c0.jpg", "c": "Quru meyvə"}, {"n": "İrəvan kətəsi (klassik, 5 ədəd 350 q)", "p": 12.0, "d": "Xırçıltılı kərə yağlı umaclı xəmir", "i": "64590e00448abad2f6790dc8.jpg", "c": "Quru meyvə"}, {"n": "Ekler (15 ədəd)", "p": 16.0, "d": "3 çeşid- 5 ədəd karamelli, 5 ədəd şokoladlı, 5 ədəd qaymaqlı", "i": "66222a2e171cd145aa49dce9.jpg", "c": "Quru meyvə"}, {"n": "Milli Paxlava (ədəd)", "p": 2.8, "d": "Tərkib: Kərə yağlı xəmir, şəkər tozu və qovrulmuş qoz dənəcikləri", "i": "663a083bb69c54c95e650b02.jpg", "c": "Quru meyvə"}, {"n": "Badambura (ədəd)", "p": 4.0, "d": "", "i": "66a23c9d71420f8d488d8ad7.jpg", "c": "Quru meyvə"}, {"n": "Şəkərbura (ədəd)", "p": 4.0, "d": "", "i": "66a23ce199d5d78c279c494f.jpg", "c": "Quru meyvə"}, {"n": "Çəngəl Bio Organic (10 ədəd)", "p": 3.0, "d": "10 ədəd", "i": "664dd6bbf39f86e7ca277edb.jpg", "c": "Digər"}, {"n": "Oxatan bürcü modeli", "p": 118.0, "d": "üzəri vilyur qanaj, tərkibi incə ballı yuxalar və plombir krem.", "i": "66d83b4599dc00b7efbbd11b.jpg", "c": "Digər"}];
+const FLAV={"Ballı": {"p": {"6": 32.0, "12": 57.0}, "img": "6426df2c6242e95f84c08c2d.jpg", "big": "6426df2c6242e95f84c08c2d-l.jpg"}, "Red Velvet": {"p": {"6": 40.0, "12": 70.0}, "img": "6426df2c6242e95f84c08c2b.jpg", "big": "6426df2c6242e95f84c08c2b-l.jpg"}, "Profitrol": {"p": {"12": 68.0, "6": 38.0}, "img": "63ff3994cb6f43d35403947a.jpg", "big": "63ff3994cb6f43d35403947a-l.jpg"}, "Moruqlu": {"p": {"12": 63.0, "6": 44.0}, "img": "63ff39638bfa3caa3d64c6ef.jpg", "big": "63ff39638bfa3caa3d64c6ef-l.jpg"}, "Mozaik": {"p": {"12": 73.0, "6": 46.0}, "img": "63ff398bcf7264a293b1bf2a.jpg", "big": "63ff398bcf7264a293b1bf2a-l.jpg"}, "Black Forest": {"p": {"12": 76.0}, "img": "63ff393ee3828f5f0d5fea87.jpg", "big": "63ff393ee3828f5f0d5fea87-l.jpg"}, "Premium Şokolad": {"p": {"12": 89.0}, "img": "63ff397e33e12e14109b98fa.jpg", "big": "63ff397e33e12e14109b98fa-l.jpg"}, "Karamelli": {"p": {"12": 61.0}, "img": "63ff391ed3bfc64d4bc5b0ea.jpg", "big": "63ff391ed3bfc64d4bc5b0ea-l.jpg"}, "Sebastian": {"p": {"12": 77.0}, "img": "63ff392a4321901ada88fd59.jpg", "big": "63ff392a4321901ada88fd59-l.jpg"}, "Parlament": {"p": {"12": 59.0}, "img": "63ff38b7706bdcedb4ee6309.jpg", "big": "63ff38b7706bdcedb4ee6309-l.jpg"}, "Spartak": {"p": {"12": 59.0}, "img": "6426df2c6242e95f84c08c31.jpg", "big": "6426df2c6242e95f84c08c31.jpg"}, "İdeal": {"p": {"12": 67.0}, "img": "6426df2c6242e95f84c08c33.jpg", "big": "6426df2c6242e95f84c08c33.jpg"}, "Püstə-Moruq": {"p": {"6": 51.0, "12": 82.0}, "img": "643d7558ae26a22ebee4f6d3.jpg", "big": "643d7558ae26a22ebee4f6d3.jpg"}};
+const EXTRA=[{k:"cand",az:"Şam dəsti",ru:"Свечи",en:"Candles",p:3},{k:"bal",az:"Şar dəsti",ru:"Шары",en:"Balloons",p:15},{k:"card",az:"Açıqca",ru:"Открытка",en:"Card",p:3},{k:"photo",az:"Fototort çapı",ru:"Фотопечать",en:"Photo print",p:10}];
+const ZONES=[["Yasamal",0,"30–45"],["Nəsimi",4,"30–45"],["Səbail",4,"30–50"],["Nərimanov",5,"40–60"],["Xətai",6,"45–60"],["Binəqədi",6,"45–70"],["Nizami",6,"45–70"],["Sabunçu",8,"60–80"],["Suraxanı",9,"60–90"],["Xəzər",12,"70–100"]];
+const T={
+ ru:{demo:"Демо",nav1:"Собрать торт",nav2:"Меню",nav3:"Для офиса",nav4:"Филиалы",h1:"Главное украшение праздничного стола",hp:"От медового торта до Red Velvet — свежая выпечка каждый день. Выберите размер, вкус и надпись, а мы доставим.",cta1:"Собрать торт",cta2:"Смотреть меню",s1:"позиций",s2:"каждый день",s3:"филиала",trip:"31 отзыв · филиал Сабаиль",nyh:"Закажите новогодний торт заранее",nyp:"Неделя перед 31 декабря самая загруженная. Забронируйте торт сейчас.",nyb:"Заказать новогодний торт",bh:"Соберите свой торт",bp:"Четыре шага. Цена считается сразу, заказ уходит в WhatsApp готовым сообщением.",st1:"Выберите вкус",st2:"Выберите размер",st3:"Дополнения",exn:"Цены дополнений — пример.",st4:"Дата и надпись",ld:"Дата",lh:"Как получите?",o1:"Самовывоз",o2:"Доставка",lt:"Надпись на торте",lf:"Пример фото (по желанию)",df:"Выберите фото понравившегося дизайна. Отправите его в WhatsApp.",tot:"Итого",send:"Заказать через WhatsApp",sn:"С вами свяжутся для подтверждения.",mh:"Меню",mp:"Готовые торты, шоколад ручной работы и сухофрукты.",ch:"Для офиса и мероприятий",cp:"Дни рождения в компании, конференции, подарки клиентам. Особые цены на крупные заказы.",c1:"Торты и наборы с логотипом",c2:"Оплата по счёту",c3:"Доставка в офис к нужному времени",l1:"Компания",l2:"Кол-во человек",l3:"Что нужно?",l4:"Комментарий",cb:"Запросить предложение",dh:"Сколько стоит доставка?",dp:"Выберите район и сразу увидите цену.",lz:"Район",dc:"Доставка",dn:"Цены — пример.",soon:"Скоро",rh:"Не забудьте дни рождения близких",rp:"Укажите дату — напомним за неделю и предложим любимый торт.",rn:"Чей?",rb:"Напомнить",fh:"Филиалы",f1:"Ясамал · ежедневно 08:15–22:00",f2t:"Кафе",f3t:"Филиал",f3:"Нариманов · 09:00–21:00"},
+ en:{demo:"Demo",nav1:"Build a cake",nav2:"Menu",nav3:"Corporate",nav4:"Locations",h1:"The crown of your celebration table",hp:"From honey cake to Red Velvet, baked fresh every day. Pick the size, flavour and message, and we deliver.",cta1:"Build your cake",cta2:"See the menu",s1:"items",s2:"every day",s3:"locations",trip:"31 reviews · Sabail branch",nyh:"Order your New Year cake now",nyp:"The week before 31 December is the busiest. Reserve your cake today.",nyb:"Order a New Year cake",bh:"Build your own cake",bp:"Four steps. The price updates instantly and the order goes to WhatsApp as a ready message.",st1:"Choose a flavour",st2:"Choose a size",st3:"Extras",exn:"Extra prices are examples.",st4:"Date and message",ld:"Date",lh:"Pickup or delivery?",o1:"Pickup",o2:"Delivery",lt:"Message on the cake",lf:"Reference photo (optional)",df:"Pick a photo of a design you like. You will send it on WhatsApp.",tot:"Total",send:"Order on WhatsApp",sn:"We will contact you to confirm.",mh:"Menu",mp:"Ready cakes, handmade chocolate and dried fruit sets.",ch:"For offices and events",cp:"Team birthdays, conferences and client gifts. Special prices for large orders.",c1:"Logo cakes and chocolate sets",c2:"Invoice payment",c3:"Office delivery on time",l1:"Company",l2:"Guests",l3:"What do you need?",l4:"Notes",cb:"Request a quote",dh:"How much is delivery?",dp:"Pick your district and see the price.",lz:"District",dc:"Delivery",dn:"Prices are examples.",soon:"Coming soon",rh:"Never forget a birthday",rp:"Add the date, we remind you a week before and suggest their favourite cake.",rn:"Whose?",rb:"Remind me",fh:"Locations",f1:"Yasamal · daily 08:15–22:00",f2t:"Café",f3t:"Branch",f3:"Narimanov · 09:00–21:00"}
+};
+const AZ={};document.querySelectorAll("[data-t]").forEach(e=>AZ[e.dataset.t]=e.textContent);
+let lang="az";
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>(Math.round(n*100)/100).toString()+" ₼";
+function wa(t){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank")}
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),2200)}
+document.querySelectorAll("[data-wa]").forEach(e=>e.addEventListener("click",ev=>{ev.preventDefault();wa("Salam! Sifariş vermək istəyirəm.")}));
+
+/* dates */
+const today=new Date(),iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const plus=n=>{const d=new Date(today);d.setDate(d.getDate()+n);return iso(d)};
+["#date","#cd","#rd"].forEach(s=>$(s).min=iso(today));$("#date").min=plus(1);$("#date").value=plus(2);
+
+/* countdown */
+function cd(){const ny=new Date(today.getFullYear()+(today.getMonth()===0&&today.getDate()<2?0:1),0,1),ms=ny-new Date();const d=Math.max(0,Math.floor(ms/864e5)),h=Math.floor(ms/36e5)%24;
+ const L={az:["gün","saat"],ru:["дней","часов"],en:["days","hours"]}[lang];$("#count").innerHTML=`<div><b>${d}</b><small>${L[0]}</small></div><div><b>${h}</b><small>${L[1]}</small></div>`}
+
+/* builder */
+const st={f:Object.keys(FLAV)[0],s:"12",x:new Set()};
+function rFlav(){$("#flav").innerHTML=Object.entries(FLAV).map(([k,v])=>`<button type="button" class="${k===st.f?"on":""}" data-f="${esc(k)}"><img src="img/${esc(v.img)}" alt="" loading="lazy"><span>${esc(k)}</span></button>`).join("")}
+function rSize(){const p=FLAV[st.f].p;const opts=[["6","6 nəfər","Ø 15 sm"],["12","12 nəfər","Ø 20 sm"],["20","20+ nəfər",""]];
+ if(!p[st.s]&&st.s!=="20")st.s=p["12"]?"12":"6";
+ $("#size").innerHTML=opts.map(([k,a,b])=>{const pr=k==="20"?"razılaşma ilə":(p[k]?fmt(p[k]):"");return `<button type="button" class="chip ${k===st.s?"on":""}" data-s="${k}" ${k!=="20"&&!p[k]?"disabled":""}>${a}<small>${b}${b&&pr?" · ":""}${pr||"yoxdur"}</small></button>`}).join("")}
+function rExtra(){$("#extra").innerHTML=EXTRA.map(e=>`<button type="button" class="chip ${st.x.has(e.k)?"on":""}" data-x="${e.k}">${esc(e[lang])}<small>+${fmt(e.p)}</small></button>`).join("")}
+function rSum(){const f=FLAV[st.f],base=st.s==="20"?null:f.p[st.s];let tot=base||0;
+ const rows=[["Dad",st.f],["Ölçü",st.s==="20"?"20+ nəfər":st.s+" nəfər"],["Tort",base?fmt(base):"razılaşma ilə"]];
+ EXTRA.filter(e=>st.x.has(e.k)).forEach(e=>{tot+=e.p;rows.push([e[lang],"+"+fmt(e.p)])});
+ const z=ZONES[+$("#zone").value||0];if($("#how").value==="del"){tot+=z[1];rows.push(["Çatdırılma ("+z[0]+")",z[1]?"+"+fmt(z[1]):"pulsuz"])}
+ rows.push(["Tarix",$("#date").value||"—"]);if($("#text").value)rows.push(["Yazı","“"+$("#text").value+"”"]);
+ $("#simg").src="img/"+f.big;$("#stitle").textContent=st.f+" tortu";
+ $("#slist").innerHTML=rows.map(r=>`<li><span>${esc(r[0])}</span><b>${esc(r[1])}</b></li>`).join("");
+ $("#stotal").textContent=base?fmt(tot):"—";st.rows=rows;st.tot=base?tot:null}
+function rAll(){rFlav();rSize();rExtra();rSum()}
+$("#flav").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(b){st.f=b.dataset.f;rAll()}});
+$("#size").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b&&!b.disabled){st.s=b.dataset.s;rAll()}});
+$("#extra").addEventListener("click",e=>{const b=e.target.closest("[data-x]");if(b){st.x.has(b.dataset.x)?st.x.delete(b.dataset.x):st.x.add(b.dataset.x);rAll()}});
+["#date","#how","#text","#zone"].forEach(s=>$(s).addEventListener("input",rSum));
+$("#file").addEventListener("change",e=>{const f=e.target.files[0];if(f){const p=$("#prev");p.src=URL.createObjectURL(f);p.hidden=false;st.photo=true}});
+$("#send").addEventListener("click",()=>{wa("Salam! Tort sifariş etmək istəyirəm:\n"+st.rows.map(r=>r[0]+": "+r[1]).join("\n")+(st.tot?"\nCəmi: "+fmt(st.tot):"")+(st.photo?"\nNümunə şəkli göndərirəm.":""))});
+
+/* menu */
+const cats=[...new Set(MENU.map(m=>m.c))];let cat=cats[0];
+function rTabs(){$("#tabs").innerHTML=cats.map(c=>`<button class="tab ${c===cat?"on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("")}
+function rGrid(){const q=$("#q").value.trim().toLowerCase();const list=MENU.filter(m=>q?(m.n+" "+m.d).toLowerCase().includes(q):m.c===cat);
+ $("#grid").innerHTML=list.length?list.map((m,i)=>`<article class="card"><img src="img/${esc(m.i)}" alt="${esc(m.n)}" loading="lazy"><div class="b"><h3>${esc(m.n)}</h3>${m.d?`<p>${esc(m.d)}</p>`:""}<div class="r"><b>${fmt(m.p)}</b><button class="add" data-m="${MENU.indexOf(m)}">Sifariş et</button></div></div></article>`).join(""):`<p class="empty">Heç nə tapılmadı.</p>`}
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(b){cat=b.dataset.c;$("#q").value="";rTabs();rGrid()}});
+$("#q").addEventListener("input",rGrid);
+$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){const m=MENU[+b.dataset.m];wa(`Salam! Sifariş vermək istəyirəm: ${m.n} (${fmt(m.p)})`)}});
+
+/* delivery */
+$("#zone").innerHTML=ZONES.map((z,i)=>`<option value="${i}">${z[0]}</option>`).join("");
+function rZone(){const z=ZONES[+$("#zone").value];$("#dprice").textContent=z[1]?fmt(z[1]):"Pulsuz";$("#dtime").textContent=z[2]+" dəq";rSum()}
+$("#zone").addEventListener("input",rZone);
+
+/* forms */
+$("#corp").addEventListener("submit",e=>{e.preventDefault();wa(`Salam! Korporativ sifariş:\nŞirkət: ${$("#cn").value}\nNəfər: ${$("#cq").value}\nTarix: ${$("#cd").value}\nMəhsul: ${$("#ct").value}\n${$("#cm").value}`)});
+$("#rem").addEventListener("submit",e=>{e.preventDefault();toast(lang==="az"?"Bu funksiya tezliklə aktiv olacaq.":lang==="ru"?"Функция скоро появится.":"Coming soon.")});
+
+/* language */
+function setLang(l){lang=l;document.documentElement.lang=l;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
+ document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;e.textContent=l==="az"?AZ[k]:(T[l][k]||AZ[k])});rExtra();cd()}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
+
+rTabs();rGrid();rZone();rAll();cd();setInterval(cd,6e4);
+}
 </script>
 </body>
 </html>
