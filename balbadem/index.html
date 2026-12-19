@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BalBadem — Şirniyyat evi | Bakı</title>
+<meta name="description" content="Sifarişlə tortlar və fototortlar. İstədiyiniz dizaynı deyin, biz hazırlayaq.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fff8f1; --paper:#ffffff; --ink:#3b2a22; --muted:#7a6558;
+    --rose:#e0b48a; --rose-d:#9c5b2e; --honey:#e9b44c; --line:#f0e2d6;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+  /* demo badge */
+  .demo-badge{position:fixed;left:12px;bottom:12px;z-index:50;background:rgba(59,42,34,.85);color:#fff;
+    font-size:12px;padding:6px 10px;border-radius:999px;letter-spacing:.02em}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:40;background:rgba(255,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:"Playfair Display",serif;font-size:24px;font-weight:700;color:var(--rose-d)}
+  .logo span{color:var(--honey)}
+  .nav-links{display:flex;gap:24px;font-size:15px;color:var(--muted)}
+  .nav-links a:hover{color:var(--rose-d)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-weight:600;
+    padding:12px 20px;border-radius:999px;border:0;cursor:pointer;font-size:15px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(37,211,102,.35)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+  .btn svg{width:18px;height:18px}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  /* hero */
+  .hero{padding:72px 0 56px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .eyebrow{display:inline-block;background:#fde7e9;color:var(--rose-d);font-weight:600;font-size:13px;
+    padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  .hero h1{font-size:clamp(36px,5vw,56px);margin-bottom:18px}
+  .hero h1 em{font-style:normal;color:var(--rose-d)}
+  .hero p{font-size:18px;color:var(--muted);max-width:480px;margin-bottom:28px}
+  .hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+  .facts{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
+  .facts div{font-size:14px;color:var(--muted)}
+  .facts b{display:block;font-size:18px;color:var(--ink)}
+  .hero-art{aspect-ratio:1;border-radius:32px;background:
+      radial-gradient(circle at 30% 25%,#ffe3e6 0 30%,transparent 31%),
+      radial-gradient(circle at 75% 70%,#fff0cf 0 28%,transparent 29%),
+      linear-gradient(135deg,#fbd5da,#f8e3c8);display:grid;place-items:center;box-shadow:0 20px 60px rgba(201,111,123,.18)}
+  .hero-art svg{width:72%}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art{max-width:420px;margin:0 auto}}
+
+  /* sections */
+  section{padding:72px 0}
+  .head{text-align:center;max-width:620px;margin:0 auto 44px}
+  .head h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+  .head p{color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(59,42,34,.08)}
+  .card .pic{height:170px;display:grid;place-items:center}
+  .card .pic svg{width:96px;height:96px}
+  .card .body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{font-size:21px}
+  .card p{color:var(--muted);font-size:15px;flex:1}
+  .card .order{margin-top:10px;font-weight:600;color:var(--rose-d);display:inline-flex;gap:6px;align-items:center;cursor:pointer;background:none;border:0;font-size:15px;font-family:inherit;padding:0;text-align:left}
+  .p1{background:linear-gradient(135deg,#fde2e6,#fbd0d6)}
+  .p2{background:linear-gradient(135deg,#fff1d6,#fde3b1)}
+  .p3{background:linear-gradient(135deg,#e4f3e6,#cfe9d4)}
+  .p4{background:linear-gradient(135deg,#efe2d6,#dcc3ad)}
+
+  /* steps */
+  .steps{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .step-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;counter-reset:s}
+  .step{padding:24px;border-radius:var(--radius);background:var(--cream)}
+  .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;
+    border-radius:50%;background:var(--rose);color:#fff;font-weight:700;margin-bottom:14px}
+  .step h3{font-size:19px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:15px}
+
+  /* order form */
+  .order-box{max-width:640px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:32px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:560px){.row{grid-template-columns:1fr}}
+  label{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:var(--cream);color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--rose);border-color:transparent}
+  .field{margin-bottom:14px}
+  .order-box .btn{width:100%;justify-content:center;margin-top:6px;padding:14px}
+  .hint{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .info{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .info small{color:var(--muted);display:block;margin-bottom:4px}
+  .info b{font-size:17px}
+
+  footer{padding:32px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25D366;
+    display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+
+<div class="demo-badge">Demo nümunə</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">Bal<span>Badem</span></a>
+    <div class="nav-links">
+      <a href="#mehsullar">Məhsullar</a>
+      <a href="#necə">Necə sifariş edim?</a>
+      <a href="#sifaris">Sifariş</a>
+      <a href="#elaqe">Əlaqə</a>
+    </div>
+    <button class="btn" data-wa="Salam! Sifariş vermək istəyirəm.">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.9 11.9 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg>
+      Sifariş et
+    </button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Yasamal · Sifarişlə tortlar</span>
+      <h1>Hər bayram üçün <em>öz tortunuz</em></h1>
+      <p>Sifarişlə tortlar və fototortlar. İstədiyiniz dizaynı deyin, biz hazırlayaq.</p>
+      <div class="actions">
+        <button class="btn" data-wa="Salam! Tort sifariş etmək istəyirəm.">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+          WhatsApp-da yazın
+        </button>
+        <a class="btn ghost" href="#mehsullar">Məhsullara bax</a>
+      </div>
+      <div class="facts">
+        <div><b>Sifarişlə</b>hər dizayn</div>
+        <div><b>Fototort</b>istənilən şəkillə</div>
+        <div><b>Yasamal</b>Bakı</div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <ellipse cx="100" cy="168" rx="78" ry="10" fill="#c96f7b" opacity=".15"/>
+        <rect x="38" y="108" width="124" height="56" rx="10" fill="#fff"/>
+        <rect x="38" y="108" width="124" height="14" rx="7" fill="#f6c7cd"/>
+        <rect x="52" y="66" width="96" height="46" rx="10" fill="#fde3b1"/>
+        <path d="M52 76c8 8 16 0 24 0s16 8 24 0 16 8 24 0 16 8 24 0v-2a10 10 0 0 0-10-8H62a10 10 0 0 0-10 8Z" fill="#e8a0a8"/>
+        <rect x="96" y="40" width="8" height="26" rx="3" fill="#e9b44c"/>
+        <path d="M100 26c6 6 6 12 0 14-6-2-6-8 0-14Z" fill="#f59e0b"/>
+        <circle cx="66" cy="136" r="5" fill="#e8a0a8"/><circle cx="100" cy="140" r="5" fill="#e9b44c"/><circle cx="134" cy="136" r="5" fill="#e8a0a8"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section id="mehsullar">
+  <div class="wrap">
+    <div class="head">
+      <h2>Məhsullarımız</h2>
+      <p>Hər sifariş təzə hazırlanır. Qiymət ölçüyə və dizayna görə dəyişir. Yazın, dərhal deyək.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="pic p1"><svg viewBox="0 0 64 64"><rect x="10" y="30" width="44" height="22" rx="5" fill="#fff"/><rect x="16" y="16" width="32" height="16" rx="5" fill="#f6c7cd"/><rect x="30" y="6" width="4" height="10" rx="2" fill="#e9b44c"/></svg></div>
+        <div class="body">
+          <h3>Sifarişlə tortlar</h3>
+          <p>Ad günü, nişan, toy və ildönümü üçün istədiyiniz dizaynda tortlar.</p>
+          <button class="order" data-wa="Salam! Sifarişlə tortlar haqqında məlumat almaq istəyirəm.">Qiymət soruş →</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic p2"><svg viewBox="0 0 64 64"><rect x="10" y="22" width="44" height="30" rx="6" fill="#fff"/><rect x="18" y="28" width="28" height="18" rx="3" fill="#fde3b1"/><circle cx="26" cy="35" r="3" fill="#e9b44c"/><path d="M20 44l8-7 6 5 4-3 6 5Z" fill="#c96f7b"/></svg></div>
+        <div class="body">
+          <h3>Fototortlar</h3>
+          <p>Sevdiyiniz şəkli tortun üzərinə köçürürük. Uşaq bayramları üçün ideal.</p>
+          <button class="order" data-wa="Salam! Fototortlar haqqında məlumat almaq istəyirəm.">Qiymət soruş →</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pic p2"><svg viewBox="0 0 64 64"><circle cx="24" cy="34" r="10" fill="#fff"/><circle cx="40" cy="34" r="10" fill="#fde3b1"/><circle cx="24" cy="34" r="3" fill="#e8a0a8"/><circle cx="40" cy="34" r="3" fill="#c96f7b"/></svg></div>
+        <div class="body">
+          <h3>Qənnadı məmulatları</h3>
+          <p>Pirojnalar, peçenyelər və gündəlik çay şirniyyatları.</p>
+          <button class="order" data-wa="Salam! Qənnadı məmulatları haqqında məlumat almaq istəyirəm.">Qiymət soruş →</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="necə">
+  <div class="wrap">
+    <div class="head">
+      <h2>Necə sifariş edim?</h2>
+      <p>Üç addım, bir neçə dəqiqə.</p>
+    </div>
+    <div class="step-grid">
+      <div class="step"><h3>Seçin</h3><p>Tortu, ölçünü və dizaynı seçin. Nümunə şəkliniz varsa, göndərin.</p></div>
+      <div class="step"><h3>Yazın</h3><p>Aşağıdakı formu doldurun. Sifarişiniz birbaşa WhatsApp-a gəlir.</p></div>
+      <div class="step"><h3>Qəbul edin</h3><p>Təyin etdiyiniz gün və saatda tortunuz hazır olur və ya çatdırılır.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sifaris">
+  <div class="wrap">
+    <div class="head">
+      <h2>Sifariş formu</h2>
+      <p>Formu doldurun, "Göndər" basın. Mesaj hazır şəkildə WhatsApp-da açılacaq.</p>
+    </div>
+    <form class="order-box" id="orderForm">
+      <div class="row">
+        <div class="field"><label for="ad">Adınız</label><input id="ad" required placeholder="Məs. Aynur"></div>
+        <div class="field"><label for="tarix">Tarix</label><input id="tarix" type="date" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="mehsul">Məhsul</label>
+          <select id="mehsul">
+            <option>Sifarişlə tortlar</option><option>Fototortlar</option><option>Qənnadı məmulatları</option>
+          </select></div>
+        <div class="field"><label for="olcu">Ölçü / say</label><input id="olcu" placeholder="Məs. 2 kq, 10 nəfərlik"></div>
+      </div>
+      <div class="field"><label for="catdirilma">Çatdırılma</label>
+        <select id="catdirilma"><option>Gəlib götürəcəm</option><option>Çatdırılma lazımdır</option></select></div>
+      <div class="field"><label for="qeyd">İstəkləriniz</label><textarea id="qeyd" rows="3" placeholder="Rəng, yazı, dad, dizayn..."></textarea></div>
+      <button type="submit" class="btn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+        WhatsApp-a göndər
+      </button>
+      <p class="hint">Sifarişi təsdiqləmək üçün sizinlə əlaqə saxlayacağıq.</p>
+    </form>
+  </div>
+</section>
+
+<section id="elaqe">
+  <div class="wrap">
+    <div class="head"><h2>Əlaqə</h2></div>
+    <div class="contact-grid">
+      <div class="info"><small>Ünvan</small><b>Abbas Mirzə Şərifzadə küç. 162, Bakı</b></div>
+      <div class="info"><small>Sifariş</small><b>WhatsApp və Instagram</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>© BalBadem · Şirniyyat evi · Bakı</footer>
+
+<a class="wa-float" href="#" data-wa="Salam! Sifariş vermək istəyirəm." aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.9 11.9 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg>
+</a>
+
+<script>
+  // Mağazanın WhatsApp nömrəsi (994 ilə, boşluqsuz). Məs: "994501234567"
+  const WA_NUMBER = "";
+
+  function openWA(text){
+    const base = WA_NUMBER ? "https://wa.me/" + WA_NUMBER : "https://wa.me/";
+    window.open(base + "?text=" + encodeURIComponent(text), "_blank");
+  }
+  document.querySelectorAll("[data-wa]").forEach(el=>{
+    el.addEventListener("click", e=>{ e.preventDefault(); openWA(el.dataset.wa); });
+  });
+  document.getElementById("orderForm").addEventListener("submit", e=>{
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const msg = [
+      "Salam! Sifariş vermək istəyirəm:",
+      "Ad: " + v("ad"),
+      "Tarix: " + v("tarix"),
+      "Məhsul: " + v("mehsul"),
+      v("olcu") ? "Ölçü / say: " + v("olcu") : "",
+      "Çatdırılma: " + v("catdirilma"),
+      v("qeyd") ? "İstək: " + v("qeyd") : ""
+    ].filter(Boolean).join("\n");
+    openWA(msg);
+  });
+  // tarix sahəsində keçmiş günləri bağla
+  document.getElementById("tarix").min = new Date().toISOString().split("T")[0];
+</script>
+</body>
+</html>
