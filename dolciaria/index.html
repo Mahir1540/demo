@@ -662,7 +662,7 @@ const AYS=["yanvar","fevral","mart","aprel","may","iyun","iyul","avqust","sentya
 function human(i){const [y,m,d]=i.split("-");return (+d)+" "+AYS[+m-1]}
 $("#date").min=plus(2);
 function bakuHM(){const [h,m]=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Baku",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date()).split(":").map(Number);return h*60+m}
-function ready(){const t=bakuHM();if(t<550)return ["✓ Bu gün 09:10-dən hazır",""];if(t<1200)return ["✓ Bu gün götürə bilərsiniz",""];return ["Sabah 09:10-dən hazır","later"]}
+function ready(){const t=bakuHM();if(t<550)return ["✓ Bu gün 09:10-dan hazır",""];if(t<1200)return ["✓ Bu gün götürə bilərsiniz",""];return ["Sabah 09:10-dan hazır","later"]}
 function rVit(){const pool=MENU.map((m,i)=>i).filter(i=>!/Digər|içki|drink|coffee|qəhvə|çay|tea|bar|sendvi|yemək|bowl|salat|lunch|qəlyanalt|kombo|heroes|offer|yogurt|accessoir/i.test(MENU[i].c));const day=Math.floor((today-new Date(today.getFullYear(),0,0))/864e5);
  const pick=[];for(let k=0;pick.length<8&&k<pool.length*3;k++){const i=pool[(day*7+k*11)%pool.length];if(!pick.includes(i))pick.push(i)}
  $("#vrow").innerHTML=pick.map(i=>{const m=MENU[i];return `<div><img src="img/${esc(m.i)}" alt="${esc(m.n)}" loading="lazy"><div class="vb"><b>${esc(m.n)}</b><div><strong>${fmt(m.p)}</strong><button data-v="${i}">Səbətə</button></div></div></div>`}).join("")}
