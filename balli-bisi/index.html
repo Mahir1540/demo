@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Balli Bisi tortları</title>
-<meta name="claude:search" content="Balli Bisi şirniyyat evinin demo saytı: tort konstruktoru, səbət, menyu, bayram təqvimi, ölçü bələdçisi, filiallar və sahib üçün təqdimat bölməsi. Sifarişlər WhatsApp-a göndərilir. Moruq rəngli, şəkilli, premium şirniyyat butiki üslubunda.">
 <meta name="description" content="Balli Bisi — Bakıda tortlar, əl işi şokolad və xüsusi sifarişlə tortlar. Tortunuzu yığın, WhatsApp ilə sifariş edin.">
 <meta property="og:title" content="Balli Bisi — tortlar və şokolad, Bakı">
 <meta property="og:description" content="Tortunuzu yığın, WhatsApp ilə sifariş edin. Bakı daxili çatdırılma.">
@@ -205,6 +204,23 @@ details p{margin-top:10px;color:var(--muted)}
 .offer h3{font-size:28px}
 .offer p{color:#f3cfd8}
 .offer .price{font:700 48px Fraunces,serif;color:var(--honey);line-height:1}
+.intro{max-width:780px}.intro .lead{color:#e9cbd3;margin-top:12px}.intro .lead b{color:#fff}
+.forowner .sub{margin-top:54px;font-size:clamp(26px,3.4vw,38px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0 50px}
+@media(max-width:800px){.steps{grid-template-columns:1fr}}
+.steps>div{background:#241016;border:1px solid #3a1a24;border-radius:20px;padding:22px;display:grid;gap:8px}
+.steps i{font-style:normal;width:38px;height:38px;border-radius:50%;background:var(--honey);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.steps b{font-size:19px}.steps span{color:#d9b7c0;line-height:1.5}
+.forowner h3.sm{font-size:20px;margin-top:22px;color:var(--honey)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 10px}
+.chips span{background:#241016;border:1px solid #3a1a24;border-radius:999px;padding:9px 15px;font-size:15px;color:#f3dfe4}
+.offer .ot ul{list-style:none;display:grid;gap:9px;margin-top:12px;color:#f3cfd8}
+.offer .ot li{padding-left:26px;position:relative}.offer .ot li::before{content:"✓";position:absolute;left:0;color:var(--honey);font-weight:800}
+.offer .ot b{color:#fff}
+.offer .ob{display:grid;justify-items:center;gap:6px;text-align:center;min-width:240px}
+.offer .ob .from{font-size:13px;color:#f3cfd8;text-transform:uppercase;letter-spacing:.06em}
+.offer .ob .btn{margin-top:10px}.offer .ob small{color:#f3cfd8;font-size:13px;max-width:240px}
+@media(max-width:700px){.offer{flex-direction:column;align-items:stretch}.offer .ob{min-width:0}}
 .qrrow{display:flex;gap:18px;align-items:center;margin-top:22px;flex-wrap:wrap}
 .qrrow img{width:110px;height:110px;background:#fff;border-radius:14px;padding:6px}
 .qrrow a{color:var(--honey);font-weight:700}
@@ -239,15 +255,15 @@ footer .logo{color:#fff;font-size:22px}
 .qrfloat img{width:126px;height:126px}
 .qrfloat button{position:absolute;top:4px;right:4px;border:0;background:none;font-size:18px;cursor:pointer;width:28px;height:28px}
 @media(max-width:1100px),(pointer:coarse){.qrfloat{display:none}}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;z-index:70;transition:transform .3s;font-weight:600}
-.toast.show{transform:translate(-50%,0)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;z-index:70;transition:transform .3s,opacity .3s;font-weight:600;opacity:0;pointer-events:none}
+.toast.show{transform:translate(-50%,0);opacity:1}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <div class="owner">
   <span class="addr"><svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 0 1 6 0v3Z"/></svg>ballibisi.az</span>
-  <span>Bu sayt <b>Balli Bisi</b> üçün xüsusi hazırlanıb. <a href="#sahib">Sahib üçün məlumat ↓</a></span>
+  <span>Hörmətli <b>Balli Bisi</b> rəhbərliyi, bu, sizin üçün hazırladığımız <b>nümunə saytdır</b>. <a href="#sahib">Nə olduğunu və necə işlədiyini oxuyun ↓</a></span>
 </div>
 
 <nav><div class="in">
@@ -342,26 +358,63 @@ footer .logo{color:#fff;font-size:22px}
 </div></section>
 
 <section class="band forowner" id="sahib"><div class="in">
-  <span class="tag">Sahib üçün · müştərilər bu hissəni görməyəcək</span>
+  <span class="tag">Balli Bisi rəhbərliyi üçün izah</span>
+  <div class="intro">
+    <h2>Bu sayt nədir?</h2>
+    <p class="lead">Bu, <b>Balli Bisi üçün xüsusi hazırladığımız nümunə saytdır</b>. Yuxarıda gördüyünüz menyu, şəkillər və qiymətlər sizin Wolt səhifənizdən götürülüb. Sayt hələ heç yerdə yayımlanmayıb, onu yalnız siz görürsünüz.</p>
+    <p class="lead">Bəyənsəniz, sayt <b>öz domeninizdə (məsələn, ballibisi.az)</b> açılacaq. Müştəriləriniz Instagram-dakı linkdən, vitrindəki QR koddan və ya Google-dan girib birbaşa sizdən sifariş verəcək.</p>
+  </div>
+
+  <h2 class="sub">Necə işləyir?</h2>
+  <div class="steps">
+    <div><i>1</i><b>Müştəri saytı açır</b><span>Instagram-dakı linkdən, QR koddan və ya Google-da "Balli Bisi" yazaraq.</span></div>
+    <div><i>2</i><b>Tortunu seçir</b><span>Dad, ölçü, tarix və tortun üstündəki yazını seçir, qiyməti dərhal görür, səbətə atır.</span></div>
+    <div><i>3</i><b>Sifariş sizə gəlir</b><span>"Sifariş et" düyməsini basır, sifariş WhatsApp-ınıza hazır mesaj kimi düşür. Siz sadəcə təsdiqləyirsiniz.</span></div>
+  </div>
+
   <div class="og">
     <div class="phone"><div class="screen">
       <div class="wah"><i></i><div><b>Yeni müştəri</b><small>WhatsApp</small></div></div>
       <div class="chat"><div class="msg" id="demoMsg"></div></div>
     </div></div>
     <div>
-      <h2>Sifariş sizə belə gələcək</h2>
-      <p class="lead" style="color:#d9b7c0">Müştəri saytda seçir, sifariş WhatsApp-ınıza hazır mesaj kimi düşür. Telefonla uzun danışıqlara ehtiyac qalmır.</p>
+      <h2>Sifariş WhatsApp-ınıza belə gələcək</h2>
+      <p class="lead" style="color:#d9b7c0">Solda real nümunədir: müştərinin seçdiyi hər şey bir mesajda yazılı gəlir. Telefonda uzun-uzun soruşmağa, səhv başa düşməyə ehtiyac qalmır.</p>
+      <h3 class="sm">Sizin üçün faydası</h3>
       <ul class="ol">
-        <li><span><b>Hər şey bir mesajda:</b> dad, ölçü, tarix, yazı, ünvan və məbləğ.</span></li>
-        <li><span><b>Komissiyasız:</b> saytdan gələn sifarişə heç kim faiz almır.</span></li>
-        <li><span><b>Müştəri sizdə qalır:</b> nömrəsi sizdədir, bayramda yenidən yaza bilərsiniz.</span></li>
+        <li><span><b>Komissiya yoxdur:</b> saytdan gələn sifarişə heç kim faiz kəsmir, bütün məbləğ sizə qalır.</span></li>
+        <li><span><b>Müştəri sizin olur:</b> nömrəsi sizdə qalır, bayramlarda özünüz yaza bilərsiniz.</span></li>
+        <li><span><b>Google-da tapılırsınız:</b> "Bakıda tort sifarişi" axtaranlar sizin saytınıza düşə bilər.</span></li>
+        <li><span><b>3 dildə:</b> Azərbaycan, rus və ingilis dilində, turistlər də rahat sifariş verir.</span></li>
+        <li><span><b>Gecə də sifariş qəbul olunur:</b> siz bağlı olanda belə müştəri sifarişini yazıb göndərir.</span></li>
       </ul>
-      <div class="qrrow"><img src="img/qr-cap.png" alt="QR kod"><div><b>Vitrin və qutular üçün QR kod</b><br><span style="color:#d9b7c0">Müştəri skan edir, menyu açılır.</span><br><a href="img/qr-cap.png" download>QR kodu yüklə</a></div></div>
     </div>
   </div>
+
+  <h2 class="sub">Saytda müştəri üçün nələr var?</h2>
+  <div class="chips">
+    <span>🎂 Öz tortunu yığmaq</span><span>🛒 Səbət və sifariş</span><span>🎁 Hədiyyə kimi göndərmək</span><span>📏 Neçə nəfərə hansı ölçü</span><span>📅 Bayramlara əvvəlcədən sifariş</span><span>♥ Seçilmişlər və sifarişi təkrarlamaq</span><span>💰 Büdcəyə görə seçim</span><span>🕗 "Açıqdır / Bağlıdır" statusu</span><span>📍 Filiallar Google Maps və Waze-də</span><span>🏢 Korporativ sifariş</span><span>❓ Tez-tez verilən suallar</span><span>🌐 3 dil</span>
+  </div>
+
+  <div class="qrrow"><img src="img/qr-cap.png" alt="QR kod"><div><b>Hədiyyə: vitrin və tort qutuları üçün QR kod</b><br><span style="color:#d9b7c0">Çap edib vitrinə və ya qutuya yapışdırırsınız. Müştəri telefonla skan edir, menyunuz açılır.</span><br><a href="img/qr-cap.png" download>QR kodu yüklə</a></div></div>
+
   <div class="offer">
-    <div><h3>Bu sayt sizin olsun</h3><p>Öz domeniniz, öz şəkilləriniz və qiymətlərinizlə. 3 günə hazır, 1 il domen və hostinq daxil.</p></div>
-    <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap"><span class="price">300 ₼</span><button class="btn honey" id="want">Bu saytı istəyirəm</button></div>
+    <div class="ot">
+      <h3>Bu sayt sizin olsun</h3>
+      <ul>
+        <li>Öz domeniniz (məsələn, ballibisi.az), <b>1 il domen və hostinq daxil</b></li>
+        <li>Dizayn, bölmələr və funksiyalar <b>istəyinizə uyğun</b> dəyişdirilir</li>
+        <li>Menyu, qiymətlər və şəkillər sizinlə birlikdə yoxlanılır</li>
+        <li>Sayt <b>2 həftədən başlayan müddətdə</b> tam hazır şəkildə təhvil verilir</li>
+      </ul>
+    </div>
+    <div class="ob">
+      <span class="from">qiymət</span>
+      <span class="price">300 ₼-dan</span>
+      <span class="from">istəyə uyğun dəyişir</span>
+      <button class="btn honey" id="want">Bu saytı istəyirəm</button>
+      <small>Düymə WhatsApp-ı açır, suallarınızı cavablandıraq</small>
+    </div>
   </div>
 </div></section>
 
