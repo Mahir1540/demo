@@ -15,7 +15,7 @@
 "openingHours":"Mo-Su 08:15-22:00","sameAs":["https://www.instagram.com/ballibisi/"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--berry:#6d1a36;--berry2:#8e2448;--blush:#f7dfe3;--blush2:#fbeef0;--honey:#f0b23a;--ink:#2a1018;--muted:#7b5a63;--line:#ecd3d8;--white:#fff;--ok:#1fae54}
 *{box-sizing:border-box;min-width:0;margin:0;padding:0}
@@ -242,6 +242,55 @@ details p{margin-top:10px;color:var(--muted)}
 footer{background:var(--berry);color:#f3cfd8;padding:36px max(5vw,16px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
 footer .logo{color:#fff;font-size:22px}
 
+
+/* new features */
+.cprev{position:relative;margin-bottom:18px}.sum .cprev img{margin-bottom:0}
+#ptext{position:absolute;left:8%;right:8%;top:50%;transform:translateY(-50%) rotate(-4deg);text-align:center;font:400 clamp(26px,3.2vw,40px)/1.1 "Great Vibes",cursive;color:#fffaf0;text-shadow:0 2px 3px rgba(60,10,25,.9),0 0 14px rgba(60,10,25,.6);pointer-events:none;word-break:break-word}
+.dmin{display:block;font-size:13px;color:var(--muted);margin-top:6px}.dmin.bad{color:#c0392b;font-weight:700}
+.ready{font-size:12.5px;font-weight:700;color:#178f45}.ready.later{color:#b26a00}
+.vit{background:var(--blush2);border-radius:22px;padding:20px;margin-bottom:28px}
+.vit .vh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.vit h3{font-size:24px}.vit .vh span{font-size:14px;color:#178f45;font-weight:700}
+.vrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,1fr);gap:14px;overflow-x:auto;margin-top:14px;padding-bottom:6px;scroll-snap-type:x mandatory}
+.vrow>div{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);scroll-snap-align:start;display:flex;flex-direction:column}
+.vrow img{aspect-ratio:1;object-fit:cover;width:100%}
+.vrow .vb{padding:10px 12px;display:grid;gap:4px;flex:1}.vrow .vb b{font-size:14px;line-height:1.3}
+.vrow .vb div{display:flex;justify-content:space-between;align-items:center;margin-top:auto}.vrow .vb strong{color:var(--berry);font-family:Fraunces,serif;font-size:18px}
+.vrow button{border:0;background:var(--berry);color:#fff;border-radius:999px;min-height:36px;padding:0 12px;font-weight:700;cursor:pointer;font-size:13px}
+.pk{background:#fff}
+.pkgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:26px}
+@media(max-width:900px){.pkgrid{grid-template-columns:1fr}}
+.pbox{border:1px solid var(--line);border-radius:24px;padding:24px;background:var(--blush2);display:grid;gap:14px;align-content:start}
+.pbox h3{font-size:26px}
+.popt{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.popt button{border:2px solid var(--line);background:#fff;border-radius:16px;padding:14px;cursor:pointer;text-align:left;font-weight:700;color:var(--ink)}
+.popt button.on{border-color:var(--berry);background:var(--blush)}
+.popt small{display:block;font-weight:500;color:var(--muted)}
+.pbox ul{list-style:none;display:grid;gap:6px}.pbox li{padding-left:24px;position:relative}.pbox li::before{content:"✓";position:absolute;left:0;color:var(--berry);font-weight:800}
+.ptot{display:flex;justify-content:space-between;align-items:center;font-weight:700}.ptot b{font:700 30px Fraunces,serif;color:var(--berry)}
+.pbox label{font-weight:700;font-size:14px;display:block;margin-bottom:4px}
+.pbox input,.pbox select,.bdf input{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;min-height:46px;background:#fff;color:var(--ink)}
+.gcard{border-radius:20px;padding:24px;color:#fff;background:linear-gradient(135deg,var(--berry),#a8325a 60%,#d9667f);aspect-ratio:1.7;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 40px rgba(109,26,54,.3);position:relative;overflow:hidden}
+.gcard::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(240,178,58,.25)}
+.gcard .gl{font:700 22px Fraunces,serif}.gcard .gl b{color:var(--honey)}
+.gcard .ga{font:700 46px Fraunces,serif;color:var(--honey);line-height:1}
+.gcard small{opacity:.85;font-size:13px}.gcard .gm{font-family:"Great Vibes",cursive;font-size:clamp(28px,3vw,38px);line-height:1.1;position:relative;z-index:1}
+.amts{display:flex;gap:8px;flex-wrap:wrap}.amts button{border:2px solid var(--line);background:#fff;border-radius:999px;min-height:44px;padding:0 18px;font-weight:700;cursor:pointer;color:var(--ink)}.amts button.on{border-color:var(--berry);background:var(--berry);color:#fff}
+.row2{display:flex;gap:10px;flex-wrap:wrap}.row2 .btn{flex:1}
+.bd{background:var(--berry);color:#fff}
+.bdg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
+@media(max-width:900px){.bdg{grid-template-columns:1fr}}
+.bd .lead{color:#f3cfd8}
+.bdf{background:#fff;color:var(--ink);border-radius:22px;padding:22px;display:grid;gap:12px}
+.bdf label{font-weight:700;font-size:14px}
+.bdl{display:grid;gap:8px;margin-top:6px}
+.bdl div{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--blush2);border-radius:12px;padding:10px 12px;font-size:14px}
+.bdl a{color:var(--berry);font-weight:700;white-space:nowrap}
+.fee{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-bottom:6px}
+.modal{position:fixed;inset:0;background:rgba(30,8,15,.55);display:grid;place-items:center;z-index:90;padding:16px}
+.modal>div{background:#fff;border-radius:24px;padding:28px;max-width:420px;text-align:center;display:grid;gap:12px}
+.modal h3{font-size:28px}.modal p{color:var(--muted)}
+.stars{font-size:30px;color:var(--honey);letter-spacing:4px}
 /* cart drawer */
 .shade{position:fixed;inset:0;background:rgba(20,7,12,.5);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
 .drawer{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:#fff;z-index:61;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column}
@@ -308,6 +357,15 @@ footer .logo{color:#fff;font-size:22px}
   <div class="hlist" id="hol"></div>
 </div></section>
 
+<section class="band bd" id="adgunu"><div class="in bdg">
+  <div><h2>Yaxınlarınızın ad gününü unutmayın</h2><p class="lead">Adı və tarixi yazın, telefonunuzun təqviminə əlavə edin. Ad günündən 3 gün əvvəl telefonunuz xatırladacaq, tortu vaxtında sifariş edəcəksiniz.</p></div>
+  <div class="bdf">
+    <div class="two"><div><label for="bdn">Kimin ad günüdür?</label><input id="bdn" maxlength="30" placeholder="Məs: Anam"></div><div><label for="bdd">Tarix</label><input id="bdd" type="date"></div></div>
+    <button class="btn berry" id="bdadd">📅 Təqvimə əlavə et</button>
+    <div class="bdl" id="bdl"></div>
+  </div>
+</div></section>
+
 <section class="band builder" id="konstruktor"><div class="in">
   <h2 data-t="bh">Öz tortunu yığ</h2>
   <p class="lead" data-t="bp">Dörd addım. Qiymət dərhal hesablanır, tortu səbətə atın və ya birbaşa WhatsApp-a göndərin.</p>
@@ -318,14 +376,14 @@ footer .logo{color:#fff;font-size:22px}
         <div class="guide"><label for="guests" style="margin:0" data-t="gq">Neçə qonaq olacaq?</label><input id="guests" type="number" min="1" max="200" value="10"><span id="gres"></span></div></div>
       <div class="step"><h3><i>3</i><span data-t="st3">Əlavələr</span></h3><div class="chips" id="extra"></div><p class="note" data-t="exn">Əlavələrin qiymətləri nümunədir.</p></div>
       <div class="step"><h3><i>4</i><span data-t="st4">Tarix və yazı</span></h3>
-        <div class="two"><div><label for="date" data-t="ld">Tarix</label><input type="date" id="date"></div>
+        <div class="two"><div><label for="date" data-t="ld">Tarix</label><input type="date" id="date"><small class="dmin" id="dmin"></small></div>
         <div><label for="text" data-t="lt">Tortun üzərindəki yazı</label><input id="text" maxlength="40" placeholder="Ad günün mübarək, Aysel!"></div></div>
         <div style="margin-top:14px"><label for="file" data-t="lf">Nümunə şəkil (istəyə görə)</label>
           <label class="drop" for="file"><img id="prev" alt="" hidden><span data-t="df">Bəyəndiyiniz dizaynın şəklini seçin. WhatsApp-da göndərəcəksiniz.</span><input type="file" id="file" accept="image/*"></label></div>
       </div>
     </div>
     <aside class="sum">
-      <img id="simg" src="" alt="">
+      <div class="cprev"><img id="simg" src="" alt=""><span id="ptext"></span></div>
       <h3 id="stitle"></h3>
       <ul id="slist"></ul>
       <div class="total"><span data-t="tot">Cəmi</span><b id="stotal"></b></div>
@@ -335,7 +393,32 @@ footer .logo{color:#fff;font-size:22px}
   </div>
 </div></section>
 
+<section class="band pk" id="paketler"><div class="in">
+  <h2>Hazır paketlər və hədiyyə kartı</h2>
+  <p class="lead">Hər şeyi ayrı-ayrı yığmağa ehtiyac yoxdur: uşaq ad günü üçün hazır dəst seçin və ya sevdiyiniz insana hədiyyə kartı göndərin.</p>
+  <div class="pkgrid">
+    <div class="pbox">
+      <h3>🎈 Uşaq ad günü paketi</h3>
+      <div class="popt" id="popt"><button class="on" data-k="10">10 uşaq<small>1 tort, 1 ekler dəsti</small></button><button data-k="20">20 uşaq<small>2 tort, 2 ekler dəsti</small></button></div>
+      <div><label for="pflav">Tortun dadı</label><select id="pflav"></select></div>
+      <ul id="plist"></ul>
+      <div class="ptot"><span>Paketin qiyməti</span><b id="ptot"></b></div>
+      <button class="btn honey" id="padd">Paketi səbətə at</button>
+      <p class="note" style="margin:0">Paketin tərkibi nümunədir, qiymət menyudakı məhsullardan hesablanır.</p>
+    </div>
+    <div class="pbox">
+      <h3>🎁 Hədiyyə kartı</h3>
+      <div class="gcard"><div class="gl">Balli <b>Bisi</b> <small style="display:block;font:500 13px Manrope">Hədiyyə kartı</small></div><div class="gm" id="gcm">Ad günün mübarək!</div><div style="display:flex;justify-content:space-between;align-items:end;gap:10px"><div><small>Kimə: <b id="gcto">—</b></small><br><small>Kimdən: <b id="gcfr">—</b></small></div><div class="ga" id="gca">50 ₼</div></div></div>
+      <div class="amts" id="amts"><button data-a="25">25 ₼</button><button class="on" data-a="50">50 ₼</button><button data-a="100">100 ₼</button><button data-a="150">150 ₼</button></div>
+      <div class="two"><div><label for="gto">Kimə</label><input id="gto" maxlength="24" placeholder="Leyla"></div><div><label for="gfr">Kimdən</label><input id="gfr" maxlength="24" placeholder="Rəşad"></div></div>
+      <div><label for="gms">Arzu</label><input id="gms" maxlength="40" value="Ad günün mübarək!"></div>
+      <div class="row2"><button class="btn berry" id="gcadd">Səbətə at</button><button class="btn line" id="gcsh" style="color:var(--berry)">Dosta göndər</button></div>
+    </div>
+  </div>
+</div></section>
+
 <section class="band" id="menyu"><div class="in">
+  <div class="vit"><div class="vh"><h3>Bu gün vitrində</h3><span>● Gözləmədən götürə bilərsiniz</span></div><div class="vrow" id="vrow"></div><p class="note">Nümunədir: bu siyahını biznes hər səhər telefondan yeniləyəcək.</p></div>
   <div class="again" id="again" hidden><span><b data-t="agt">Son sifarişiniz:</b> <span id="agl"></span></span><button class="btn berry" id="agb" data-t="agb">Təkrarla</button></div>
   <div class="mhead">
     <div><h2 data-t="mh">Menyu</h2><p class="lead" data-t="mp">Hazır tortlar, əl işi şokoladlar və quru meyvə dəstləri.</p></div>
@@ -407,7 +490,7 @@ footer .logo{color:#fff;font-size:22px}
 
   <h2 class="sub">Saytda müştəri üçün nələr var?</h2>
   <div class="chips">
-    <span>🎂 Öz tortunu yığmaq</span><span>🛒 Səbət və sifariş</span><span>🎁 Hədiyyə kimi göndərmək</span><span>📏 Neçə nəfərə hansı ölçü</span><span>📅 Bayramlara əvvəlcədən sifariş</span><span>♥ Seçilmişlər və sifarişi təkrarlamaq</span><span>💰 Büdcəyə görə seçim</span><span>🕗 "Açıqdır / Bağlıdır" statusu</span><span>📍 Filiallar Google Maps və Waze-də</span><span>🏢 Korporativ sifariş</span><span>❓ Tez-tez verilən suallar</span><span>🌐 3 dil</span>
+    <span>🎂 Öz tortunu yığmaq</span><span>🛒 Səbət və sifariş</span><span>🎁 Hədiyyə kimi göndərmək</span><span>📏 Neçə nəfərə hansı ölçü</span><span>📅 Bayramlara əvvəlcədən sifariş</span><span>♥ Seçilmişlər və sifarişi təkrarlamaq</span><span>💰 Büdcəyə görə seçim</span><span>🕗 "Açıqdır / Bağlıdır" statusu</span><span>📍 Filiallar Google Maps və Waze-də</span><span>🏢 Korporativ sifariş</span><span>❓ Tez-tez verilən suallar</span><span>🌐 3 dil</span><span>✍️ Yazının tortda canlı görünüşü</span><span>⏱ "Nə vaxt hazır olar?"</span><span>🔔 Ad günü xatırlatması</span><span>🎈 Uşaq ad günü paketi</span><span>🎟 Hədiyyə kartı</span><span>🚚 Rayona görə çatdırılma qiyməti</span><span>🧁 "Bu gün vitrində"</span><span>⭐ Google-da rəy düyməsi</span>
   </div>
 
   <div class="qrrow"><img src="img/qr-cap.png" alt="QR kod"><div><b>Hədiyyə: vitrin və tort qutuları üçün QR kod</b><br><span style="color:#d9b7c0">Çap edib vitrinə və ya qutuya yapışdırırsınız. Müştəri telefonla skan edir, menyunuz açılır.</span><br><a href="img/qr-cap.png" download>QR kodu yüklə</a></div></div>
@@ -415,7 +498,7 @@ footer .logo{color:#fff;font-size:22px}
   <div class="offer2">
     <h2 class="sub" style="margin-top:0">Bu sayt sizin olsun: tariflər</h2>
     <p class="lead" style="color:#d9b7c0">Bütün tariflərdə: <b style="color:#fff">1 il domen və hostinq</b>, telefona uyğun dizayn, menyu və qiymətlər sizinlə birlikdə yoxlanılır. Sayt <b style="color:#fff">2 həftədən başlayan müddətdə</b> tam hazır təhvil verilir. Dizayn və funksiyalar istəyinizə uyğun dəyişdirilə bilər.</p>
-    <div class="tiers"><div class="tier "><b class="tn">Başlanğıc</b><span class="td">Sadə vizit kartı sayt</span><span class="tp">150 ₼</span><ul><li>1 səhifəlik sayt</li><li>Menyu və şəkillər (30 məhsula qədər)</li><li>WhatsApp və zəng düyməsi</li><li>Ünvan xəritədə, iş saatları</li></ul><button class="btn line2 tbtn" data-tier="Başlanğıc">Bu tarifi seçirəm</button></div><div class="tier "><b class="tn">Standart</b><span class="td">Onlayn sifariş qəbul edən sayt</span><span class="tp">300 ₼</span><ul><li>Başlanğıcdakı hər şey</li><li>Tam menyu: kateqoriyalar, axtarış</li><li>Səbət, sifariş WhatsApp-a gəlir</li><li>“Açıqdır / Bağlıdır” statusu</li><li>Google üçün SEO, QR kod</li></ul><button class="btn line2 tbtn" data-tier="Standart">Bu tarifi seçirəm</button></div><div class="tier cur"><em>Bu demo bu tarifdir</em><b class="tn">Premium</b><span class="td">Bu demodakı sayt</span><span class="tp">600 ₼</span><ul><li>Standartdakı hər şey</li><li>Tort konstruktoru, ölçü bələdçisi</li><li>Hədiyyə göndərmə, çatdırılma tarixi</li><li>Bayram təqvimi, seçilmişlər</li><li>3 dil: AZ, RU, EN</li><li>Filiallar, korporativ forma, suallar</li></ul><button class="btn honey tbtn" data-tier="Premium">Bu tarifi seçirəm</button></div><div class="tier "><b class="tn">Biznes</b><span class="td">Tam idarə olunan sayt</span><span class="tp">900 ₼</span><ul><li>Premiumdakı hər şey</li><li>Menyu və qiymətləri özünüz dəyişirsiniz (idarə paneli)</li><li>Google Xəritələrdə biznes profili</li><li>3 ay texniki dəstək və dəyişikliklər</li></ul><button class="btn line2 tbtn" data-tier="Biznes">Bu tarifi seçirəm</button></div></div>
+    <div class="tiers"><div class="tier "><b class="tn">Başlanğıc</b><span class="td">Sadə vizit kartı sayt</span><span class="tp">150 ₼</span><ul><li>1 səhifəlik sayt</li><li>Menyu və şəkillər (30 məhsula qədər)</li><li>WhatsApp və zəng düyməsi</li><li>Ünvan xəritədə, iş saatları</li></ul><button class="btn line2 tbtn" data-tier="Başlanğıc">Bu tarifi seçirəm</button></div><div class="tier "><b class="tn">Standart</b><span class="td">Onlayn sifariş qəbul edən sayt</span><span class="tp">300 ₼</span><ul><li>Başlanğıcdakı hər şey</li><li>Tam menyu: kateqoriyalar, axtarış</li><li>Səbət, sifariş WhatsApp-a gəlir</li><li>“Açıqdır / Bağlıdır” statusu</li><li>Google üçün SEO, QR kod</li></ul><button class="btn line2 tbtn" data-tier="Standart">Bu tarifi seçirəm</button></div><div class="tier cur"><em>Bu demo bu tarifdir</em><b class="tn">Premium</b><span class="td">Bu demodakı sayt</span><span class="tp">600 ₼</span><ul><li>Standartdakı hər şey</li><li>Tort konstruktoru, ölçü bələdçisi</li><li>Hədiyyə göndərmə, çatdırılma tarixi</li><li>Bayram təqvimi, seçilmişlər</li><li>3 dil: AZ, RU, EN</li><li>Filiallar, korporativ forma, suallar</li><li>Uşaq paketi, hədiyyə kartı, ad günü xatırlatması</li></ul><button class="btn honey tbtn" data-tier="Premium">Bu tarifi seçirəm</button></div><div class="tier "><b class="tn">Biznes</b><span class="td">Tam idarə olunan sayt</span><span class="tp">900 ₼</span><ul><li>Premiumdakı hər şey</li><li>Menyu və qiymətləri özünüz dəyişirsiniz (idarə paneli)</li><li>Google Xəritələrdə biznes profili</li><li>3 ay texniki dəstək və dəyişikliklər</li></ul><button class="btn line2 tbtn" data-tier="Biznes">Bu tarifi seçirəm</button></div></div>
     <p class="tnote">Düymələr WhatsApp-ı açır. Hansı tarifin sizə uyğun olduğunu bilmirsinizsə, yazın, birlikdə seçək.</p>
   </div>
 </div></section>
@@ -429,7 +512,7 @@ footer .logo{color:#fff;font-size:22px}
     <div id="clist"></div>
     <div class="two"><div><label for="odate" data-t="ld">Tarix</label><input type="date" id="odate"></div>
     <div><label for="ohow" data-t="lh">Necə alacaqsınız?</label><select id="ohow"><option value="pick" data-t="o1">Gəlib götürəcəm</option><option value="del" data-t="o2">Çatdırılma</option></select></div></div>
-    <div id="addrw" hidden><label for="oaddr" data-t="la">Ünvan</label><input id="oaddr"></div>
+    <div id="addrw" hidden style="display:grid;gap:10px"><div><label for="odist">Rayon</label><select id="odist"></select></div><div><label for="oaddr" data-t="la">Ünvan</label><input id="oaddr"></div><p class="note" style="margin:0">Çatdırılma qiymətləri nümunədir. 100 ₼-dan yuxarı sifarişdə çatdırılma pulsuzdur.</p></div>
     <div class="gift">
       <label class="check" for="gift"><input type="checkbox" id="gift"><span data-t="gift">Hədiyyə kimi göndər</span></label>
       <div id="giftw" hidden style="display:grid;gap:10px">
@@ -439,7 +522,7 @@ footer .logo{color:#fff;font-size:22px}
       </div>
     </div>
   </div>
-  <div class="dfoot"><div class="t"><span data-t="tot">Cəmi</span><b id="ctotal">0 ₼</b></div>
+  <div class="dfoot"><div class="fee" id="feew" hidden><span>Çatdırılma</span><span id="fee"></span></div><div class="t"><span data-t="tot">Cəmi</span><b id="ctotal">0 ₼</b></div>
   <button class="btn wa" id="checkout" data-t="checkout">WhatsApp ilə sifariş et</button></div>
 </aside>
 
@@ -447,6 +530,7 @@ footer .logo{color:#fff;font-size:22px}
 <div class="demo">Demo nümunə</div>
 <a class="fab" href="#" id="fab" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a12 12 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg></a>
 <div class="toast" id="toast"></div>
+<div class="modal" id="thx" hidden><div><div class="stars">★★★★★</div><h3>Təşəkkür edirik!</h3><p>Sifarişiniz WhatsApp-a hazırlandı, göndərməyi unutmayın. Balli Bisi tezliklə cavab verəcək.</p><p>Tortu bəyənsəniz, Google-da bir rəy yazın. Bu, kiçik biznes üçün çox dəyərlidir.</p><a class="btn honey" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Balli%20Bisi%20Bak%C4%B1">Google-da rəy yaz</a><button class="btn line" id="thxc" style="color:var(--berry)">Bağla</button></div></div>
 
 <script>
 {
@@ -505,7 +589,7 @@ function rSum(){const f=FLAV[st.f],base=st.s==="20"?null:f.p[st.s];let tot=base|
  const rows=[["Dad",st.f],["Ölçü",st.s==="20"?"20+ nəfər":st.s+" nəfər"],["Tort",base?fmt(base):"razılaşma ilə"]];
  EXTRA.filter(e=>st.x.has(e.k)).forEach(e=>{tot+=e.p;rows.push([e[lang],"+"+fmt(e.p)])});
  rows.push(["Tarix",$("#date").value||"—"]);if($("#text").value)rows.push(["Yazı","“"+$("#text").value+"”"]);
- $("#simg").src="img/"+f.big;$("#stitle").textContent=st.f+" tortu";
+ $("#simg").src="img/"+f.big;$("#ptext").textContent=$("#text").value;const dm=$("#date").value&&$("#date").value<plus(2);$("#dmin").textContent=dm?"Bu tarixə xüsusi tort çatmır. Ən tez: "+human(plus(2)):"Xüsusi tort ən tez "+human(plus(2))+" hazır olur";$("#dmin").classList.toggle("bad",!!dm);$("#stitle").textContent=st.f+" tortu";
  $("#slist").innerHTML=rows.map(r=>`<li><span>${esc(r[0])}</span><b>${esc(r[1])}</b></li>`).join("");
  $("#stotal").textContent=base?fmt(tot):"—";st.rows=rows;st.tot=base?tot:null}
 function rB(){rFlav();rSize();rExtra();rSum();rGuide()}
@@ -522,16 +606,67 @@ let cart=store.get("bb-cart",[]);
 function saveCart(){store.set("bb-cart",cart);$("#ccount").textContent=cart.reduce((a,c)=>a+c.q,0);rCart()}
 function addCart(it){const ex=cart.find(c=>c.n===it.n&&c.o===it.o);ex?ex.q++:cart.push(it);saveCart();toast({az:"Səbətə əlavə olundu",ru:"Добавлено в корзину",en:"Added to cart"}[lang])}
 function rCart(){$("#clist").innerHTML=cart.length?cart.map((c,i)=>`<div class="ci"><img src="img/${esc(c.i)}" alt=""><div><b>${esc(c.n)}</b>${c.o?`<small>${esc(c.o)}</small>`:""}<small>${c.fixed?"qiymət razılaşma ilə":fmt(c.p)}</small></div><div class="qty"><button data-d="${i}" aria-label="Azalt">−</button><span>${c.q}</span><button data-i="${i}" aria-label="Artır">+</button></div></div>`).join(""):`<p class="note">Səbət boşdur. Menyudan və ya konstruktordan məhsul əlavə edin.</p>`;
- $("#ctotal").textContent=fmt(cart.reduce((a,c)=>a+c.p*c.q,0))}
+ const sub=cart.reduce((a,c)=>a+c.p*c.q,0),f=typeof fee==="function"?fee(sub):null;$("#feew").hidden=f===null;if(f!==null)$("#fee").textContent=f?fmt(f):"pulsuz";$("#ctotal").textContent=fmt(sub+(f||0))}
 $("#clist").addEventListener("click",e=>{const d=e.target.dataset;if(d.i!==undefined)cart[+d.i].q++;if(d.d!==undefined){cart[+d.d].q--;if(!cart[+d.d].q)cart.splice(+d.d,1)}saveCart()});
 const openCart=o=>document.body.classList.toggle("open-cart",o);
 $("#cartbtn").addEventListener("click",()=>openCart(true));$("#cclose").addEventListener("click",()=>openCart(false));$("#shade").addEventListener("click",()=>openCart(false));
 $("#ohow").addEventListener("input",()=>$("#addrw").hidden=$("#ohow").value!=="del");
 $("#gift").addEventListener("input",()=>$("#giftw").hidden=!$("#gift").checked);
 $("#checkout").addEventListener("click",()=>{if(!cart.length){toast("Səbət boşdur");return}
- let m="Salam! Sifariş vermək istəyirəm:\n"+cart.map(c=>`• ${c.q} × ${c.n}${c.o?" ("+c.o+")":""} — ${c.fixed?"razılaşma ilə":fmt(c.p*c.q)}`).join("\n")+"\nCəmi: "+$("#ctotal").textContent+"\nTarix: "+$("#odate").value+"\n"+($("#ohow").value==="del"?"Çatdırılma: "+($("#oaddr").value||"ünvan yazılacaq"):"Gəlib götürəcəm");
+ let m="Salam! Sifariş vermək istəyirəm:\n"+cart.map(c=>`• ${c.q} × ${c.n}${c.o?" ("+c.o+")":""} — ${c.fixed?"razılaşma ilə":fmt(c.p*c.q)}`).join("\n")+"\nCəmi: "+$("#ctotal").textContent+"\nTarix: "+$("#odate").value+"\n"+($("#ohow").value==="del"?"Çatdırılma: "+DIST[+$("#odist").value][0]+", "+($("#oaddr").value||"ünvan yazılacaq")+" ("+($("#fee").textContent)+")":"Gəlib götürəcəm");
  if($("#gift").checked)m+=`\n\nHƏDİYYƏ\nAlıcı: ${$("#gname").value}\nÜnvan: ${$("#gaddr").value}\nAçıqca: ${$("#gcard").value}${$("#anon").checked?"\nKimdən olduğu deyilməsin.":""}`;
- store.set("bb-last",cart.map(c=>({...c})));wa(m);rAgain()});
+ store.set("bb-last",cart.map(c=>({...c})));wa(m);rAgain();openCart(false);setTimeout(()=>$("#thx").hidden=false,400)});
+
+
+/* ready time, vitrin */
+const AYS=["yanvar","fevral","mart","aprel","may","iyun","iyul","avqust","sentyabr","oktyabr","noyabr","dekabr"];
+function human(i){const [y,m,d]=i.split("-");return (+d)+" "+AYS[+m-1]}
+$("#date").min=plus(2);
+function bakuHM(){const [h,m]=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Baku",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date()).split(":").map(Number);return h*60+m}
+function ready(){const t=bakuHM();if(t<8*60+15)return ["✓ Bu gün 08:15-dən hazır",""];if(t<21*60)return ["✓ Bu gün götürə bilərsiniz",""];return ["Sabah 08:15-dən hazır","later"]}
+function rVit(){const pool=MENU.map((m,i)=>i).filter(i=>MENU[i].c!=="Digər");const day=Math.floor((today-new Date(today.getFullYear(),0,0))/864e5);
+ const pick=[];for(let k=0;pick.length<8&&k<pool.length*3;k++){const i=pool[(day*7+k*11)%pool.length];if(!pick.includes(i))pick.push(i)}
+ $("#vrow").innerHTML=pick.map(i=>{const m=MENU[i];return `<div><img src="img/${esc(m.i)}" alt="${esc(m.n)}" loading="lazy"><div class="vb"><b>${esc(m.n)}</b><div><strong>${fmt(m.p)}</strong><button data-v="${i}">Səbətə</button></div></div></div>`}).join("")}
+$("#vrow").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(b){const m=MENU[+b.dataset.v];addCart({n:m.n,p:m.p,q:1,i:m.i,o:""})}});
+
+/* kids package */
+const ECL=MENU.find(m=>/Ekler/.test(m.n)),HBD=MENU.find(m=>/Happy Birthday - Ürək/.test(m.n));
+let pk="10";
+$("#pflav").innerHTML=Object.keys(FLAV).filter(k=>FLAV[k].p["12"]).map(k=>`<option>${esc(k)}</option>`).join("");
+function pkCalc(){const n=pk==="20"?2:1,f=FLAV[$("#pflav").value],ex=e=>EXTRA.find(x=>x.k===e).p;
+ const items=[[`${n} × ${$("#pflav").value} tortu (12 nəfərlik)`,n*f.p["12"]],[`${n} × ${ECL.n}`,n*ECL.p],[`${pk==="20"?2:1} × ${HBD.n}`,(pk==="20"?2:1)*HBD.p],["Şam dəsti",ex("cand")],["Şar dəsti",ex("bal")]];
+ return {items,tot:items.reduce((a,b)=>a+b[1],0),img:f.img}}
+function rPk(){const c=pkCalc();$("#plist").innerHTML=c.items.map(i=>`<li>${esc(i[0])}</li>`).join("");$("#ptot").textContent=fmt(c.tot);
+ document.querySelectorAll("#popt button").forEach(b=>b.classList.toggle("on",b.dataset.k===pk))}
+$("#popt").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(b){pk=b.dataset.k;rPk()}});$("#pflav").addEventListener("input",rPk);
+$("#padd").addEventListener("click",()=>{const c=pkCalc();addCart({n:`Uşaq ad günü paketi · ${pk} uşaq`,p:c.tot,q:1,i:c.img,o:c.items.map(i=>i[0]).join(", ")})});
+
+/* gift card */
+let ga=50;
+function rGc(){$("#gca").textContent=ga+" ₼";$("#gcto").textContent=$("#gto").value||"—";$("#gcfr").textContent=$("#gfr").value||"—";$("#gcm").textContent=$("#gms").value||" ";
+ document.querySelectorAll("#amts button").forEach(b=>b.classList.toggle("on",+b.dataset.a===ga))}
+$("#amts").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b){ga=+b.dataset.a;rGc()}});["#gto","#gfr","#gms"].forEach(x=>$(x).addEventListener("input",rGc));
+$("#gcadd").addEventListener("click",()=>addCart({n:"Hədiyyə kartı "+ga+" ₼",p:ga,q:1,i:FLAV[Object.keys(FLAV)[0]].img,o:"kimə: "+($("#gto").value||"—")+", kimdən: "+($("#gfr").value||"—")+", arzu: "+$("#gms").value}));
+$("#gcsh").addEventListener("click",()=>wa(`🎁 ${$("#gto").value?$("#gto").value+", sənə":"Sənə"} Balli Bisi-dən ${ga} ₼-lıq hədiyyə kartı!\n“${$("#gms").value}”${$("#gfr").value?"\n— "+$("#gfr").value:""}\nİstədiyin tortu seç: ${SITE}`,""));
+
+/* birthday reminders */
+let bds=store.get("bb-bd",[]);
+function nextOcc(md){const [m,d]=md.split("-").map(Number);let t=new Date(today.getFullYear(),m-1,d);const t0=new Date(today.getFullYear(),today.getMonth(),today.getDate());if(t<t0)t=new Date(today.getFullYear()+1,m-1,d);return [t,Math.round((t-t0)/864e5)]}
+function rBd(){$("#bdl").innerHTML=bds.map((b,i)=>{const [t,n]=nextOcc(b.md);return `<div><span>🎂 <b>${esc(b.n)}</b> · ${t.getDate()} ${AYS[t.getMonth()]} · ${n?n+" gün qalıb":"bu gün!"}</span><a href="#konstruktor">Tort seç →</a></div>`}).join("")}
+const icsEsc=t=>String(t).replace(/[\\;,]/g,m=>"\\"+m).replace(/\n/g,"\\n");
+$("#bdadd").addEventListener("click",()=>{const n=$("#bdn").value.trim(),d=$("#bdd").value;if(!n||!d){toast("Adı və tarixi yazın");return}
+ const md=d.slice(5);const [t]=nextOcc(md);const ymd=t.getFullYear()+String(t.getMonth()+1).padStart(2,"0")+String(t.getDate()).padStart(2,"0");
+ const stamp=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+ const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Balli Bisi//AZ","BEGIN:VEVENT","UID:"+Date.now()+"@ballibisi","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+ymd,"RRULE:FREQ=YEARLY","SUMMARY:"+icsEsc(n+" — ad günü 🎂"),"DESCRIPTION:"+icsEsc("Tortu vaxtında sifariş edin: "+SITE),"BEGIN:VALARM","TRIGGER:-P3D","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(n+": ad gününə 3 gün qaldı. Tort sifariş edin: "+SITE),"END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download="ad-gunu.ics";document.body.appendChild(a);a.click();a.remove();
+ bds=bds.filter(b=>b.n!==n).concat({n,md});store.set("bb-bd",bds);rBd();$("#bdn").value="";toast("Təqvimə əlavə edildi")});
+
+/* delivery districts */
+const DIST=[["Səbail",4],["Yasamal",4],["Nəsimi",4],["Nərimanov",5],["Nizami",6],["Xətai",6],["Binəqədi",7],["Sabunçu",8],["Suraxanı",9],["Xəzər",10],["Qaradağ",10]];
+$("#odist").innerHTML=DIST.map((d,i)=>`<option value="${i}">${esc(d[0])} · ${fmt(d[1])}</option>`).join("");
+function fee(sub){return $("#ohow").value==="del"&&sub>0?(sub>=100?0:DIST[+$("#odist").value][1]):null}
+$("#odist").addEventListener("input",()=>rCart());$("#ohow").addEventListener("input",()=>rCart());
+$("#thxc").addEventListener("click",()=>$("#thx").hidden=true);$("#thx").addEventListener("click",e=>{if(e.target.id==="thx")$("#thx").hidden=true});
 
 /* last order */
 function rAgain(){const l=store.get("bb-last",null);$("#again").hidden=!l;if(l)$("#agl").textContent=l.map(c=>c.q+" × "+c.n).join(", ")}
@@ -547,10 +682,10 @@ function rTabs(){const c=cats();if(!c.includes(cat))cat=c[favs.length?1:0];$("#t
  $("#budget").innerHTML=BUD.map(b=>`<button class="tab sm ${b[0]===bud?"on":""}" data-b="${b[0]}">${b[1]}</button>`).join("")}
 function rGrid(){const q=$("#q").value.trim().toLowerCase(),b=BUD[bud];
  const list=MENU.map((m,i)=>({...m,k:i})).filter(m=>(q?(m.n+" "+m.d).toLowerCase().includes(q):(cat==="♥ Seçilmişlər"?favs.includes(m.k):m.c===cat))&&m.p>=b[2]&&m.p<b[3]);
- $("#grid").innerHTML=list.length?list.map(m=>`<article class="card"><img src="img/${esc(m.i)}" alt="${esc(m.n)}" loading="lazy">
+ const RD=ready();$("#grid").innerHTML=list.length?list.map(m=>`<article class="card"><img src="img/${esc(m.i)}" alt="${esc(m.n)}" loading="lazy">
  <button class="share" data-sh="${m.k}" aria-label="Dosta göndər"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg></button>
  <button class="fav ${favs.includes(m.k)?"on":""}" data-fv="${m.k}" aria-label="Seçilmişlərə əlavə et"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11Z"/></svg></button>
- <div class="b"><div class="tags">${tags(m).map(t=>`<span>${t}</span>`).join("")}</div><h3>${esc(m.n)}</h3>${m.d?`<p>${esc(m.d)}</p>`:""}<div class="r"><b>${fmt(m.p)}</b><button class="add" data-m="${m.k}">Səbətə at</button></div></div></article>`).join(""):`<p class="empty">Heç nə tapılmadı.</p>`}
+ <div class="b"><span class="ready ${RD[1]}">${RD[0]}</span><div class="tags">${tags(m).map(t=>`<span>${t}</span>`).join("")}</div><h3>${esc(m.n)}</h3>${m.d?`<p>${esc(m.d)}</p>`:""}<div class="r"><b>${fmt(m.p)}</b><button class="add" data-m="${m.k}">Səbətə at</button></div></div></article>`).join(""):`<p class="empty">Heç nə tapılmadı.</p>`}
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(b){cat=b.dataset.c;$("#q").value="";rTabs();rGrid()}});
 $("#budget").addEventListener("click",e=>{const b=e.target.closest("[data-b]");if(b){bud=+b.dataset.b;rTabs();rGrid()}});
 $("#q").addEventListener("input",rGrid);
@@ -578,7 +713,7 @@ function setLang(l){lang=l;document.documentElement.lang=l;document.querySelecto
  document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;e.textContent=l==="az"?AZ[k]:(T[l][k]||AZ[k])});rExtra();rHol();openStatus()}
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 
-rTabs();rGrid();rB();rHol();openStatus();saveCart();rAgain();setInterval(openStatus,6e4);
+rVit();rPk();rGc();rBd();rTabs();rGrid();rB();rHol();openStatus();saveCart();rAgain();setInterval(openStatus,6e4);
 }
 </script>
 <script>(function(){var q=document.getElementById('qrf'),s=document.getElementById('sahib');if(q&&s&&'IntersectionObserver'in window){new IntersectionObserver(function(e){q.style.visibility=e[0].isIntersecting?'hidden':''}).observe(s)}})()</script>
