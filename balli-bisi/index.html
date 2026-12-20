@@ -5,13 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Balli Bisi tortları</title>
-<meta name="claude:search" content="Balli Bisi şirniyyat evinin demo saytı: tort konstruktoru, qiymət kalkulyatoru, menyu, Yeni il sifarişi və korporativ sifariş forması. Sifarişlər WhatsApp-a göndərilir. Moruq rəngli, şəkilli, premium şirniyyat butiki üslubunda.">
+<meta name="claude:search" content="Balli Bisi şirniyyat evinin demo saytı: tort konstruktoru, səbət, menyu, bayram təqvimi, ölçü bələdçisi, filiallar və sahib üçün təqdimat bölməsi. Sifarişlər WhatsApp-a göndərilir. Moruq rəngli, şəkilli, premium şirniyyat butiki üslubunda.">
+<meta name="description" content="Balli Bisi — Bakıda tortlar, əl işi şokolad və xüsusi sifarişlə tortlar. Tortunuzu yığın, WhatsApp ilə sifariş edin.">
+<meta property="og:title" content="Balli Bisi — tortlar və şokolad, Bakı">
+<meta property="og:description" content="Tortunuzu yığın, WhatsApp ilə sifariş edin. Bakı daxili çatdırılma.">
+<meta property="og:image" content="img/63ff393ee3828f5f0d5fea87-l.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Balli Bisi","telephone":"+994702971519","servesCuisine":"Desserts","priceRange":"₼₼",
+"address":{"@type":"PostalAddress","streetAddress":"Əbdürrəhim bəy Haqverdiyev küç. 74A","addressLocality":"Bakı","addressCountry":"AZ"},
+"openingHours":"Mo-Su 08:15-22:00","sameAs":["https://www.instagram.com/ballibisi/"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--berry:#6d1a36;--berry2:#8e2448;--blush:#f7dfe3;--blush2:#fbeef0;--honey:#f0b23a;--ink:#2a1018;--muted:#7b5a63;--line:#ecd3d8;--white:#fff}
+:root{color-scheme:light;--berry:#6d1a36;--berry2:#8e2448;--blush:#f7dfe3;--blush2:#fbeef0;--honey:#f0b23a;--ink:#2a1018;--muted:#7b5a63;--line:#ecd3d8;--white:#fff;--ok:#1fae54}
 *{box-sizing:border-box;min-width:0;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
 body{background:var(--white);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;font-weight:700}
@@ -24,26 +34,40 @@ button,input,select,textarea{font:inherit;font-size:16px}
 .lead{font-size:18px;color:var(--muted);max-width:60ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:0;cursor:pointer;font-weight:700;text-decoration:none;transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-1px)}
-.btn.wa{background:#1fae54;color:#fff}.btn.wa:hover{background:#178f45}
+.btn.wa{background:var(--ok);color:#fff}.btn.wa:hover{background:#178f45}
 .btn.honey{background:var(--honey);color:var(--ink)}
+.btn.berry{background:var(--berry);color:#fff}
 .btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 .btn svg{width:20px;height:20px;fill:currentColor}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* owner strip + browser frame */
+.owner{background:#14070c;color:#f3cfd8;font-size:14px;padding:8px max(5vw,16px);display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.owner b{color:#fff}
+.addr{display:flex;align-items:center;gap:8px;background:#2a1018;border-radius:999px;padding:4px 14px;color:#fff;font-weight:600}
+.addr svg{width:14px;height:14px;fill:#7fd69b}
+.owner a{color:var(--honey);font-weight:700}
 
 /* nav */
-nav{position:sticky;top:0;z-index:30;background:rgba(109,26,54,.96);backdrop-filter:blur(10px);color:#fff}
-nav .in{display:flex;align-items:center;gap:20px;height:68px;padding-inline:max(5vw,16px);max-width:none}
-.logo{font:700 26px Fraunces,serif;text-decoration:none;letter-spacing:-.01em}.logo b{color:var(--honey);font-weight:700}
-.links{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+nav{position:sticky;top:0;z-index:30;background:rgba(109,26,54,.97);backdrop-filter:blur(10px);color:#fff}
+nav .in{display:flex;align-items:center;gap:16px;height:68px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font:700 26px Fraunces,serif;text-decoration:none}.logo b{color:var(--honey);font-weight:700}
+.open{font-size:13px;font-weight:700;display:flex;align-items:center;gap:6px;color:#f3cfd8;white-space:nowrap}
+.open i{width:9px;height:9px;border-radius:50%;background:#7fd69b;display:inline-block}
+.open.off i{background:#ff8a8a}
+.links{display:flex;gap:20px;margin-left:auto;font-weight:600;font-size:15px}
 .links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
 .lang{display:flex;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
 .lang button{background:none;border:0;color:#fff;padding:6px 10px;font-size:13px;font-weight:700;cursor:pointer;min-height:34px}
 .lang button.on{background:#fff;color:var(--berry)}
-nav .btn{min-height:42px;padding:0 18px}
-@media(max-width:900px){.links{display:none}.lang{margin-left:auto}}
-@media(max-width:480px){nav .btn span{display:none}nav .btn{padding:0 12px}}
+.cartbtn{position:relative;background:#fff;color:var(--berry);border:0;border-radius:999px;min-height:44px;padding:0 16px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:8px}
+.cartbtn svg{width:20px;height:20px;fill:currentColor}
+.cartbtn em{font-style:normal;background:var(--honey);color:var(--ink);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+@media(max-width:1000px){.links{display:none}.lang{margin-left:auto}}
+@media(max-width:560px){.open{display:none}.cartbtn span{display:none}}
 
 /* hero */
-.hero{background:var(--berry);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:min(86vh,780px)}
+.hero{background:var(--berry);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:min(84vh,760px)}
 .hero .txt{padding:clamp(40px,6vw,88px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:22px}
 .hero h1{font-size:clamp(40px,5.6vw,72px)}
 .hero p{font-size:19px;color:#f3cfd8;max-width:46ch}
@@ -52,18 +76,21 @@ nav .btn{min-height:42px;padding:0 18px}
 .stats b{display:block;font:700 28px Fraunces,serif;color:#fff}
 .hero .pic{position:relative;overflow:hidden;background:var(--blush)}
 .hero .pic img{width:100%;height:100%;object-fit:cover}
-.badge{position:absolute;left:24px;bottom:24px;background:#fff;color:var(--ink);border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px rgba(42,16,24,.25);max-width:260px}
+.badge{position:absolute;left:24px;bottom:24px;background:#fff;color:var(--ink);border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px rgba(42,16,24,.25)}
 .badge small{display:block;color:var(--muted);font-size:13px}.badge b{font:700 20px Fraunces,serif}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.hero .pic{aspect-ratio:4/3;order:-1}}
 
-/* new year */
-.ny{background:var(--honey);color:var(--ink)}
-.ny .in{display:flex;align-items:center;gap:28px;flex-wrap:wrap;justify-content:space-between}
-.ny h2{font-size:clamp(28px,3.6vw,40px)}
-.ny p{max-width:52ch}
-.count{display:flex;gap:10px}
-.count div{background:var(--ink);color:#fff;border-radius:16px;padding:12px 16px;text-align:center;min-width:78px}
-.count b{display:block;font:700 34px Fraunces,serif;line-height:1}.count small{font-size:13px;opacity:.8}
+/* holidays */
+.hol{background:var(--honey)}
+.hol .top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.hlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:24px}
+.h{background:#fff;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.h.first{background:var(--ink);color:#fff}
+.h b{font:700 22px Fraunces,serif}
+.h span{font-size:14px;color:var(--muted)}.h.first span{color:#e9b9c6}
+.h strong{font:700 40px Fraunces,serif;color:var(--berry)}.h.first strong{color:var(--honey)}
+.h button{margin-top:auto;align-self:flex-start;min-height:44px;border-radius:999px;border:0;padding:0 16px;font-weight:700;cursor:pointer;background:var(--blush);color:var(--berry)}
+.h.first button{background:var(--honey);color:var(--ink)}
 
 /* builder */
 .builder{background:var(--blush2)}
@@ -77,20 +104,23 @@ nav .btn{min-height:42px;padding:0 18px}
 .chip small{display:block;font-weight:500;color:var(--muted);font-size:13px}
 .chip.on{border-color:var(--berry);background:var(--berry);color:#fff}.chip.on small{color:#f3cfd8}
 .chip:disabled{opacity:.4;cursor:not-allowed}
-.flav{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+.flav{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:12px}
 .flav button{border:2px solid transparent;background:var(--blush2);border-radius:16px;overflow:hidden;cursor:pointer;padding:0;text-align:left;color:var(--ink)}
 .flav img{aspect-ratio:1;object-fit:cover;width:100%}
 .flav span{display:block;padding:8px 10px;font-weight:700;font-size:14px}
 .flav button.on{border-color:var(--berry);box-shadow:0 8px 20px rgba(109,26,54,.2)}
+.guide{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--blush2);border-radius:14px;padding:12px 14px;margin-top:14px;font-size:15px}
+.guide input{width:90px;min-height:44px}
+.guide b{color:var(--berry)}
 label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
 input,select,textarea{width:100%;min-height:48px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
+textarea{min-height:84px;resize:vertical}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:560px){.two{grid-template-columns:1fr}}
-.drop{display:flex;align-items:center;gap:14px;border:2px dashed var(--line);border-radius:16px;padding:14px;cursor:pointer}
+.drop{display:flex;align-items:center;gap:14px;border:2px dashed var(--line);border-radius:16px;padding:14px;cursor:pointer;font-weight:500}
 .drop img{width:64px;height:64px;object-fit:cover;border-radius:12px}
 .drop input{display:none}
-.sum{position:sticky;top:88px;background:var(--berry);color:#fff;border-radius:24px;padding:26px;overflow:hidden}
+.sum{position:sticky;top:96px;background:var(--berry);color:#fff;border-radius:24px;padding:26px}
 .sum img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;margin-bottom:18px}
 .sum h3{font-size:26px;margin-bottom:12px}
 .sum ul{list-style:none;display:grid;gap:8px;margin-bottom:18px;font-size:15px}
@@ -98,125 +128,168 @@ textarea{min-height:90px;resize:vertical}
 .sum li b{color:#fff;text-align:right}
 .total{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
 .total b{font:700 40px Fraunces,serif;color:var(--honey)}
-.sum .btn{width:100%}
-.note{font-size:13px;color:var(--muted);margin-top:10px}
+.sum .btn{width:100%;margin-top:10px}
 .sum .note{color:#e9b9c6}
 
 /* menu */
-.mhead{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.mhead{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:20px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap}
 .tab{border:0;background:var(--blush2);color:var(--ink);padding:0 18px;min-height:44px;border-radius:999px;font-weight:700;cursor:pointer}
 .tab.on{background:var(--berry);color:#fff}
+.tab.sm{background:#fff;border:1.5px solid var(--line);font-weight:600}
+.tab.sm.on{background:var(--ink);border-color:var(--ink)}
 .search{max-width:280px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
-.card{border-radius:22px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.again{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:var(--blush);border-radius:18px;padding:14px 18px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;margin-top:22px}
+.card{border-radius:22px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;position:relative}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(42,16,24,.1)}
 .card img{aspect-ratio:1;object-fit:cover;width:100%;background:var(--blush)}
+.fav,.share{position:absolute;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);cursor:pointer;display:grid;place-items:center}
+.fav{right:12px}.share{right:62px}
+.fav svg,.share svg{width:20px;height:20px;fill:none;stroke:var(--berry);stroke-width:2}
+.fav.on svg{fill:var(--berry)}
 .card .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card h3{font-size:19px}
 .card p{font-size:14px;color:var(--muted);flex:1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:12px;font-weight:700;background:var(--blush2);color:var(--berry);border-radius:999px;padding:3px 9px}
 .card .r{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
 .card .r b{font:700 22px Fraunces,serif;color:var(--berry)}
-.add{border:0;background:var(--berry);color:#fff;border-radius:999px;min-height:42px;padding:0 16px;font-weight:700;cursor:pointer}
+.add{border:0;background:var(--berry);color:#fff;border-radius:999px;min-height:44px;padding:0 16px;font-weight:700;cursor:pointer}
 .empty{grid-column:1/-1;color:var(--muted)}
 
-/* corporate + delivery */
+/* corporate */
 .corp{background:var(--ink);color:#fff}
 .cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 @media(max-width:860px){.cgrid{grid-template-columns:1fr}}
 .corp .lead{color:#d9b7c0}
 .corp ul{list-style:none;display:grid;gap:12px;margin-top:22px}
-.corp li{display:flex;gap:12px;align-items:flex-start}
+.corp li{display:flex;gap:12px}
 .corp li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--honey);margin-top:9px}
 .form{background:#fff;color:var(--ink);border-radius:24px;padding:26px;display:grid;gap:14px}
-.deliv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
-@media(max-width:860px){.deliv{grid-template-columns:1fr}}
-.dres{background:var(--blush2);border-radius:22px;padding:24px}
-.dres b{font:700 44px Fraunces,serif;color:var(--berry);display:block}
 
-/* remind */
-.remind{background:var(--blush)}
-.remind .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
-@media(max-width:860px){.remind .in{grid-template-columns:1fr}}
-.soon{display:inline-block;background:var(--berry);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+/* faq */
+.faq{display:grid;gap:12px;margin-top:26px;max-width:860px}
+details{border:1px solid var(--line);border-radius:18px;padding:18px 20px;background:#fff}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font:700 24px Fraunces,serif;color:var(--berry);line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted)}
 
 /* branches */
-.br{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
-.br div{border:1px solid var(--line);border-radius:20px;padding:22px}
-.br small{display:block;color:var(--muted);font-weight:600}
-.br b{font:700 20px Fraunces,serif;display:block;margin:6px 0}
+.br{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+.br>div{border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.br small{color:var(--muted);font-weight:600}
+.br b{font:700 20px Fraunces,serif}
+.br .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.br .row a{min-height:44px;padding:0 16px;font-size:14px}
+
+/* owner section */
+.forowner{background:#14070c;color:#fff}
+.forowner .tag{display:inline-block;background:var(--honey);color:var(--ink);font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+.og{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center;margin-top:10px}
+@media(max-width:900px){.og{grid-template-columns:1fr}}
+.phone{width:min(320px,100%);margin:0 auto;background:#0b0b0b;border-radius:42px;padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.screen{background:#e9ddd0;border-radius:30px;overflow:hidden}
+.wah{background:#075e54;color:#fff;padding:14px 16px;display:flex;gap:10px;align-items:center}
+.wah i{width:36px;height:36px;border-radius:50%;background:#cfe9d4;display:block}
+.wah small{display:block;opacity:.8;font-size:12px}
+.chat{padding:16px 12px 22px;display:grid;gap:8px}
+.msg{background:#fff;color:#111;border-radius:12px 12px 12px 4px;padding:10px 12px;font-size:14px;line-height:1.45;white-space:pre-line;max-width:92%;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.msg time{display:block;text-align:right;font-size:11px;color:#888;margin-top:4px}
+.ol{list-style:none;display:grid;gap:14px;margin:22px 0}
+.ol li{display:flex;gap:12px;color:#e9b9c6}.ol li b{color:#fff}
+.ol li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--honey);margin-top:9px}
+.offer{background:var(--berry);border-radius:24px;padding:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:44px}
+.offer h3{font-size:28px}
+.offer p{color:#f3cfd8}
+.offer .price{font:700 48px Fraunces,serif;color:var(--honey);line-height:1}
+.qrrow{display:flex;gap:18px;align-items:center;margin-top:22px;flex-wrap:wrap}
+.qrrow img{width:110px;height:110px;background:#fff;border-radius:14px;padding:6px}
+.qrrow a{color:var(--honey);font-weight:700}
 
 footer{background:var(--berry);color:#f3cfd8;padding:36px max(5vw,16px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
 footer .logo{color:#fff;font-size:22px}
+
+/* cart drawer */
+.shade{position:fixed;inset:0;background:rgba(20,7,12,.5);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:#fff;z-index:61;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column}
+.open-cart .shade{opacity:1;pointer-events:auto}.open-cart .drawer{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:26px}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--blush2);font-size:22px;cursor:pointer;color:var(--ink)}
+.dbody{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:14px;align-content:start}
+.ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center}
+.ci img{width:64px;height:64px;object-fit:cover;border-radius:12px}
+.ci small{display:block;color:var(--muted);font-size:13px}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700}
+.gift{background:var(--blush2);border-radius:16px;padding:14px;display:grid;gap:10px}
+.check{display:flex;gap:10px;align-items:center;font-weight:600;min-height:44px}
+.check input{width:22px;height:22px;min-height:0;accent-color:var(--berry)}
+.dfoot{border-top:1px solid var(--line);padding:16px 20px;display:grid;gap:10px}
+.dfoot .t{display:flex;justify-content:space-between;font-weight:700;font-size:18px}
+.dfoot .t b{font:700 28px Fraunces,serif;color:var(--berry)}
+
 .demo{position:fixed;left:12px;bottom:12px;z-index:40;background:rgba(42,16,24,.85);color:#fff;font-size:12px;padding:6px 10px;border-radius:999px}
-.fab{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:var(--ok);display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
 .fab svg{width:30px;height:30px;fill:#fff}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;z-index:50;transition:transform .3s}
+.qrfloat{position:fixed;right:18px;bottom:92px;z-index:40;background:#fff;border-radius:18px;padding:12px;box-shadow:0 14px 34px rgba(42,16,24,.25);width:150px;text-align:center;font-size:12px;font-weight:600}
+.qrfloat img{width:126px;height:126px}
+.qrfloat button{position:absolute;top:4px;right:4px;border:0;background:none;font-size:18px;cursor:pointer;width:28px;height:28px}
+@media(max-width:1100px),(pointer:coarse){.qrfloat{display:none}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;z-index:70;transition:transform .3s;font-weight:600}
 .toast.show{transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="demo" data-t="demo">Demo nümunə</div>
+<div class="owner">
+  <span class="addr"><svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 0 1 6 0v3Z"/></svg>ballibisi.az</span>
+  <span>Bu sayt <b>Balli Bisi</b> üçün xüsusi hazırlanıb. <a href="#sahib">Sahib üçün məlumat ↓</a></span>
+</div>
 
 <nav><div class="in">
   <a href="#" class="logo">Balli <b>Bisi</b></a>
+  <span class="open" id="open"><i></i><span></span></span>
   <div class="links">
     <a href="#konstruktor" data-t="nav1">Tort yığ</a>
     <a href="#menyu" data-t="nav2">Menyu</a>
     <a href="#korporativ" data-t="nav3">Korporativ</a>
     <a href="#filiallar" data-t="nav4">Filiallar</a>
   </div>
-  <div class="lang" role="group" aria-label="Dil">
-    <button data-l="az" class="on">AZ</button><button data-l="ru">RU</button><button data-l="en">EN</button>
-  </div>
-  <a class="btn wa" href="#" data-wa="hello"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a12 12 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg><span>WhatsApp</span></a>
+  <div class="lang" role="group" aria-label="Dil"><button data-l="az" class="on">AZ</button><button data-l="ru">RU</button><button data-l="en">EN</button></div>
+  <button class="cartbtn" id="cartbtn" aria-label="Səbət"><svg viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5.2 4l.6 3H21l-2 8H7.4l-3-13H1V0h4.6l.6 2Z" transform="translate(0 1)"/></svg><span data-t="cart">Səbət</span><em id="ccount">0</em></button>
 </div></nav>
 
 <header class="hero">
   <div class="txt">
     <h1 data-t="h1">Bayram süfrənizin baş tacı</h1>
     <p data-t="hp">Ballı tortdan Red Velvet-ə qədər, hər gün təzə bişirilən tortlar. Ölçünü, dadı və yazını özünüz seçin, biz isə qapınıza çatdıraq.</p>
-    <div class="row">
-      <a class="btn honey" href="#konstruktor" data-t="cta1">Tortunu yığ</a>
-      <a class="btn line" href="#menyu" data-t="cta2">Menyuya bax</a>
-    </div>
-    <div class="stats">
-      <div><b>71</b><span data-t="s1">məhsul</span></div>
-      <div><b>08:15–22:00</b><span data-t="s2">hər gün</span></div>
-      <div><b>3</b><span data-t="s3">filial</span></div>
-    </div>
+    <div class="row"><a class="btn honey" href="#konstruktor" data-t="cta1">Tortunu yığ</a><a class="btn line" href="#menyu" data-t="cta2">Menyuya bax</a></div>
+    <div class="stats"><div><b>71</b><span data-t="s1">məhsul</span></div><div><b>08:15–22:00</b><span data-t="s2">hər gün</span></div><div><b>3</b><span data-t="s3">filial</span></div></div>
   </div>
-  <div class="pic">
-    <img src="img/63ff393ee3828f5f0d5fea87-l.jpg" alt="Black Forest tortu">
-    <div class="badge"><small>Tripadvisor</small><b>5.0 ★</b> <small data-t="trip">31 rəy · Səbail filialı</small></div>
-  </div>
+  <div class="pic"><img src="img/63ff393ee3828f5f0d5fea87-l.jpg" alt="Black Forest tortu"><div class="badge"><small>Tripadvisor</small><b>5.0 ★</b> <small data-t="trip">31 rəy · Səbail filialı</small></div></div>
 </header>
 
-<section class="band ny"><div class="in">
-  <div>
-    <h2 data-t="nyh">Yeni il tortunu indidən sifariş edin</h2>
-    <p data-t="nyp">31 dekabr həftəsi ən sıx günlərdir. Tortunuzu indi rezerv edin, bayram günü növbə gözləməyin.</p>
-  </div>
-  <div class="count" id="count"></div>
-  <a class="btn wa" href="#konstruktor" data-t="nyb">Yeni il tortu sifariş et</a>
+<section class="band hol"><div class="in">
+  <div class="top"><div><h2 data-t="holh">Bayramlara hazırlaşın</h2><p data-t="holp">Bayram günləri ən sıx günlərdir. Tortunuzu əvvəlcədən rezerv edin.</p></div></div>
+  <div class="hlist" id="hol"></div>
 </div></section>
 
 <section class="band builder" id="konstruktor"><div class="in">
   <h2 data-t="bh">Öz tortunu yığ</h2>
-  <p class="lead" data-t="bp">Dörd addım. Qiymət dərhal hesablanır, sifariş hazır mesaj kimi WhatsApp-a gedir.</p>
+  <p class="lead" data-t="bp">Dörd addım. Qiymət dərhal hesablanır, tortu səbətə atın və ya birbaşa WhatsApp-a göndərin.</p>
   <div class="bgrid">
     <div>
       <div class="step"><h3><i>1</i><span data-t="st1">Dadı seçin</span></h3><div class="flav" id="flav"></div></div>
-      <div class="step"><h3><i>2</i><span data-t="st2">Ölçünü seçin</span></h3><div class="chips" id="size"></div></div>
-      <div class="step"><h3><i>3</i><span data-t="st3">Əlavələr</span></h3><div class="chips" id="extra"></div>
-        <p class="note" data-t="exn">Əlavələrin qiymətləri nümunədir.</p></div>
+      <div class="step"><h3><i>2</i><span data-t="st2">Ölçünü seçin</span></h3><div class="chips" id="size"></div>
+        <div class="guide"><label for="guests" style="margin:0" data-t="gq">Neçə qonaq olacaq?</label><input id="guests" type="number" min="1" max="200" value="10"><span id="gres"></span></div></div>
+      <div class="step"><h3><i>3</i><span data-t="st3">Əlavələr</span></h3><div class="chips" id="extra"></div><p class="note" data-t="exn">Əlavələrin qiymətləri nümunədir.</p></div>
       <div class="step"><h3><i>4</i><span data-t="st4">Tarix və yazı</span></h3>
-        <div class="two">
-          <div><label for="date" data-t="ld">Tarix</label><input type="date" id="date"></div>
-          <div><label for="how" data-t="lh">Necə alacaqsınız?</label><select id="how"><option value="pick" data-t="o1">Gəlib götürəcəm</option><option value="del" data-t="o2">Çatdırılma</option></select></div>
-        </div>
-        <div style="margin-top:14px"><label for="text" data-t="lt">Tortun üzərindəki yazı</label><input id="text" maxlength="40" placeholder="Ad günün mübarək, Aysel!"></div>
+        <div class="two"><div><label for="date" data-t="ld">Tarix</label><input type="date" id="date"></div>
+        <div><label for="text" data-t="lt">Tortun üzərindəki yazı</label><input id="text" maxlength="40" placeholder="Ad günün mübarək, Aysel!"></div></div>
         <div style="margin-top:14px"><label for="file" data-t="lf">Nümunə şəkil (istəyə görə)</label>
           <label class="drop" for="file"><img id="prev" alt="" hidden><span data-t="df">Bəyəndiyiniz dizaynın şəklini seçin. WhatsApp-da göndərəcəksiniz.</span><input type="file" id="file" accept="image/*"></label></div>
       </div>
@@ -226,19 +299,21 @@ footer .logo{color:#fff;font-size:22px}
       <h3 id="stitle"></h3>
       <ul id="slist"></ul>
       <div class="total"><span data-t="tot">Cəmi</span><b id="stotal"></b></div>
-      <button class="btn wa" id="send"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span data-t="send">WhatsApp ilə sifariş et</span></button>
-      <p class="note" data-t="sn">Sifarişi təsdiqləmək üçün sizinlə əlaqə saxlanılacaq.</p>
+      <button class="btn honey" id="tocart" data-t="tocart">Səbətə at</button>
+      <button class="btn wa" id="send"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span data-t="send">Birbaşa WhatsApp-a göndər</span></button>
     </aside>
   </div>
 </div></section>
 
 <section class="band" id="menyu"><div class="in">
+  <div class="again" id="again" hidden><span><b data-t="agt">Son sifarişiniz:</b> <span id="agl"></span></span><button class="btn berry" id="agb" data-t="agb">Təkrarla</button></div>
   <div class="mhead">
     <div><h2 data-t="mh">Menyu</h2><p class="lead" data-t="mp">Hazır tortlar, əl işi şokoladlar və quru meyvə dəstləri.</p></div>
     <input class="search" id="q" type="search" placeholder="Axtar: şokolad, moruq..." aria-label="Axtar">
   </div>
   <div class="tabs" id="tabs"></div>
-  <div class="grid" id="grid" style="margin-top:22px"></div>
+  <div class="filters" id="budget"></div>
+  <div class="grid" id="grid"></div>
 </div></section>
 
 <section class="band corp" id="korporativ"><div class="in cgrid">
@@ -255,108 +330,202 @@ footer .logo{color:#fff;font-size:22px}
   </form>
 </div></section>
 
-<section class="band"><div class="in deliv">
-  <div><h2 data-t="dh">Çatdırılma neçəyə olacaq?</h2><p class="lead" data-t="dp">Rayonu seçin, qiyməti dərhal görün.</p>
-    <div style="margin-top:20px;max-width:360px"><label for="zone" data-t="lz">Rayon</label><select id="zone"></select></div></div>
-  <div class="dres"><span data-t="dc">Çatdırılma</span><b id="dprice"></b><span id="dtime"></span><p class="note" data-t="dn">Qiymətlər nümunədir.</p></div>
+<section class="band"><div class="in">
+  <h2 data-t="fqh">Tez-tez verilən suallar</h2>
+  <div class="faq" id="faq"></div>
+  <p class="note" data-t="fqn">Cavablar nümunədir, biznes tərəfindən təsdiqlənəcək.</p>
 </div></section>
 
-<section class="band remind"><div class="in">
-  <div><span class="soon" data-t="soon">Tezliklə</span><h2 data-t="rh">Yaxınlarınızın ad gününü unutmayın</h2>
-  <p class="lead" data-t="rp">Tarixi yazın, bir həftə əvvəl sizə xatırladaq və sevdiyi tortu təklif edək.</p></div>
-  <form class="form" id="rem"><div class="two"><div><label for="rn" data-t="rn">Kimin?</label><input id="rn" placeholder="Anam"></div><div><label for="rd" data-t="ld">Tarix</label><input id="rd" type="date"></div></div>
-  <button class="btn honey" type="submit" data-t="rb">Xatırlat</button></form>
-</div></section>
-
-<section class="band" id="filiallar"><div class="in">
+<section class="band" id="filiallar" style="background:var(--blush2)"><div class="in">
   <h2 data-t="fh">Filiallar</h2>
-  <div class="br">
-    <div><small>Cake Boutique</small><b>Ə. Haqverdiyev küç. 74A</b><span data-t="f1">Yasamal · hər gün 08:15–22:00</span></div>
-    <div><small data-t="f2t">Kafe</small><b>Y. Məmmədəliyev küç. 4-10</b><span>Səbail</span></div>
-    <div><small data-t="f3t">Filial</small><b>Heydər Əliyev pr.</b><span data-t="f3">Nərimanov · 09:00–21:00</span></div>
+  <div class="br" id="branches"></div>
+</div></section>
+
+<section class="band forowner" id="sahib"><div class="in">
+  <span class="tag">Sahib üçün · müştərilər bu hissəni görməyəcək</span>
+  <div class="og">
+    <div class="phone"><div class="screen">
+      <div class="wah"><i></i><div><b>Yeni müştəri</b><small>WhatsApp</small></div></div>
+      <div class="chat"><div class="msg" id="demoMsg"></div></div>
+    </div></div>
+    <div>
+      <h2>Sifariş sizə belə gələcək</h2>
+      <p class="lead" style="color:#d9b7c0">Müştəri saytda seçir, sifariş WhatsApp-ınıza hazır mesaj kimi düşür. Telefonla uzun danışıqlara ehtiyac qalmır.</p>
+      <ul class="ol">
+        <li><span><b>Hər şey bir mesajda:</b> dad, ölçü, tarix, yazı, ünvan və məbləğ.</span></li>
+        <li><span><b>Komissiyasız:</b> saytdan gələn sifarişə heç kim faiz almır.</span></li>
+        <li><span><b>Müştəri sizdə qalır:</b> nömrəsi sizdədir, bayramda yenidən yaza bilərsiniz.</span></li>
+      </ul>
+      <div class="qrrow"><img src="img/qr-cap.png" alt="QR kod"><div><b>Vitrin və qutular üçün QR kod</b><br><span style="color:#d9b7c0">Müştəri skan edir, menyu açılır.</span><br><a href="img/qr-cap.png" download>QR kodu yüklə</a></div></div>
+    </div>
+  </div>
+  <div class="offer">
+    <div><h3>Bu sayt sizin olsun</h3><p>Öz domeniniz, öz şəkilləriniz və qiymətlərinizlə. 3 günə hazır, 1 il domen və hostinq daxil.</p></div>
+    <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap"><span class="price">300 ₼</span><button class="btn honey" id="want">Bu saytı istəyirəm</button></div>
   </div>
 </div></section>
 
 <footer><a href="#" class="logo">Balli <b style="color:var(--honey)">Bisi</b></a><span>+994 70 297 15 19 · Bakı</span></footer>
-<a class="fab" href="#" data-wa="hello" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a12 12 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg></a>
+
+<div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer" aria-label="Səbət">
+  <div class="dh"><h3 data-t="cart">Səbət</h3><button class="x" id="cclose" aria-label="Bağla">×</button></div>
+  <div class="dbody">
+    <div id="clist"></div>
+    <div class="two"><div><label for="odate" data-t="ld">Tarix</label><input type="date" id="odate"></div>
+    <div><label for="ohow" data-t="lh">Necə alacaqsınız?</label><select id="ohow"><option value="pick" data-t="o1">Gəlib götürəcəm</option><option value="del" data-t="o2">Çatdırılma</option></select></div></div>
+    <div id="addrw" hidden><label for="oaddr" data-t="la">Ünvan</label><input id="oaddr"></div>
+    <div class="gift">
+      <label class="check" for="gift"><input type="checkbox" id="gift"><span data-t="gift">Hədiyyə kimi göndər</span></label>
+      <div id="giftw" hidden style="display:grid;gap:10px">
+        <div class="two"><div><label for="gname" data-t="gn">Alıcının adı</label><input id="gname"></div><div><label for="gaddr" data-t="ga">Alıcının ünvanı</label><input id="gaddr"></div></div>
+        <div><label for="gcard" data-t="gc">Açıqcadakı mətn</label><textarea id="gcard"></textarea></div>
+        <label class="check" for="anon"><input type="checkbox" id="anon"><span data-t="anon">Kimdən olduğu deyilməsin</span></label>
+      </div>
+    </div>
+  </div>
+  <div class="dfoot"><div class="t"><span data-t="tot">Cəmi</span><b id="ctotal">0 ₼</b></div>
+  <button class="btn wa" id="checkout" data-t="checkout">WhatsApp ilə sifariş et</button></div>
+</aside>
+
+<div class="qrfloat" id="qrf"><button id="qrx" aria-label="Bağla">×</button><img src="img/qr.svg" alt="QR"><div>Telefonda baxın</div></div>
+<div class="demo">Demo nümunə</div>
+<a class="fab" href="#" id="fab" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a12 12 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg></a>
 <div class="toast" id="toast"></div>
 
 <script>
 {
-const WA="994702971519";
+const WA="994702971519";       // biznesin nömrəsi
+const SELLER_WA="994558507555";  // satıcının nömrəsi
+const SITE="https://mahir1540.github.io/demo/balli-bisi/";
 const MENU=[{"n": "Parlament Tort 12 Nəfərlik", "p": 59.0, "d": "Tortun diametri - 20sm, hündürlüyü -7sm", "i": "63ff38b7706bdcedb4ee6309.jpg", "c": "Tortlar"}, {"n": "Karamelli 12 Nəfərlik", "p": 61.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "63ff391ed3bfc64d4bc5b0ea.jpg", "c": "Tortlar"}, {"n": "Sebastian 12 Nəfərlik", "p": 77.0, "d": "Çizkeykin diametri -20sm, hündürlüyü -7sm.", "i": "63ff392a4321901ada88fd59.jpg", "c": "Tortlar"}, {"n": "Black Forest 12 Nəfərlik", "p": 76.0, "d": "Tortun diametri- 20 sm, hündürlüyü-7 sm", "i": "63ff393ee3828f5f0d5fea87.jpg", "c": "Tortlar"}, {"n": "Moruqlu 12 Nəfərlik", "p": 63.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "63ff39638bfa3caa3d64c6ef.jpg", "c": "Tortlar"}, {"n": "Premium Şokolad 12 Nəfərlik", "p": 89.0, "d": "Tortun diametri-20 sm, hündürlüyü 7 sm", "i": "63ff397e33e12e14109b98fa.jpg", "c": "Tortlar"}, {"n": "Mozaik 12 Nəfərlik", "p": 73.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "63ff398bcf7264a293b1bf2a.jpg", "c": "Tortlar"}, {"n": "Profitrol 12 Nəfərlik", "p": 68.0, "d": "Tortun diametri -20 sm, hündürlüyü -7 sm", "i": "63ff3994cb6f43d35403947a.jpg", "c": "Tortlar"}, {"n": "Profitrol 6 Nəfərlik", "p": 38.0, "d": "Tortun diametri -15 sm, hündürlüyü -7 sm", "i": "6426df2c6242e95f84c08c1d.jpg", "c": "Tortlar"}, {"n": "Red Velvet 6 Nəfərlik", "p": 40.0, "d": "Tortun diametri-15 sm, hündürlüyü -7 sm", "i": "6426df2c6242e95f84c08c1e.jpg", "c": "Tortlar"}, {"n": "Mozaik 6 Nəfərlik", "p": 46.0, "d": "Tortun diametri-15sm, hündürlüyü 7sm", "i": "6426df2c6242e95f84c08c24.jpg", "c": "Tortlar"}, {"n": "Moruqlu 6 Nəfərlik", "p": 44.0, "d": "Tortun diametri - 15sm, hündürlüyü - 7sm", "i": "6426df2c6242e95f84c08c2a.jpg", "c": "Tortlar"}, {"n": "Red Velvet 12 Nəfərlik", "p": 70.0, "d": "Tortun diametri-20 sm, hündürlüyü -7 sm", "i": "6426df2c6242e95f84c08c2b.jpg", "c": "Tortlar"}, {"n": "Ballı Tort 6 Nəfərlik", "p": 32.0, "d": "Tortun diametri - 15 sm, hündürlüyü - 7 sm", "i": "6426df2c6242e95f84c08c2c.jpg", "c": "Tortlar"}, {"n": "Ballı Tort 12 Nəfərlik", "p": 57.0, "d": "Tortun diametri - 20 sm, hündürlüyü - 7 sm", "i": "6426df2c6242e95f84c08c2d.jpg", "c": "Tortlar"}, {"n": "Spartak Tort 12 Nəfər", "p": 59.0, "d": "Tortun diametri -20 sm, hündürülüyü -7 sm", "i": "6426df2c6242e95f84c08c31.jpg", "c": "Tortlar"}, {"n": "İdeal Tort 12 Nəfər", "p": 67.0, "d": "Tortun diametri - 20 sm, hündürlüyü-7 sm", "i": "6426df2c6242e95f84c08c33.jpg", "c": "Tortlar"}, {"n": "Püstə - Moruq Tortu 12 Nəfərlik", "p": 82.0, "d": "Tortun diametri -20 sm, hündürlüyü -7 sm", "i": "643d7558ae26a22ebee4f6d3.jpg", "c": "Tortlar"}, {"n": "Püstə - Moruq 6 Nəfərlik", "p": 51.0, "d": "Tortun diametri -15 sm, hündürlüyü -7 sm", "i": "643d75e828fff45d998c729d.jpg", "c": "Tortlar"}, {"n": "Double chocolatine tortu 20 nəfərlik", "p": 127.0, "d": "Tortun diametri - 25sm, hündürlüyü - 7sm", "i": "6453416d4c58889783b2cfda.jpg", "c": "Tortlar"}, {"n": "Double chocolatin tortu 12 nəfərlik", "p": 93.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "64534199ce8e32acd54b5f78.jpg", "c": "Tortlar"}, {"n": "Vupi 6 nəfərlik", "p": 40.0, "d": "Tortun diametri -15sm, hündürlüyü -9sm", "i": "661e2907586d3e9068231245.jpg", "c": "Tortlar"}, {"n": "Vupi 12 nəfərlik", "p": 70.0, "d": "Tortun diametri -20sm, hündürlüyü -9sm", "i": "661e297f4731060582d0fc8e.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Çəhrayı \"Sevgi ilə yaşa \" yazısı ilə", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "661e57009a5e03dda1022bd8.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Sarı \"Sevgi ilə yaşa \" yazısı ilə", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "661e58184433f092a5829e82.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Yaşıl", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "661e58c025586b213b961a65.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Bənövşəyi \"Sevgi ilə yaşa \" yazısı ilə", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "661e594b35dadcbec6c67417.jpg", "c": "Tortlar"}, {"n": "Ballı Tort Maxi (20 nəfərlik)", "p": 84.0, "d": "Tortun diametri - 25 sm, hündürlüyü - 7 sm", "i": "662baac8826800bd55b9f88b.jpg", "c": "Tortlar"}, {"n": "Spartak Tort 20 Nəfər", "p": 88.0, "d": "Tortun diametri -25 sm, hündürülüyü -7 sm", "i": "662bab7ae247c08d07022717.jpg", "c": "Tortlar"}, {"n": "Karamelli 20 Nəfərlik", "p": 92.0, "d": "Tortun diametri - 25 sm, hündürlüyü - 7sm", "i": "662bac494e6dd1be939a2592.jpg", "c": "Tortlar"}, {"n": "Moruqlu 20 Nəfərlik", "p": 98.0, "d": "Tortun diametri - 25 sm, hündürlüyü - 7sm", "i": "662bacd2e247c08d0702276d.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Yaşıl\"Happy Bithday \" yazısı ilə", "p": 83.0, "d": "Tortun diametri-20sm, hündürlüyü 7sm", "i": "6639fcd80f6e9f56f1d3e460.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Mavi (HBD)", "p": 83.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "6659f6ed0791675d53296ad8.jpg", "c": "Tortlar"}, {"n": "Ballı 12 nəfərlik Buttercream Çəhrayı (HBD)", "p": 83.0, "d": "Tortun diametri - 20sm, hündürlüyü - 7sm", "i": "6659f7640b1491ee2a3aaf4b.jpg", "c": "Tortlar"}, {"n": "Küncütlü Şokoladlı Alma Qurusu (170 q)", "p": 26.0, "d": "Alma qurusu, küncüt və südlü şokolad", "i": "63e67f64f343db22d86370d4.jpg", "c": "Şokolad"}, {"n": "Medalyon Tünd Şokoladlı (170 q)", "p": 26.0, "d": "Püstə, badam, kişmiş, fındıq və tünd şokolad", "i": "63e67f64f343db22d86370d5.jpg", "c": "Şokolad"}, {"n": "Medalyon Südlü Şokoladlı (170 q)", "p": 25.0, "d": "Püstə, badam, kişmiş, fındıq və südlü şokolad", "i": "63e67f64f343db22d86370ee.jpg", "c": "Şokolad"}, {"n": "Draje Fındıqlı (200 q)", "p": 26.0, "d": "Kakao, karamelləşdirilmiş fındıq və südlü şokolad", "i": "6426df2c6242e95f84c08c11.jpg", "c": "Şokolad"}, {"n": "Ürək Formalı Şokolad 115qr", "p": 18.0, "d": "Südlü şokolad", "i": "6426df2c6242e95f84c08c12.jpg", "c": "Şokolad"}, {"n": "Şokoladlı Xurma 470qr", "p": 62.0, "d": "Xurma, qoz, südlü şokolad, karamel, gül ləçəyi", "i": "6426df2c6242e95f84c08c13.jpg", "c": "Şokolad"}, {"n": "Moruq 100 q", "p": 10.8, "d": "Moruq dolğusu və qara şokolad", "i": "6426df2c6242e95f84c08c14.jpg", "c": "Şokolad"}, {"n": "Medalyon Karamelli Şokoladlı (170 q)", "p": 26.0, "d": "Püstə, badam, kişmiş, fındıq və karamelli şokolad", "i": "6426df2c6242e95f84c08c15.jpg", "c": "Şokolad"}, {"n": "Şokoladlı Gavalı 115qr", "p": 12.0, "d": "Gavalı qurusu, qoz, südlü şokolad", "i": "6426df2c6242e95f84c08c19.jpg", "c": "Şokolad"}, {"n": "Draje Badamlı (200 q)", "p": 26.0, "d": "Kakao, karamelləşdirilmiş badam və tünd şokolad", "i": "6426df2c6242e95f84c08c20.jpg", "c": "Şokolad"}, {"n": "Spliter (100 q)", "p": 15.6, "d": "Badam filesi, fındıq, fıstıq və südlü şokolad", "i": "6426df2c6242e95f84c08c26.jpg", "c": "Şokolad"}, {"n": "Çinar klassik 100q", "p": 12.4, "d": "Bal, fındıq, qoz və qara şokolad", "i": "6426df2c6242e95f84c08c29.jpg", "c": "Şokolad"}, {"n": "Xurma-Qrilyaj  (100qr)", "p": 13.7, "d": "Хurma, fındıq, püstə, badam, hind qozu, tünd və südlü şokolad", "i": "6426df2c6242e95f84c08c30.jpg", "c": "Şokolad"}, {"n": "Karamelli Peçenka 200 qr", "p": 18.0, "d": "", "i": "6426df2c6242e95f84c08c35.jpg", "c": "Şokolad"}, {"n": "Şokolad Happy Birthday - Ürək Formalı (1 ədəd)", "p": 17.0, "d": "Südlü şokolad", "i": "6426df2c6242e95f84c08c36.jpg", "c": "Şokolad"}, {"n": "Draje - Fındıqlı Südlü Draje - 200 qr", "p": 26.0, "d": "", "i": "6426df2c6242e95f84c08c39.jpg", "c": "Şokolad"}, {"n": "Sobada Xurma 100 qr", "p": 12.4, "d": "Tərkibi: xurma, yumurta ağı, qoz, südlü şokolad", "i": "6426df2c6242e95f84c08c3b.jpg", "c": "Şokolad"}, {"n": "Şokolad - Love (Qızılı) (1 ədəd)", "p": 16.0, "d": "Südlü şokolad qovrulmuş findıq", "i": "6426df2c6242e95f84c08c3c.jpg", "c": "Şokolad"}, {"n": "Gavalı Südlü Şokolad 175 qr", "p": 26.0, "d": "Gavalı qurusu, südlü şokolad və qoz", "i": "6426df2c6242e95f84c08c3d.jpg", "c": "Şokolad"}, {"n": "Şokolad Happy Birthday - Ağ (1 ədəd)", "p": 20.0, "d": "Südlü şokolad püstə dənəcikləri ilə", "i": "6426df2c6242e95f84c08c3e.jpg", "c": "Şokolad"}, {"n": "Şokolad Lollipop Dovşan (1 ədəd)", "p": 8.0, "d": "Südlü şokolad", "i": "6426df2c6242e95f84c08c3f.jpg", "c": "Şokolad"}, {"n": "Draje - Badamlı Karamelli Üzəri Kakao 200 qr", "p": 26.0, "d": "", "i": "6426df2c6242e95f84c08c40.jpg", "c": "Şokolad"}, {"n": "Şokolad - Love (Qırmızı-Ağ) (1 ədəd)", "p": 16.0, "d": "Südlü şokolad qovrulmuş findıq Love yazısı ilə", "i": "6426df2c6242e95f84c08c41.jpg", "c": "Şokolad"}, {"n": "Krem Brule 100 qr", "p": 10.8, "d": "Tərkibi:südlü şokolad, krem brule dolğu", "i": "6426df2c6242e95f84c08c42.jpg", "c": "Şokolad"}, {"n": "Mango Tünd Şokolad 175 qr", "p": 26.0, "d": "Manqo qurusu, tünd şokolad", "i": "6426df2c6242e95f84c08c45.jpg", "c": "Şokolad"}, {"n": "Şokolad Happy Birthday - Qırmızı (1 ədəd)", "p": 20.0, "d": "Südlü şokolad püstə dənəcikləri ilə", "i": "6426df2c6242e95f84c08c4a.jpg", "c": "Şokolad"}, {"n": "Püstəli Nutella  (100qr)", "p": 14.3, "d": "Südlü şokolad, peçenya ,qovrulmuş püsrə və püstəli nutella", "i": "66224e69c3834697a9b1055d.jpg", "c": "Şokolad"}, {"n": "Fındıqlı Nutella  (100qr)", "p": 14.3, "d": "Südlü şokolad, peçenya, qovrulmuş fındıq və fındıqlı nutella", "i": "66224fcda7558c79d680f2b9.jpg", "c": "Şokolad"}, {"n": "Dubay şokoladı plitka (1 ədəd)", "p": 39.0, "d": "südlü şokolad, kərə yağı, kadayıf, püstə əzməsi və tahin", "i": "668963b56afc07fbcc3c717f.jpg", "c": "Şokolad"}, {"n": "Qozlu İrəvan kətəsi (mini, 5 ədəd 350 q)", "p": 13.0, "d": "Xırçıltılı kərə yağlı umaclı xəmir, üyüdülmüş qoz", "i": "643e5a2017f84db1a0e123c0.jpg", "c": "Quru meyvə"}, {"n": "İrəvan kətəsi (klassik, 5 ədəd 350 q)", "p": 12.0, "d": "Xırçıltılı kərə yağlı umaclı xəmir", "i": "64590e00448abad2f6790dc8.jpg", "c": "Quru meyvə"}, {"n": "Ekler (15 ədəd)", "p": 16.0, "d": "3 çeşid- 5 ədəd karamelli, 5 ədəd şokoladlı, 5 ədəd qaymaqlı", "i": "66222a2e171cd145aa49dce9.jpg", "c": "Quru meyvə"}, {"n": "Milli Paxlava (ədəd)", "p": 2.8, "d": "Tərkib: Kərə yağlı xəmir, şəkər tozu və qovrulmuş qoz dənəcikləri", "i": "663a083bb69c54c95e650b02.jpg", "c": "Quru meyvə"}, {"n": "Badambura (ədəd)", "p": 4.0, "d": "", "i": "66a23c9d71420f8d488d8ad7.jpg", "c": "Quru meyvə"}, {"n": "Şəkərbura (ədəd)", "p": 4.0, "d": "", "i": "66a23ce199d5d78c279c494f.jpg", "c": "Quru meyvə"}, {"n": "Çəngəl Bio Organic (10 ədəd)", "p": 3.0, "d": "10 ədəd", "i": "664dd6bbf39f86e7ca277edb.jpg", "c": "Digər"}, {"n": "Oxatan bürcü modeli", "p": 118.0, "d": "üzəri vilyur qanaj, tərkibi incə ballı yuxalar və plombir krem.", "i": "66d83b4599dc00b7efbbd11b.jpg", "c": "Digər"}];
-const FLAV={"Ballı": {"p": {"6": 32.0, "12": 57.0}, "img": "6426df2c6242e95f84c08c2d.jpg", "big": "6426df2c6242e95f84c08c2d-l.jpg"}, "Red Velvet": {"p": {"6": 40.0, "12": 70.0}, "img": "6426df2c6242e95f84c08c2b.jpg", "big": "6426df2c6242e95f84c08c2b-l.jpg"}, "Profitrol": {"p": {"12": 68.0, "6": 38.0}, "img": "63ff3994cb6f43d35403947a.jpg", "big": "63ff3994cb6f43d35403947a-l.jpg"}, "Moruqlu": {"p": {"12": 63.0, "6": 44.0}, "img": "63ff39638bfa3caa3d64c6ef.jpg", "big": "63ff39638bfa3caa3d64c6ef-l.jpg"}, "Mozaik": {"p": {"12": 73.0, "6": 46.0}, "img": "63ff398bcf7264a293b1bf2a.jpg", "big": "63ff398bcf7264a293b1bf2a-l.jpg"}, "Black Forest": {"p": {"12": 76.0}, "img": "63ff393ee3828f5f0d5fea87.jpg", "big": "63ff393ee3828f5f0d5fea87-l.jpg"}, "Premium Şokolad": {"p": {"12": 89.0}, "img": "63ff397e33e12e14109b98fa.jpg", "big": "63ff397e33e12e14109b98fa-l.jpg"}, "Karamelli": {"p": {"12": 61.0}, "img": "63ff391ed3bfc64d4bc5b0ea.jpg", "big": "63ff391ed3bfc64d4bc5b0ea-l.jpg"}, "Sebastian": {"p": {"12": 77.0}, "img": "63ff392a4321901ada88fd59.jpg", "big": "63ff392a4321901ada88fd59-l.jpg"}, "Parlament": {"p": {"12": 59.0}, "img": "63ff38b7706bdcedb4ee6309.jpg", "big": "63ff38b7706bdcedb4ee6309-l.jpg"}, "Spartak": {"p": {"12": 59.0}, "img": "6426df2c6242e95f84c08c31.jpg", "big": "6426df2c6242e95f84c08c31.jpg"}, "İdeal": {"p": {"12": 67.0}, "img": "6426df2c6242e95f84c08c33.jpg", "big": "6426df2c6242e95f84c08c33.jpg"}, "Püstə-Moruq": {"p": {"6": 51.0, "12": 82.0}, "img": "643d7558ae26a22ebee4f6d3.jpg", "big": "643d7558ae26a22ebee4f6d3.jpg"}};
+const FLAV={"Ballı": {"p": {"6": 32.0, "12": 57.0}, "img": "6426df2c6242e95f84c08c2d.jpg", "big": "6426df2c6242e95f84c08c2d-l.jpg"}, "Red Velvet": {"p": {"6": 40.0, "12": 70.0}, "img": "6426df2c6242e95f84c08c2b.jpg", "big": "6426df2c6242e95f84c08c2b-l.jpg"}, "Profitrol": {"p": {"12": 68.0, "6": 38.0}, "img": "63ff3994cb6f43d35403947a.jpg", "big": "63ff3994cb6f43d35403947a-l.jpg"}, "Moruqlu": {"p": {"12": 63.0, "6": 44.0}, "img": "63ff39638bfa3caa3d64c6ef.jpg", "big": "63ff39638bfa3caa3d64c6ef-l.jpg"}, "Mozaik": {"p": {"12": 73.0, "6": 46.0}, "img": "63ff398bcf7264a293b1bf2a.jpg", "big": "63ff398bcf7264a293b1bf2a-l.jpg"}, "Black Forest": {"p": {"12": 76.0}, "img": "63ff393ee3828f5f0d5fea87.jpg", "big": "63ff393ee3828f5f0d5fea87-l.jpg"}, "Premium Şokolad": {"p": {"12": 89.0}, "img": "63ff397e33e12e14109b98fa.jpg", "big": "63ff397e33e12e14109b98fa-l.jpg"}, "Karamelli": {"p": {"12": 61.0}, "img": "63ff391ed3bfc64d4bc5b0ea.jpg", "big": "63ff391ed3bfc64d4bc5b0ea-l.jpg"}, "Sebastian": {"p": {"12": 77.0}, "img": "63ff392a4321901ada88fd59.jpg", "big": "63ff392a4321901ada88fd59-l.jpg"}, "Parlament": {"p": {"12": 59.0}, "img": "63ff38b7706bdcedb4ee6309.jpg", "big": "63ff38b7706bdcedb4ee6309-l.jpg"}, "Spartak": {"p": {"12": 59.0}, "img": "6426df2c6242e95f84c08c31.jpg", "big": "6426df2c6242e95f84c08c31.jpg"}, "İdeal": {"p": {"12": 67.0}, "img": "6426df2c6242e95f84c08c33.jpg", "big": "6426df2c6242e95f84c08c33.jpg"}, "Püstə-Moruq": {"p": {"6": 51.0}, "img": "643d7558ae26a22ebee4f6d3.jpg", "big": "643d7558ae26a22ebee4f6d3.jpg"}};
 const EXTRA=[{k:"cand",az:"Şam dəsti",ru:"Свечи",en:"Candles",p:3},{k:"bal",az:"Şar dəsti",ru:"Шары",en:"Balloons",p:15},{k:"card",az:"Açıqca",ru:"Открытка",en:"Card",p:3},{k:"photo",az:"Fototort çapı",ru:"Фотопечать",en:"Photo print",p:10}];
-const ZONES=[["Yasamal",0,"30–45"],["Nəsimi",4,"30–45"],["Səbail",4,"30–50"],["Nərimanov",5,"40–60"],["Xətai",6,"45–60"],["Binəqədi",6,"45–70"],["Nizami",6,"45–70"],["Sabunçu",8,"60–80"],["Suraxanı",9,"60–90"],["Xəzər",12,"70–100"]];
+const BR=[["Cake Boutique","Ə. Haqverdiyev küç. 74A","Yasamal · hər gün 08:15–22:00","Balli Bisi Əbdürrəhim bəy Haqverdiyev 74A Bakı"],["Kafe","Y. Məmmədəliyev küç. 4-10","Səbail","Balli Bisi Yusif Məmmədəliyev 4 Bakı"],["Filial","Heydər Əliyev pr.","Nərimanov · 09:00–21:00","Balli Bisi Nərimanov Bakı"]];
+const FAQ=[["Tortu neçə gün əvvəl sifariş etməliyəm?","Hazır tortları eyni gün, xüsusi dizaynlı tortları ən azı 2 gün əvvəl sifariş edin."],["Beh tələb olunur?","Xüsusi sifarişlərdə məbləğin bir hissəsi əvvəlcədən ödənilir."],["Tortu necə saxlamaq lazımdır?","Soyuducuda, +2…+6 °C-də. Süfrəyə verməzdən 20–30 dəqiqə əvvəl çıxarın."],["Çatdırılma neçəyədir?","Qiymət rayondan asılıdır, sifariş zamanı dəqiqləşdirilir."],["Şəkərsiz və ya allergiyasız tort varmı?","Bəzi tortlarda qoz-fındıq və süd var. Tərkib işarələrinə baxın, sualınız olsa yazın."]];
+const HOL=[["Yeni il",[1,1],"Bayram tortları və şokolad dəstləri"],["Sevgililər günü",[2,14],"Ürək formalı tortlar və şokolad"],["8 Mart",[3,8],"Qadınlar günü üçün hədiyyələr"],["Novruz",[3,20],"Bayram süfrəsi üçün şirniyyat"],["Uşaqlar günü",[6,1],"Uşaq tortları və fototortlar"]];
 const T={
- ru:{demo:"Демо",nav1:"Собрать торт",nav2:"Меню",nav3:"Для офиса",nav4:"Филиалы",h1:"Главное украшение праздничного стола",hp:"От медового торта до Red Velvet — свежая выпечка каждый день. Выберите размер, вкус и надпись, а мы доставим.",cta1:"Собрать торт",cta2:"Смотреть меню",s1:"позиций",s2:"каждый день",s3:"филиала",trip:"31 отзыв · филиал Сабаиль",nyh:"Закажите новогодний торт заранее",nyp:"Неделя перед 31 декабря самая загруженная. Забронируйте торт сейчас.",nyb:"Заказать новогодний торт",bh:"Соберите свой торт",bp:"Четыре шага. Цена считается сразу, заказ уходит в WhatsApp готовым сообщением.",st1:"Выберите вкус",st2:"Выберите размер",st3:"Дополнения",exn:"Цены дополнений — пример.",st4:"Дата и надпись",ld:"Дата",lh:"Как получите?",o1:"Самовывоз",o2:"Доставка",lt:"Надпись на торте",lf:"Пример фото (по желанию)",df:"Выберите фото понравившегося дизайна. Отправите его в WhatsApp.",tot:"Итого",send:"Заказать через WhatsApp",sn:"С вами свяжутся для подтверждения.",mh:"Меню",mp:"Готовые торты, шоколад ручной работы и сухофрукты.",ch:"Для офиса и мероприятий",cp:"Дни рождения в компании, конференции, подарки клиентам. Особые цены на крупные заказы.",c1:"Торты и наборы с логотипом",c2:"Оплата по счёту",c3:"Доставка в офис к нужному времени",l1:"Компания",l2:"Кол-во человек",l3:"Что нужно?",l4:"Комментарий",cb:"Запросить предложение",dh:"Сколько стоит доставка?",dp:"Выберите район и сразу увидите цену.",lz:"Район",dc:"Доставка",dn:"Цены — пример.",soon:"Скоро",rh:"Не забудьте дни рождения близких",rp:"Укажите дату — напомним за неделю и предложим любимый торт.",rn:"Чей?",rb:"Напомнить",fh:"Филиалы",f1:"Ясамал · ежедневно 08:15–22:00",f2t:"Кафе",f3t:"Филиал",f3:"Нариманов · 09:00–21:00"},
- en:{demo:"Demo",nav1:"Build a cake",nav2:"Menu",nav3:"Corporate",nav4:"Locations",h1:"The crown of your celebration table",hp:"From honey cake to Red Velvet, baked fresh every day. Pick the size, flavour and message, and we deliver.",cta1:"Build your cake",cta2:"See the menu",s1:"items",s2:"every day",s3:"locations",trip:"31 reviews · Sabail branch",nyh:"Order your New Year cake now",nyp:"The week before 31 December is the busiest. Reserve your cake today.",nyb:"Order a New Year cake",bh:"Build your own cake",bp:"Four steps. The price updates instantly and the order goes to WhatsApp as a ready message.",st1:"Choose a flavour",st2:"Choose a size",st3:"Extras",exn:"Extra prices are examples.",st4:"Date and message",ld:"Date",lh:"Pickup or delivery?",o1:"Pickup",o2:"Delivery",lt:"Message on the cake",lf:"Reference photo (optional)",df:"Pick a photo of a design you like. You will send it on WhatsApp.",tot:"Total",send:"Order on WhatsApp",sn:"We will contact you to confirm.",mh:"Menu",mp:"Ready cakes, handmade chocolate and dried fruit sets.",ch:"For offices and events",cp:"Team birthdays, conferences and client gifts. Special prices for large orders.",c1:"Logo cakes and chocolate sets",c2:"Invoice payment",c3:"Office delivery on time",l1:"Company",l2:"Guests",l3:"What do you need?",l4:"Notes",cb:"Request a quote",dh:"How much is delivery?",dp:"Pick your district and see the price.",lz:"District",dc:"Delivery",dn:"Prices are examples.",soon:"Coming soon",rh:"Never forget a birthday",rp:"Add the date, we remind you a week before and suggest their favourite cake.",rn:"Whose?",rb:"Remind me",fh:"Locations",f1:"Yasamal · daily 08:15–22:00",f2t:"Café",f3t:"Branch",f3:"Narimanov · 09:00–21:00"}
+ ru:{nav1:"Собрать торт",nav2:"Меню",nav3:"Для офиса",nav4:"Филиалы",cart:"Корзина",h1:"Главное украшение праздничного стола",hp:"От медового торта до Red Velvet — свежая выпечка каждый день. Выберите размер, вкус и надпись, а мы доставим.",cta1:"Собрать торт",cta2:"Смотреть меню",s1:"позиций",s2:"каждый день",s3:"филиала",trip:"31 отзыв · филиал Сабаиль",holh:"Готовьтесь к праздникам",holp:"Праздничные дни самые загруженные. Бронируйте торт заранее.",bh:"Соберите свой торт",bp:"Четыре шага. Цена считается сразу — добавьте в корзину или отправьте в WhatsApp.",st1:"Выберите вкус",st2:"Выберите размер",gq:"Сколько гостей?",st3:"Дополнения",exn:"Цены дополнений — пример.",st4:"Дата и надпись",ld:"Дата",lt:"Надпись на торте",lf:"Пример фото (по желанию)",df:"Выберите фото дизайна. Отправите его в WhatsApp.",tot:"Итого",tocart:"В корзину",send:"Сразу в WhatsApp",agt:"Ваш последний заказ:",agb:"Повторить",mh:"Меню",mp:"Готовые торты, шоколад ручной работы и сухофрукты.",ch:"Для офиса и мероприятий",cp:"Дни рождения в компании, конференции, подарки клиентам. Особые цены на крупные заказы.",c1:"Торты и наборы с логотипом",c2:"Оплата по счёту",c3:"Доставка в офис к нужному времени",l1:"Компания",l2:"Кол-во человек",l3:"Что нужно?",l4:"Комментарий",cb:"Запросить предложение",fqh:"Частые вопросы",fqn:"Ответы — пример, будут подтверждены.",fh:"Филиалы",lh:"Как получите?",o1:"Самовывоз",o2:"Доставка",la:"Адрес",gift:"Отправить как подарок",gn:"Имя получателя",ga:"Адрес получателя",gc:"Текст открытки",anon:"Не говорить, от кого",checkout:"Заказать через WhatsApp"},
+ en:{nav1:"Build a cake",nav2:"Menu",nav3:"Corporate",nav4:"Locations",cart:"Cart",h1:"The crown of your celebration table",hp:"From honey cake to Red Velvet, baked fresh every day. Pick the size, flavour and message, and we deliver.",cta1:"Build your cake",cta2:"See the menu",s1:"items",s2:"every day",s3:"locations",trip:"31 reviews · Sabail branch",holh:"Get ready for the holidays",holp:"Holidays are the busiest days. Reserve your cake early.",bh:"Build your own cake",bp:"Four steps. The price updates instantly — add it to the cart or send it to WhatsApp.",st1:"Choose a flavour",st2:"Choose a size",gq:"How many guests?",st3:"Extras",exn:"Extra prices are examples.",st4:"Date and message",ld:"Date",lt:"Message on the cake",lf:"Reference photo (optional)",df:"Pick a photo of a design you like. You will send it on WhatsApp.",tot:"Total",tocart:"Add to cart",send:"Send to WhatsApp",agt:"Your last order:",agb:"Repeat",mh:"Menu",mp:"Ready cakes, handmade chocolate and dried fruit sets.",ch:"For offices and events",cp:"Team birthdays, conferences and client gifts. Special prices for large orders.",c1:"Logo cakes and chocolate sets",c2:"Invoice payment",c3:"Office delivery on time",l1:"Company",l2:"Guests",l3:"What do you need?",l4:"Notes",cb:"Request a quote",fqh:"Frequently asked questions",fqn:"Answers are examples, to be confirmed.",fh:"Locations",lh:"Pickup or delivery?",o1:"Pickup",o2:"Delivery",la:"Address",gift:"Send as a gift",gn:"Recipient's name",ga:"Recipient's address",gc:"Card message",anon:"Keep me anonymous",checkout:"Order on WhatsApp"}
 };
 const AZ={};document.querySelectorAll("[data-t]").forEach(e=>AZ[e.dataset.t]=e.textContent);
 let lang="az";
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>(Math.round(n*100)/100).toString()+" ₼";
-function wa(t){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank")}
-function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),2200)}
-document.querySelectorAll("[data-wa]").forEach(e=>e.addEventListener("click",ev=>{ev.preventDefault();wa("Salam! Sifariş vermək istəyirəm.")}));
+const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function wa(t,num){window.open("https://wa.me/"+(num===undefined?WA:num)+"?text="+encodeURIComponent(t),"_blank")}
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("show"),2200)}
+$("#fab").addEventListener("click",e=>{e.preventDefault();wa("Salam! Sifariş vermək istəyirəm.")});
 
 /* dates */
 const today=new Date(),iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const plus=n=>{const d=new Date(today);d.setDate(d.getDate()+n);return iso(d)};
-["#date","#cd","#rd"].forEach(s=>$(s).min=iso(today));$("#date").min=plus(1);$("#date").value=plus(2);
+["#cd","#odate"].forEach(s=>$(s).min=iso(today));$("#date").min=plus(1);$("#date").value=plus(2);$("#odate").value=plus(1);
 
-/* countdown */
-function cd(){const ny=new Date(today.getFullYear()+(today.getMonth()===0&&today.getDate()<2?0:1),0,1),ms=ny-new Date();const d=Math.max(0,Math.floor(ms/864e5)),h=Math.floor(ms/36e5)%24;
- const L={az:["gün","saat"],ru:["дней","часов"],en:["days","hours"]}[lang];$("#count").innerHTML=`<div><b>${d}</b><small>${L[0]}</small></div><div><b>${h}</b><small>${L[1]}</small></div>`}
+/* open status (Baku time) */
+function openStatus(){const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Baku",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date()).split(":").map(Number);
+ const m=p[0]*60+p[1],on=m>=495&&m<1320,el=$("#open");el.classList.toggle("off",!on);
+ el.querySelector("span").textContent=on?{az:"Açıqdır · 22:00-a qədər",ru:"Открыто до 22:00",en:"Open until 22:00"}[lang]:{az:"Bağlıdır · 08:15-də açılır",ru:"Закрыто · откроется в 08:15",en:"Closed · opens 08:15"}[lang]}
+
+/* holidays */
+function rHol(){const items=HOL.map(([n,[mo,d],s])=>{let t=new Date(today.getFullYear(),mo-1,d);if(t<new Date(today.getFullYear(),today.getMonth(),today.getDate()))t=new Date(today.getFullYear()+1,mo-1,d);return {n,s,t,days:Math.round((t-new Date(today.getFullYear(),today.getMonth(),today.getDate()))/864e5)}}).sort((a,b)=>a.t-b.t);
+ const dl={az:"gün qalıb",ru:"дн. осталось",en:"days left"}[lang],bt={az:"Əvvəlcədən sifariş et",ru:"Заказать заранее",en:"Pre-order"}[lang];
+ $("#hol").innerHTML=items.map((h,i)=>`<div class="h ${i?"":"first"}"><b>${esc(h.n)}</b><span>${h.t.getDate()}.${String(h.t.getMonth()+1).padStart(2,"0")} · ${esc(h.s)}</span><strong>${h.days}</strong><span>${dl}</span><button data-h="${esc(h.n)}">${bt}</button></div>`).join("")}
+$("#hol").addEventListener("click",e=>{const b=e.target.closest("[data-h]");if(b){$("#text").placeholder=b.dataset.h+" mübarək!";location.hash="konstruktor"}});
 
 /* builder */
 const st={f:Object.keys(FLAV)[0],s:"12",x:new Set()};
 function rFlav(){$("#flav").innerHTML=Object.entries(FLAV).map(([k,v])=>`<button type="button" class="${k===st.f?"on":""}" data-f="${esc(k)}"><img src="img/${esc(v.img)}" alt="" loading="lazy"><span>${esc(k)}</span></button>`).join("")}
 function rSize(){const p=FLAV[st.f].p;const opts=[["6","6 nəfər","Ø 15 sm"],["12","12 nəfər","Ø 20 sm"],["20","20+ nəfər",""]];
  if(!p[st.s]&&st.s!=="20")st.s=p["12"]?"12":"6";
- $("#size").innerHTML=opts.map(([k,a,b])=>{const pr=k==="20"?"razılaşma ilə":(p[k]?fmt(p[k]):"");return `<button type="button" class="chip ${k===st.s?"on":""}" data-s="${k}" ${k!=="20"&&!p[k]?"disabled":""}>${a}<small>${b}${b&&pr?" · ":""}${pr||"yoxdur"}</small></button>`}).join("")}
+ $("#size").innerHTML=opts.map(([k,a,b])=>{const pr=k==="20"?"razılaşma ilə":(p[k]?fmt(p[k]):"yoxdur");return `<button type="button" class="chip ${k===st.s?"on":""}" data-s="${k}" ${k!=="20"&&!p[k]?"disabled":""}>${a}<small>${b}${b?" · ":""}${pr}</small></button>`}).join("")}
+function rGuide(){const g=Math.max(1,+$("#guests").value||1),p=FLAV[st.f].p;let r;
+ if(g<=6&&p["6"])r="6 nəfərlik tort";else if(g<=12)r="12 nəfərlik tort";else if(g<=18&&p["6"])r="12 + 6 nəfərlik tort";else if(g<=24)r="iki dənə 12 nəfərlik tort";else r="20+ nəfərlik xüsusi tort";
+ $("#gres").innerHTML="Məsləhət: <b>"+r+"</b>"}
 function rExtra(){$("#extra").innerHTML=EXTRA.map(e=>`<button type="button" class="chip ${st.x.has(e.k)?"on":""}" data-x="${e.k}">${esc(e[lang])}<small>+${fmt(e.p)}</small></button>`).join("")}
+function cakeItem(){const f=FLAV[st.f],base=st.s==="20"?0:f.p[st.s];let tot=base;const ex=EXTRA.filter(e=>st.x.has(e.k));ex.forEach(e=>tot+=e.p);
+ const opts=[st.s==="20"?"20+ nəfər":st.s+" nəfər"].concat(ex.map(e=>e.az));if($("#text").value)opts.push("yazı: “"+$("#text").value+"”");if($("#date").value)opts.push("tarix: "+$("#date").value);if(st.photo)opts.push("nümunə şəkil var");
+ return {id:"c"+Date.now(),n:st.f+" tortu",p:tot,q:1,i:f.img,o:opts.join(", "),fixed:!base}}
 function rSum(){const f=FLAV[st.f],base=st.s==="20"?null:f.p[st.s];let tot=base||0;
  const rows=[["Dad",st.f],["Ölçü",st.s==="20"?"20+ nəfər":st.s+" nəfər"],["Tort",base?fmt(base):"razılaşma ilə"]];
  EXTRA.filter(e=>st.x.has(e.k)).forEach(e=>{tot+=e.p;rows.push([e[lang],"+"+fmt(e.p)])});
- const z=ZONES[+$("#zone").value||0];if($("#how").value==="del"){tot+=z[1];rows.push(["Çatdırılma ("+z[0]+")",z[1]?"+"+fmt(z[1]):"pulsuz"])}
  rows.push(["Tarix",$("#date").value||"—"]);if($("#text").value)rows.push(["Yazı","“"+$("#text").value+"”"]);
  $("#simg").src="img/"+f.big;$("#stitle").textContent=st.f+" tortu";
  $("#slist").innerHTML=rows.map(r=>`<li><span>${esc(r[0])}</span><b>${esc(r[1])}</b></li>`).join("");
  $("#stotal").textContent=base?fmt(tot):"—";st.rows=rows;st.tot=base?tot:null}
-function rAll(){rFlav();rSize();rExtra();rSum()}
-$("#flav").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(b){st.f=b.dataset.f;rAll()}});
-$("#size").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b&&!b.disabled){st.s=b.dataset.s;rAll()}});
-$("#extra").addEventListener("click",e=>{const b=e.target.closest("[data-x]");if(b){st.x.has(b.dataset.x)?st.x.delete(b.dataset.x):st.x.add(b.dataset.x);rAll()}});
-["#date","#how","#text","#zone"].forEach(s=>$(s).addEventListener("input",rSum));
+function rB(){rFlav();rSize();rExtra();rSum();rGuide()}
+$("#flav").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(b){st.f=b.dataset.f;rB()}});
+$("#size").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b&&!b.disabled){st.s=b.dataset.s;rB()}});
+$("#extra").addEventListener("click",e=>{const b=e.target.closest("[data-x]");if(b){st.x.has(b.dataset.x)?st.x.delete(b.dataset.x):st.x.add(b.dataset.x);rB()}});
+["#date","#text"].forEach(s=>$(s).addEventListener("input",rSum));$("#guests").addEventListener("input",rGuide);
 $("#file").addEventListener("change",e=>{const f=e.target.files[0];if(f){const p=$("#prev");p.src=URL.createObjectURL(f);p.hidden=false;st.photo=true}});
 $("#send").addEventListener("click",()=>{wa("Salam! Tort sifariş etmək istəyirəm:\n"+st.rows.map(r=>r[0]+": "+r[1]).join("\n")+(st.tot?"\nCəmi: "+fmt(st.tot):"")+(st.photo?"\nNümunə şəkli göndərirəm.":""))});
+$("#tocart").addEventListener("click",()=>{addCart(cakeItem())});
+
+/* cart */
+let cart=store.get("bb-cart",[]);
+function saveCart(){store.set("bb-cart",cart);$("#ccount").textContent=cart.reduce((a,c)=>a+c.q,0);rCart()}
+function addCart(it){const ex=cart.find(c=>c.n===it.n&&c.o===it.o);ex?ex.q++:cart.push(it);saveCart();toast({az:"Səbətə əlavə olundu",ru:"Добавлено в корзину",en:"Added to cart"}[lang])}
+function rCart(){$("#clist").innerHTML=cart.length?cart.map((c,i)=>`<div class="ci"><img src="img/${esc(c.i)}" alt=""><div><b>${esc(c.n)}</b>${c.o?`<small>${esc(c.o)}</small>`:""}<small>${c.fixed?"qiymət razılaşma ilə":fmt(c.p)}</small></div><div class="qty"><button data-d="${i}" aria-label="Azalt">−</button><span>${c.q}</span><button data-i="${i}" aria-label="Artır">+</button></div></div>`).join(""):`<p class="note">Səbət boşdur. Menyudan və ya konstruktordan məhsul əlavə edin.</p>`;
+ $("#ctotal").textContent=fmt(cart.reduce((a,c)=>a+c.p*c.q,0))}
+$("#clist").addEventListener("click",e=>{const d=e.target.dataset;if(d.i!==undefined)cart[+d.i].q++;if(d.d!==undefined){cart[+d.d].q--;if(!cart[+d.d].q)cart.splice(+d.d,1)}saveCart()});
+const openCart=o=>document.body.classList.toggle("open-cart",o);
+$("#cartbtn").addEventListener("click",()=>openCart(true));$("#cclose").addEventListener("click",()=>openCart(false));$("#shade").addEventListener("click",()=>openCart(false));
+$("#ohow").addEventListener("input",()=>$("#addrw").hidden=$("#ohow").value!=="del");
+$("#gift").addEventListener("input",()=>$("#giftw").hidden=!$("#gift").checked);
+$("#checkout").addEventListener("click",()=>{if(!cart.length){toast("Səbət boşdur");return}
+ let m="Salam! Sifariş vermək istəyirəm:\n"+cart.map(c=>`• ${c.q} × ${c.n}${c.o?" ("+c.o+")":""} — ${c.fixed?"razılaşma ilə":fmt(c.p*c.q)}`).join("\n")+"\nCəmi: "+$("#ctotal").textContent+"\nTarix: "+$("#odate").value+"\n"+($("#ohow").value==="del"?"Çatdırılma: "+($("#oaddr").value||"ünvan yazılacaq"):"Gəlib götürəcəm");
+ if($("#gift").checked)m+=`\n\nHƏDİYYƏ\nAlıcı: ${$("#gname").value}\nÜnvan: ${$("#gaddr").value}\nAçıqca: ${$("#gcard").value}${$("#anon").checked?"\nKimdən olduğu deyilməsin.":""}`;
+ store.set("bb-last",cart.map(c=>({...c})));wa(m);rAgain()});
+
+/* last order */
+function rAgain(){const l=store.get("bb-last",null);$("#again").hidden=!l;if(l)$("#agl").textContent=l.map(c=>c.q+" × "+c.n).join(", ")}
+$("#agb").addEventListener("click",()=>{cart=store.get("bb-last",[]).map(c=>({...c}));saveCart();openCart(true)});
 
 /* menu */
-const cats=[...new Set(MENU.map(m=>m.c))];let cat=cats[0];
-function rTabs(){$("#tabs").innerHTML=cats.map(c=>`<button class="tab ${c===cat?"on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("")}
-function rGrid(){const q=$("#q").value.trim().toLowerCase();const list=MENU.filter(m=>q?(m.n+" "+m.d).toLowerCase().includes(q):m.c===cat);
- $("#grid").innerHTML=list.length?list.map((m,i)=>`<article class="card"><img src="img/${esc(m.i)}" alt="${esc(m.n)}" loading="lazy"><div class="b"><h3>${esc(m.n)}</h3>${m.d?`<p>${esc(m.d)}</p>`:""}<div class="r"><b>${fmt(m.p)}</b><button class="add" data-m="${MENU.indexOf(m)}">Sifariş et</button></div></div></article>`).join(""):`<p class="empty">Heç nə tapılmadı.</p>`}
+const TAGS=[["qoz-fındıq",/qoz|fındıq|findiq|badam|püstə|fıstıq|hind qozu/i],["süd",/süd|krem|qaymaq|pendir/i],["şokolad",/şokolad|kakao/i],["meyvə",/moruq|çiyələk|gavalı|alma|xurma|ərik|albalı/i]];
+const tags=m=>TAGS.filter(t=>t[1].test(m.n+" "+m.d)).map(t=>t[0]);
+let favs=store.get("bb-fav",[]),cat=null,bud=0;
+const BUD=[[0,"Hamısı",0,1e9],[1,"30 ₼-dək",0,30],[2,"30–60 ₼",30,60],[3,"60 ₼+",60,1e9]];
+function cats(){const c=[...new Set(MENU.map(m=>m.c))];return favs.length?["♥ Seçilmişlər"].concat(c):c}
+function rTabs(){const c=cats();if(!c.includes(cat))cat=c[favs.length?1:0];$("#tabs").innerHTML=c.map(x=>`<button class="tab ${x===cat?"on":""}" data-c="${esc(x)}">${esc(x)}</button>`).join("");
+ $("#budget").innerHTML=BUD.map(b=>`<button class="tab sm ${b[0]===bud?"on":""}" data-b="${b[0]}">${b[1]}</button>`).join("")}
+function rGrid(){const q=$("#q").value.trim().toLowerCase(),b=BUD[bud];
+ const list=MENU.map((m,i)=>({...m,k:i})).filter(m=>(q?(m.n+" "+m.d).toLowerCase().includes(q):(cat==="♥ Seçilmişlər"?favs.includes(m.k):m.c===cat))&&m.p>=b[2]&&m.p<b[3]);
+ $("#grid").innerHTML=list.length?list.map(m=>`<article class="card"><img src="img/${esc(m.i)}" alt="${esc(m.n)}" loading="lazy">
+ <button class="share" data-sh="${m.k}" aria-label="Dosta göndər"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg></button>
+ <button class="fav ${favs.includes(m.k)?"on":""}" data-fv="${m.k}" aria-label="Seçilmişlərə əlavə et"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11Z"/></svg></button>
+ <div class="b"><div class="tags">${tags(m).map(t=>`<span>${t}</span>`).join("")}</div><h3>${esc(m.n)}</h3>${m.d?`<p>${esc(m.d)}</p>`:""}<div class="r"><b>${fmt(m.p)}</b><button class="add" data-m="${m.k}">Səbətə at</button></div></div></article>`).join(""):`<p class="empty">Heç nə tapılmadı.</p>`}
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(b){cat=b.dataset.c;$("#q").value="";rTabs();rGrid()}});
+$("#budget").addEventListener("click",e=>{const b=e.target.closest("[data-b]");if(b){bud=+b.dataset.b;rTabs();rGrid()}});
 $("#q").addEventListener("input",rGrid);
-$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){const m=MENU[+b.dataset.m];wa(`Salam! Sifariş vermək istəyirəm: ${m.n} (${fmt(m.p)})`)}});
+$("#grid").addEventListener("click",e=>{const a=e.target.closest("[data-m]"),f=e.target.closest("[data-fv]"),s=e.target.closest("[data-sh]");
+ if(a){const m=MENU[+a.dataset.m];addCart({n:m.n,p:m.p,q:1,i:m.i,o:""})}
+ if(f){const k=+f.dataset.fv;favs=favs.includes(k)?favs.filter(x=>x!==k):favs.concat(k);store.set("bb-fav",favs);rTabs();rGrid()}
+ if(s){const m=MENU[+s.dataset.sh];wa(`Bu tortu sifariş edək? 😊\n${m.n} — ${fmt(m.p)}\n${SITE}#menyu`,"")}});
 
-/* delivery */
-$("#zone").innerHTML=ZONES.map((z,i)=>`<option value="${i}">${z[0]}</option>`).join("");
-function rZone(){const z=ZONES[+$("#zone").value];$("#dprice").textContent=z[1]?fmt(z[1]):"Pulsuz";$("#dtime").textContent=z[2]+" dəq";rSum()}
-$("#zone").addEventListener("input",rZone);
+/* faq, branches */
+$("#faq").innerHTML=FAQ.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+$("#branches").innerHTML=BR.map(b=>`<div><small>${esc(b[0])}</small><b>${esc(b[1])}</b><span>${esc(b[2])}</span><div class="row">
+ <a class="btn berry" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b[3])}">Google Maps</a>
+ <a class="btn line" target="_blank" rel="noopener" href="https://waze.com/ul?q=${encodeURIComponent(b[3])}&navigate=yes">Waze ilə yol</a></div></div>`).join("");
 
-/* forms */
+/* corporate */
 $("#corp").addEventListener("submit",e=>{e.preventDefault();wa(`Salam! Korporativ sifariş:\nŞirkət: ${$("#cn").value}\nNəfər: ${$("#cq").value}\nTarix: ${$("#cd").value}\nMəhsul: ${$("#ct").value}\n${$("#cm").value}`)});
-$("#rem").addEventListener("submit",e=>{e.preventDefault();toast(lang==="az"?"Bu funksiya tezliklə aktiv olacaq.":lang==="ru"?"Функция скоро появится.":"Coming soon.")});
+
+/* owner section */
+$("#demoMsg").innerHTML=esc("Salam! Sifariş vermək istəyirəm:\n• 1 × Red Velvet tortu (12 nəfər, şam dəsti, yazı: “Ad günün mübarək, Leyla!”) — 73 ₼\n• 2 × Medalyon Südlü Şokoladlı — 50 ₼\nCəmi: 123 ₼\nTarix: "+plus(2)+"\nÇatdırılma: Nəsimi, Rəşid Behbudov küç.")+"<time>12:41</time>";
+$("#want").addEventListener("click",()=>wa("Salam! Balli Bisi üçün hazırladığınız saytı gördüm, maraqlanıram.",SELLER_WA));
+$("#qrx").addEventListener("click",()=>$("#qrf").remove());
 
 /* language */
 function setLang(l){lang=l;document.documentElement.lang=l;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
- document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;e.textContent=l==="az"?AZ[k]:(T[l][k]||AZ[k])});rExtra();cd()}
+ document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;e.textContent=l==="az"?AZ[k]:(T[l][k]||AZ[k])});rExtra();rHol();openStatus()}
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 
-rTabs();rGrid();rZone();rAll();cd();setInterval(cd,6e4);
+rTabs();rGrid();rB();rHol();openStatus();saveCart();rAgain();setInterval(openStatus,6e4);
 }
 </script>
+<script>(function(){var q=document.getElementById('qrf'),s=document.getElementById('sahib');if(q&&s&&'IntersectionObserver'in window){new IntersectionObserver(function(e){q.style.visibility=e[0].isIntersecting?'hidden':''}).observe(s)}})()</script>
 </body>
 </html>
