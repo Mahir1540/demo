@@ -1,0 +1,569 @@
+<!DOCTYPE html><html lang="az"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Harrbidoner — fast food sifarişi</title><meta name="description" content="Harrbidoner: dönər, tantuni, burger və kombo menyular. Kombo qurucusu, qrup sifarişi, sifariş WhatsApp ilə."><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#d62828">
+<meta property="og:title" content="Harrbidoner — isti, sürətli, dadlı"><meta property="og:description" content="Kombonu yığ, acılığı seç, sifariş WhatsApp-a gəlsin."><meta property="og:image" content="https://mahir1540.github.io/demo/harrbidoner/og.jpg"><meta property="og:url" content="https://mahir1540.github.io/demo/harrbidoner/"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#141010;--bg2:#2d2525;--surf:#211c1c;--ink:#f4f1ec;--muted:#b3ada4;--line:rgba(255,255,255,.14);--line2:rgba(255,255,255,.07);--tint:#201818;--pri:#d62828;--onpri:#ffffff;--acc:#fcbf49;--onacc:#151515;--deep:#0b0707;--deepink:#f3efe8;--deepmuted:#bdb6ab;--hbg:color-mix(in srgb,#141010 82%,transparent);--hink:#f4f1ec;--hmuted:#b3ada4;--imgbg:#1a1a1a;--herobg:#141010;--pricec:#fcbf49;--shade:rgba(0,0,0,.78);--fd:'Oswald';--fb:'Rubik';--fdw:700;--fdls:0;--r:10px;--rh:18px;--rb:999px;--rm:10px;--radd:50%;--rcat:18px;--sh:0 10px 30px -18px rgba(0,0,0,.35);--gap:12px;--ar:1/1;--motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 15l10-10 10 10 10-10 10 10' fill='none' stroke='%23fcbf49' stroke-opacity='.5' stroke-width='2'/%3E%3C/svg%3E");--motifsz:40px 20px;--motifop:0.12;--eybbg:rgba(255,255,255,.1);--eybink:#fcbf49;--factbg:#201818}*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--fb),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,.disp{font-family:var(--fd);font-weight:var(--fdw);letter-spacing:var(--fdls);line-height:1.08;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sec{padding:64px 0;position:relative}
+.sec.tint{background:var(--tint)}
+.sec.dark{background:var(--deep);color:var(--deepink)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(28px,7vw,46px)}
+.sec-h p{margin:8px 0 0;color:var(--muted);max-width:560px}
+.dark .sec-h p{color:var(--deepmuted)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.kicker::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:var(--rb);padding:15px 22px;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--pri);color:var(--onpri);box-shadow:0 10px 24px -10px var(--pri)}
+.btn.a{background:var(--acc);color:var(--onacc)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.w{background:#fff;color:#111}
+.btn.wa{background:#1fae54;color:#fff}
+.btn.sm{padding:10px 16px;font-size:14px}
+.btn.full{width:100%}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:var(--surf);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--ink)}
+.chip.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.hs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 20px 6px;margin:0 -20px;scroll-snap-type:x proximity}
+.hs::-webkit-scrollbar{display:none}
+.hs>*{scroll-snap-align:start;flex:none}
+.card-s{background:var(--surf);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--line2)}
+.muted{color:var(--muted)}
+.tiny{font-size:12px}
+.note-s{font-size:12px;color:var(--muted);font-style:italic}
+/* demo strip */
+.demo{background:#111;color:#eee;font-size:13px;line-height:1.4;padding:9px 20px;text-align:center}
+.demo b{color:#fff}.demo a{color:#ffd166;font-weight:700}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--hbg);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line2);color:var(--hink)}
+header.top .in{display:flex;align-items:center;gap:10px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;flex:1}
+.mono{width:40px;height:40px;border-radius:var(--rm);display:grid;place-items:center;background:var(--pri);color:var(--onpri);font:var(--fdw) 17px/1 var(--fd);flex:none;letter-spacing:0;overflow:hidden}
+.mono img{width:100%;height:100%;object-fit:cover}
+.logo .nm{font:var(--fdw) 20px/1.05 var(--fd);letter-spacing:var(--fdls);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo .st{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--hmuted);margin-top:3px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#1fae54;box-shadow:0 0 0 3px rgba(31,174,84,.2)}
+.dot.off{background:#d9534f;box-shadow:0 0 0 3px rgba(217,83,79,.2)}
+.lang{display:flex;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);overflow:hidden;flex:none}
+.lang button{border:0;background:transparent;padding:7px 10px;font-size:12px;font-weight:800;cursor:pointer;color:var(--hmuted)}
+.lang button.on{background:var(--pri);color:var(--onpri)}
+.cartb{position:relative;width:44px;height:44px;border-radius:50%;border:0;background:var(--pri);color:var(--onpri);display:grid;place-items:center;cursor:pointer;flex:none}
+.cartb svg{width:22px;height:22px}
+.cartb i{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;border-radius:10px;background:var(--acc);color:var(--onacc);font:800 11px/20px var(--fb);font-style:normal;text-align:center;padding:0 5px;border:2px solid var(--bg)}
+.bump{animation:bump .45s}
+@keyframes bump{30%{transform:scale(1.25)}60%{transform:scale(.9)}}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero h1{font-size:clamp(40px,11vw,84px)}
+.hero .sub{font-size:clamp(16px,4.3vw,19px);margin:16px 0 26px;max-width:560px;opacity:.9}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .eyb{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;padding:7px 12px;border-radius:999px;background:var(--eybbg);color:var(--eybink)}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.facts>span{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--factbg)}
+/* hero: full */
+.hero.full{min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff}
+.hero.full .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.30) 30%,rgba(0,0,0,.66) 55%,rgba(0,0,0,.86) 100%)}
+.hero.full .wrap{position:relative;z-index:2;padding-bottom:44px;padding-top:120px;width:100%}
+.hero.full{--eybbg:rgba(255,255,255,.16);--eybink:#fff;--factbg:rgba(255,255,255,.14)}
+/* hero: split */
+.hero.split{padding:28px 0 52px;background:var(--herobg)}
+.hero.split .g{display:grid;gap:28px;align-items:center}
+.hero.split .ph{position:relative;aspect-ratio:1/1.02;border-radius:var(--rh);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.hero.split .ph img{width:100%;height:100%;object-fit:cover}
+.hero.split .ph .tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:#111;border-radius:16px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:75%}
+.hero.split .ph .tag b{display:block;font-size:17px;font-family:var(--fd)}
+@media(min-width:860px){.hero.split .g{grid-template-columns:1.05fr 1fr}.hero.split{padding:56px 0 72px}}
+/* hero: collage */
+.hero.collage{padding:26px 0 50px;background:var(--herobg)}
+.hero.collage .mos{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:clamp(300px,82vw,520px);margin-bottom:26px}
+.hero.collage .mos div{border-radius:var(--rh);overflow:hidden;position:relative;background:var(--tint)}
+.hero.collage .mos div:first-child{grid-row:span 2}
+.hero.collage .mos img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero.collage .mos div:hover img{transform:scale(1.05)}
+.hero.collage .mos .pr{position:absolute;right:8px;bottom:8px;background:var(--surf);color:var(--ink);font-weight:800;font-size:13px;border-radius:999px;padding:5px 10px}
+@media(min-width:860px){.hero.collage .g{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}.hero.collage .mos{order:2;margin:0}}
+/* hero: stack (big type + product rail) */
+.hero.stack{padding:36px 0 36px;background:var(--herobg)}
+.hero.stack h1{font-size:clamp(46px,13.5vw,110px);line-height:.95}
+.hero.stack .rail{margin-top:30px}
+.hero.stack .rail .it{width:150px;border-radius:var(--r);overflow:hidden;background:var(--surf);box-shadow:var(--sh);text-decoration:none;color:var(--ink)}
+.hero.stack .rail .it img{aspect-ratio:1;object-fit:cover;width:100%}
+.hero.stack .rail .it span{display:block;padding:8px 10px 10px;font-size:13px;font-weight:600;line-height:1.3}
+.hero.stack .rail .it b{display:block;color:var(--pri);font-family:var(--fd)}
+/* category chips w/ images */
+.cats{padding:22px 0 6px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:8px;width:84px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:600;text-align:center;line-height:1.25}
+.cat img{width:72px;height:72px;border-radius:var(--rcat);object-fit:cover;box-shadow:0 6px 16px -8px rgba(0,0,0,.4);border:3px solid var(--surf)}
+/* catalog */
+.tools{display:flex;gap:10px;margin-bottom:12px}
+.search{flex:1;display:flex;align-items:center;gap:8px;background:var(--surf);border:1.5px solid var(--line);border-radius:var(--rb);padding:0 14px;min-width:0}
+.search input{border:0;background:transparent;outline:0;padding:13px 0;width:100%;font-size:15px}
+.sort{border:1.5px solid var(--line);background:var(--surf);border-radius:var(--rb);padding:0 12px;font-size:14px;font-weight:600;max-width:42%}
+.tabs{position:sticky;top:64px;z-index:20;background:var(--bg);padding:10px 20px;margin:0 -20px 14px;border-bottom:1px solid var(--line2)}
+.dark .tabs{background:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1060px){.grid{grid-template-columns:repeat(4,1fr)}}
+.cgh{grid-column:1/-1;font:var(--fdw) 24px/1.1 var(--fd);margin:22px 0 2px;letter-spacing:var(--fdls);scroll-margin-top:140px}
+.cgh small{font:600 13px var(--fb);color:var(--muted);margin-left:6px;letter-spacing:0}
+.pc{position:relative;display:flex;flex-direction:column;background:var(--surf);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line2);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.pc:active{transform:scale(.985)}
+.pc .im{position:relative;aspect-ratio:var(--ar);overflow:hidden;background:var(--imgbg)}
+.pc .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pc:hover .im img{transform:scale(1.05)}
+.pc .bd{padding:11px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pc .nm{font-size:14px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ds{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ft{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px}
+.pc .pr{font:var(--fdw) 18px/1 var(--fd);color:var(--pricec)}
+.pc .ad{width:38px;height:38px;border-radius:var(--radd);border:0;background:var(--pri);color:var(--onpri);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;flex:none}
+.pc .fav{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;cursor:pointer;font-size:16px;color:#c0392b;z-index:2}
+.pc .badge{position:absolute;top:8px;left:8px;background:var(--acc);color:var(--onacc);font-size:11px;font-weight:800;padding:4px 8px;border-radius:999px;z-index:2}
+.pc .qn{position:absolute;bottom:8px;left:8px;background:var(--pri);color:var(--onpri);font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;display:none}
+.pc.inc .qn{display:block}
+/* card variants */
+.cv-overlay .pc .im{aspect-ratio:3/4}
+.cv-overlay .pc .bd{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff;padding-top:40px}
+.cv-overlay .pc .ds{color:rgba(255,255,255,.75)}
+.cv-overlay .pc .pr{color:#fff}
+.cv-row .grid{grid-template-columns:1fr}
+@media(min-width:760px){.cv-row .grid{grid-template-columns:1fr 1fr}}
+.cv-row .pc{flex-direction:row;align-items:stretch}
+.cv-row .pc .im{width:118px;aspect-ratio:auto;flex:none}
+.cv-row .pc .ds{-webkit-line-clamp:2}
+.cv-flat .pc{box-shadow:none;border:1.5px solid var(--line)}
+.cv-flat .pc .im{background:#fff;margin:8px;border-radius:calc(var(--r) - 6px)}
+.cv-flat .pc .im img{object-fit:contain;padding:8px}
+.cv-tall .pc{box-shadow:none;border:0;background:transparent;border-radius:0}
+.cv-tall .pc .im{aspect-ratio:3/4;border-radius:var(--r)}
+.cv-tall .pc .bd{padding:10px 2px 0}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+/* sheet / drawer */
+.shade{position:fixed;inset:0;background:rgba(10,10,12,.5);z-index:80;opacity:0;pointer-events:none;transition:.25s}
+.shade.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--surf);color:var(--ink);border-radius:26px 26px 0 0;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 -20px 60px rgba(0,0,0,.25);overscroll-behavior:contain}
+.sheet.on{transform:none}
+@media(min-width:760px){.sheet{left:50%;width:560px;margin-left:-280px;bottom:20px;border-radius:26px;max-height:88vh}}
+.sheet .grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:10px auto 0}
+.sheet .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--tint);cursor:pointer;font-size:18px;z-index:3;color:var(--ink)}
+.sheet .pad{padding:16px 20px 24px}
+.qv .im{aspect-ratio:1.15;overflow:hidden;background:var(--imgbg)}
+.qv .im img{width:100%;height:100%;object-fit:cover}
+.qv h3{font-size:24px;margin:4px 0 6px}
+.qv .pr{font:var(--fdw) 26px var(--fd);color:var(--pricec)}
+.qrow{display:flex;align-items:center;gap:12px;margin-top:16px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.qty button{width:42px;height:44px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--ink)}
+.qty b{min-width:26px;text-align:center}
+.opt{margin-top:14px}
+.opt label{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
+.opt .chips{display:flex;flex-wrap:wrap;gap:8px}
+.fld{display:block;margin-top:12px}
+
+.fld input,.fld select,.fld textarea{width:100%;border:1.5px solid var(--line);background:var(--bg2);border-radius:14px;padding:12px 14px;font-size:16px;outline:0}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--pri)}
+.seg{display:flex;background:var(--tint);border-radius:999px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:999px;padding:10px;font-weight:700;cursor:pointer;color:var(--ink)}
+.seg button.on{background:var(--surf);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+/* cart */
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line2)}
+.ci img{width:62px;height:62px;border-radius:14px;object-fit:cover;flex:none;background:var(--imgbg)}
+.ci .t{flex:1;min-width:0;font-size:14px;line-height:1.3}
+.ci .t b{display:block;font-weight:600}
+.ci .t small{color:var(--muted);display:block;margin-top:2px}
+.ci .qty button{width:34px;height:36px}
+.prog{background:var(--tint);border-radius:14px;padding:12px 14px;font-size:13.5px;font-weight:600;margin:12px 0}
+.prog .bar{height:7px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:8px}
+.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));border-radius:4px;transition:width .5s}
+.tot{display:flex;justify-content:space-between;font-size:15px;padding:4px 0}
+.tot.big{font:var(--fdw) 22px var(--fd);padding-top:10px}
+.ups .it{width:120px;background:var(--bg2);border-radius:14px;overflow:hidden;font-size:12px}
+.ups .it img{aspect-ratio:1;object-fit:cover;width:100%}
+.ups .it div{padding:6px 8px 8px;line-height:1.25}
+.ups .it button{margin-top:6px;width:100%;border:0;border-radius:999px;background:var(--pri);color:var(--onpri);font-weight:800;padding:6px;cursor:pointer}
+.days{display:flex;gap:8px}
+.days button{border:1.5px solid var(--line);background:var(--bg2);border-radius:14px;padding:8px 10px;min-width:64px;cursor:pointer;line-height:1.2;color:var(--ink)}
+.days button b{display:block;font-size:15px}
+.days button small{font-size:11px;color:var(--muted)}
+.days button.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.days button.on small{color:var(--onpri);opacity:.8}
+/* floating cart bar */
+.cbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--pri);color:var(--onpri);border-radius:999px;padding:8px 8px 8px 20px;display:flex;align-items:center;gap:12px;box-shadow:0 16px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1);cursor:pointer;max-width:560px;margin:0 auto}
+.cbar.on{transform:none}
+.cbar .t{flex:1;font-weight:700;font-size:15px;line-height:1.2}
+.cbar .t small{display:block;font-weight:600;font-size:12px;opacity:.8}
+.cbar b{background:var(--onpri);color:var(--pri);border-radius:999px;padding:11px 16px;font-size:15px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:55;width:56px;height:56px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(31,174,84,.7);transition:bottom .35s}
+.fab svg{width:30px;height:30px;fill:#fff}
+body.hascart .fab{bottom:86px}
+.toast{position:fixed;left:50%;top:76px;transform:translate(-50%,-20px);background:#111;color:#fff;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:120;opacity:0;pointer-events:none;transition:.3s;max-width:90%;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* info */
+.info{display:grid;gap:14px}
+@media(min-width:860px){.info{grid-template-columns:1fr 1fr}}
+.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.hours div.today{font-weight:800;color:var(--pri)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--pri)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--muted)}
+footer.ft{padding:40px 0 120px;background:var(--deep);color:var(--deepink);font-size:14px}
+footer.ft .nm{font:var(--fdw) 28px var(--fd)}
+footer.ft a{color:var(--deepink)}
+/* recently viewed / shared wishlist */
+.recent .it{width:96px;text-decoration:none;color:var(--ink);font-size:12px;line-height:1.25;cursor:pointer}
+.recent .it img{width:96px;height:96px;border-radius:16px;object-fit:cover;margin-bottom:6px}
+.wishbar{background:var(--acc);color:var(--onacc);padding:12px 20px;font-weight:700;text-align:center;display:none}
+/* motif */
+.motif{position:absolute;inset:0;pointer-events:none;opacity:var(--motifop);background-image:var(--motif);background-size:var(--motifsz)}
+/* thanks */
+.thx{text-align:center}
+.thx .big{font-size:56px}
+/* owner */
+.owner{background:#0f0f12;color:#f3f0ea;padding:70px 0 120px;font-size:16px}
+.owner .lead{font-size:18px;color:#d8d3ca;max-width:720px}
+.owner h2{font-family:var(--fd);font-size:clamp(32px,8vw,52px);color:#fff}
+.owner h3{font-family:var(--fd);font-size:24px;color:#fff;margin:44px 0 14px}
+.owner .pill{display:inline-block;background:#ffd166;color:#111;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.steps{display:grid;gap:12px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{background:#1b1b21;border-radius:20px;padding:18px}
+.steps b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ffd166;color:#111;margin-bottom:10px}
+.steps h4{margin:0 0 6px;font-size:17px;color:#fff}
+.steps p{margin:0;color:#b9b3a8;font-size:14.5px}
+.og{display:grid;gap:24px;align-items:center;margin-top:20px}
+@media(min-width:860px){.og{grid-template-columns:330px 1fr}}
+.phone{width:300px;max-width:100%;margin:0 auto;background:#0b141a;border-radius:34px;padding:12px;border:3px solid #2c2c33;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone .hd{display:flex;align-items:center;gap:10px;background:#1f2c33;border-radius:22px 22px 0 0;padding:12px;color:#e9edef;font-size:14px}
+.phone .hd i{width:34px;height:34px;border-radius:50%;background:var(--pri);display:grid;place-items:center;color:var(--onpri);font-style:normal;font-weight:800}
+.phone .bd{background:#0b141a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='1.2' fill='%23ffffff10'/%3E%3C/svg%3E");padding:14px 10px 18px;border-radius:0 0 22px 22px;min-height:300px}
+.phone .msg{background:#005c4b;color:#e9edef;border-radius:12px 0 12px 12px;padding:9px 11px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;margin-left:24px}
+.phone .msg small{display:block;text-align:right;color:#9fc5bb;font-size:10.5px;margin-top:4px}
+.ben{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ben li{display:flex;gap:12px;align-items:flex-start;color:#d8d3ca}
+.ben li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#1fae54;color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;margin-top:1px}
+.ben b{color:#fff}
+.feats{display:flex;flex-wrap:wrap;gap:8px}
+.feats span{background:#1b1b21;border:1px solid #2c2c33;border-radius:999px;padding:8px 13px;font-size:14px;color:#e9e4da}
+.tiers{display:grid;gap:14px}
+@media(min-width:760px){.tiers{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.tiers{grid-template-columns:repeat(4,1fr)}}
+.tier{background:#1b1b21;border:1.5px solid #2c2c33;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:6px;position:relative}
+.tier.hl{border-color:#ffd166;background:linear-gradient(180deg,#24211a,#1b1b21)}
+.tier .rib{position:absolute;top:-12px;left:20px;background:#ffd166;color:#111;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+.tier .tn{font-family:var(--fd);font-size:24px;color:#fff}
+.tier .td{color:#b9b3a8;font-size:14px}
+.tier .tp{font-family:var(--fd);font-size:40px;color:#ffd166;margin:6px 0}
+.tier ul{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px;color:#d8d3ca}
+.tier li::before{content:"• ";color:#ffd166}
+.tier .btn{margin-top:auto}
+.qrbox{display:flex;gap:18px;align-items:center;background:#1b1b21;border-radius:20px;padding:18px;flex-wrap:wrap}
+.qrbox img{width:120px;height:120px;border-radius:12px;background:#fff;padding:6px}
+.g>*,.cb>*,.finder>*,.box>*,.cardd>*,.info>*,.og>*,.split2>*{min-width:0}
+.fld>span{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px}
+.fld span{display:inline}
+
+.mono.wide{width:auto;height:42px;aspect-ratio:auto;padding:0;background:none}.mono.wide img{width:auto;height:42px;max-width:150px;object-fit:contain;border-radius:var(--rm)}
+.logo.lgw .nm{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero.full h1 em{color:color-mix(in srgb,var(--acc) 50%,#fff)!important}
+.t-fastfood{--fs:inherit}
+/*mw*/.cmb>*,.grp>*{min-width:0}
+.cmb>*,.grp>*,.cpk,.cg{min-width:0}
+#pnm{min-width:0}
+.t-fastfood h1,.t-fastfood h2{text-transform:uppercase}
+.t-fastfood .hero h1 em{font-style:normal;color:var(--acc);-webkit-text-stroke:0}
+.cmb{display:grid;gap:16px}
+@media(min-width:900px){.cmb{grid-template-columns:1.1fr 1fr;align-items:start}}
+.tray{background:repeating-linear-gradient(90deg,#c62828 0 22px,#f5f0e6 22px 44px);border-radius:var(--rh);padding:14px;position:relative}
+.tray .pap{background:#f5f0e6;border-radius:calc(var(--rh) - 8px);padding:14px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:10px;min-height:250px}
+.tray .pap>div{border-radius:14px;overflow:hidden;background:#e9e1d1;position:relative;display:grid;place-items:center;color:#8a7a62;font-weight:800;font-size:13px;text-align:center}
+.tray .pap>div:first-child{grid-row:span 2}
+.tray .pap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:slam .4s cubic-bezier(.3,1.6,.5,1)}
+@keyframes slam{from{transform:scale(1.25);opacity:0}}
+.tray .pap>div span{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.72);color:#fff;border-radius:8px;padding:3px 7px;font-size:10.5px;max-width:calc(100% - 12px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cpk{background:var(--surf);border-radius:var(--rh);padding:16px;border:1px solid var(--line)}
+.cpk h4{margin:12px 0 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}.cpk h4:first-child{margin-top:0}
+.crow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.crow button{flex:none;width:92px;border:2px solid transparent;background:var(--bg2);border-radius:14px;padding:5px;cursor:pointer;font-size:11px;line-height:1.2;text-align:left;color:var(--ink)}
+.crow button img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;margin-bottom:4px}
+.crow button.on{border-color:var(--acc);background:var(--surf)}
+.spice{display:flex;align-items:center;gap:6px;font-size:26px}
+.spice button{border:0;background:none;cursor:pointer;font-size:26px;filter:grayscale(1) opacity(.35);transition:.2s;padding:0}
+.spice button.on{filter:none;transform:scale(1.15)}
+.ctot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+.ctot b{font:var(--fdw) 30px var(--fd);color:var(--acc)}
+.grp{display:grid;gap:16px}
+@media(min-width:900px){.grp{grid-template-columns:1fr 1fr;align-items:start}}
+.ppl{display:flex;flex-wrap:wrap;gap:8px}
+.ppl button{border:2px solid var(--line);background:var(--surf);color:var(--ink);border-radius:999px;padding:8px 14px 8px 8px;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:8px}
+.ppl button i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;color:#fff;font-size:13px}
+.ppl button.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,var(--surf))}
+.gsum{background:var(--surf);border:1px solid var(--line);border-radius:var(--rh);padding:16px}
+.gsum .p{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.gsum .p:last-child{border:0}
+.logo .nm em{font-style:normal;color:var(--acc)}</style></head>
+<body class="t-fastfood dk"><div class="demo"><span data-ru="Уважаемое руководство &lt;b&gt;Harrbidoner&lt;/b&gt;, это &lt;b&gt;демо-сайт&lt;/b&gt;, подготовленный для вас.">Hörmətli <b>Harrbidoner</b> rəhbərliyi, bu sizin üçün hazırladığımız <b>nümunə saytdır</b>.</span> <a href="#sahib"><span data-ru="Подробнее ↓">Ətraflı ↓</span></a></div>
+<div class="wishbar" id="wishbar"></div>
+<header class="top"><div class="wrap in"><a class="logo" href="#"><span class="mono">HA</span><span style="min-width:0"><span class="nm">Harrbidoner</span><span class="st" id="stat"></span></span></a>
+<div class="lang"><button data-l="az" class="on">AZ</button><button data-l="ru">RU</button></div><button class="cartb" id="cartbtn" aria-label="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><i id="ccount" style="display:none">0</i></button></div></header>
+<section class="hero collage"><div class="motif"></div><div class="wrap g"><div class="mos"><div><img src="img/cover.jpg" alt=""></div><div><img src="img/26370b8e7f41cbdb0367d875.jpg" alt=""><span class=pr>27.99 ₼</span></div><div><img src="img/aad9f9bcdbbe0a6fdb149c88.jpg" alt=""><span class=pr>21.6 ₼</span></div></div><div><div class="eyb"><span lang="en">Harrbidoner</span> · <span data-ru="Баку">Bakı</span></div><h1><span data-ru="&lt;em&gt;Собери&lt;/em&gt; своё комбо">Öz kombonu <em>yığ</em></span></h1><p class="sub"><span data-ru="Собери комбо, выбери остроту — заказ в WhatsApp. Есть групповой заказ для офиса.">Kombonu özün yığ, acılığı seç, sifariş WhatsApp-a gəlsin. Ofisdəkilər üçün qrup sifarişi də var.</span></p><div class="cta"><a class="btn a" href="#kombo"><span data-ru="Собрать комбо">Kombonu yığ</span></a><a class="btn o" href="#katalog"><span data-ru="Меню">Menyu</span></a></div><div class="facts"><span>🕘 11:00–22:30</span><span><span data-ru="⚡ Быстрая доставка">⚡ Ən tez çatdırılma</span></span><span>✨ 84+ <span data-ru="блюд">dad</span></span></div></div></div></section><div id="againw" style="display:none" class="wrap"><div class="card-s" style="padding:14px 16px;margin:18px 0 0;display:flex;align-items:center;gap:12px"><span style="font-size:26px">↻</span><div style="flex:1;font-weight:700"><span data-ru="Повторите прошлый заказ">Əvvəlki sifarişinizi təkrarlayın</span></div><button class="btn p sm" id="again"><span data-ru="Повторить">Təkrarla</span></button></div></div>
+<section class="cats"><div class="wrap"><div class="hs"><a class="cat" href="#cg0" data-cat="0"><img loading="lazy" src="img/3d22779ca1e20c150e52e212.jpg" alt="">Combo</a><a class="cat" href="#cg1" data-cat="1"><img loading="lazy" src="img/e3dc9e48ba7835870917d59a.jpg" alt="">Yarpaq dönər</a><a class="cat" href="#cg2" data-cat="2"><img loading="lazy" src="img/f33f6751125726563b2217ea.jpg" alt="">Şaurma</a><a class="cat" href="#cg3" data-cat="3"><img loading="lazy" src="img/ff912a3990e5a7fe29121b67.jpg" alt="">Toyuq dönər</a><a class="cat" href="#cg4" data-cat="4"><img loading="lazy" src="img/26e72c35b81928015959efb8.jpg" alt="">Toyuq şaurma</a><a class="cat" href="#cg5" data-cat="5"><img loading="lazy" src="img/1130d90e3d8f24a2af17e2a8.jpg" alt="">Məzəli yarpaq dönər</a><a class="cat" href="#cg6" data-cat="6"><img loading="lazy" src="img/8aa1ffec2c82d427760024d1.jpg" alt="">Məzəli dönər toyuq</a><a class="cat" href="#cg7" data-cat="7"><img loading="lazy" src="img/78e08a8ef773b2013f2f838a.jpg" alt="">Qutu dönər</a><a class="cat" href="#cg8" data-cat="8"><img loading="lazy" src="img/4fab0a4ff9e0524da5c76755.jpg" alt="">Burger</a><a class="cat" href="#cg9" data-cat="9"><img loading="lazy" src="img/0253c33bcc2bf7f6874e1eee.jpg" alt="">Lahmacun</a><a class="cat" href="#cg10" data-cat="10"><img loading="lazy" src="img/a21c390c67a3af688cae3bda.jpg" alt="">Pide</a><a class="cat" href="#cg11" data-cat="11"><img loading="lazy" src="img/9890045e3c4702730bfe37b9.jpg" alt="">Pizza</a><a class="cat" href="#cg12" data-cat="12"><img loading="lazy" src="img/87ff8ca2cee9637c11d39cdf.jpg" alt="">Şorba</a><a class="cat" href="#cg13" data-cat="13"><img loading="lazy" src="img/a3e917f70c4c7c41fdb283f1.jpg" alt="">Məzələr</a><a class="cat" href="#cg14" data-cat="14"><img loading="lazy" src="img/3ce144daf7a135469b87165a.jpg" alt="">Əlavələr</a><a class="cat" href="#cg15" data-cat="15"><img loading="lazy" src="img/d540c4e6cd47c8e0b8e76bc4.jpg" alt="">Qarnirlər</a></div></div></section>
+<section class="sec" id="kombo"><div class="motif"></div><div class="wrap">
+<div class="sec-h rv "><div><span class="kicker"><span data-ru="Собери комбо">Kombo qurucusu</span></span><h2><span data-ru="Собери своё комбо">Öz kombonu yığ</span></h2><p><span data-ru="Выбери основное, гарнир и напиток, настрой остроту — сразу видна цена.">Əsas yeməyi, qarniri və içkini seç, acılığı təyin et: sinidə necə görünəcəyini və qiyməti dərhal gör.</span></p></div></div>
+<div class="cmb"><div class="rv"><div class="tray"><div class="pap" id="pap"></div></div>
+<div class="ctot"><span><span class="muted tiny" style="text-transform:uppercase;letter-spacing:.1em"><span data-ru="Цена комбо">Kombonun qiyməti</span></span><br><b id="ctv"></b></span><button class="btn a" id="cadd">🔥 <span data-ru="В корзину">Səbətə at</span></button></div></div>
+<div class="cpk rv"><div class="cg"><h4>1 · <span data-ru="Основное">Əsas</span></h4><div class="crow" data-cr="0"></div></div><div class="cg"><h4>2 · <span data-ru="Гарнир">Qarnir</span></h4><div class="crow" data-cr="1"></div></div><div class="cg"><h4>3 · <span data-ru="Напиток">İçki</span></h4><div class="crow" data-cr="2"></div></div>
+<h4>4 · <span data-ru="Острота">Acılıq</span></h4><div class="spice"><button data-s="0" title="0">🫑</button><button data-s="1">🌶</button><button data-s="2">🌶</button><button data-s="3">🌶</button><span id="spl" style="font-size:14px;font-weight:800;margin-left:8px"></span></div></div></div></div></section><section class="sec tint" id="qrup"><div class="wrap"><div class="sec-h rv "><div><span class="kicker"><span data-ru="Групповой заказ">Qrup sifarişi</span></span><h2><span data-ru="Офис, друзья, семья — каждый выбирает своё">Ofis, dostlar, ailə: hər kəs öz yeməyini seçsin</span></h2><p><span data-ru="Добавьте имена и выбирайте за каждого — в заказе всё разделено по людям.">Adları əlavə edin, adın üstünə toxunub kataloqdan seçin. Sifariş WhatsApp-a hər kəsin adı ilə ayrı-ayrı gəlir, hesabı bölmək asandır.</span></p></div></div>
+<div class="grp"><div class="rv"><div style="display:flex;gap:8px;margin-bottom:12px"><input id="pnm" maxlength="14" style="flex:1;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font-size:16px;background:var(--surf);color:var(--ink)" placeholder="Ad: Elvin" data-ruph="Имя: Эльвин"><button class="btn p" id="padd">+ <span data-ru="Добавить">Əlavə et</span></button></div>
+<div class="ppl" id="ppl"></div><p id="pcur" style="margin:12px 0 0;font-size:14px"></p><a class="btn o" href="#katalog" style="margin-top:12px"><span data-ru="Перейти в меню">Kataloqa keç</span> ↓</a></div>
+<div class="gsum rv" id="gsum"></div></div></div></section><section class="sec cv-soft" id="katalog"><div class="wrap">
+<div class="sec-h rv"><div><span class="kicker"><span data-ru="Меню">Menyu</span></span><h2><span data-ru="Всё меню">Bütün menyu</span></h2><p><span data-ru="Нажмите на блюдо — выберите остроту и добавки.">Yeməyə toxunun: acılığı və əlavələri seçin.</span></p></div><button class="btn o sm" id="wishshare" style="display:none">♥ <span data-ru="Поделиться избранным">İstək siyahısını paylaş</span></button></div>
+<div class="tools"><label class="search">🔍<input id="q" placeholder="Axtar: dönər, burger, ayran..." data-ruph="Поиск: дёнер, бургер..."></label><select class="sort" id="sort"><option value="rec" data-ru="Рекомендуем">Tövsiyə</option><option value="lo" data-ru="↑ Дешевле">↑ Ucuzdan</option><option value="hi" data-ru="↓ Дороже">↓ Bahadan</option></select></div>
+<div class="tabs"><div class="hs" id="tabs"><button class="chip on" data-k="all"><span data-ru="Все">Hamısı</span></button><button class="chip" data-k="fav">♥ <span data-ru="Избранное">Seçilmişlər</span></button><button class="chip" data-k="0">Combo</button><button class="chip" data-k="1">Yarpaq dönər</button><button class="chip" data-k="2">Şaurma</button><button class="chip" data-k="3">Toyuq dönər</button><button class="chip" data-k="4">Toyuq şaurma</button><button class="chip" data-k="5">Məzəli yarpaq dönər</button><button class="chip" data-k="6">Məzəli dönər toyuq</button><button class="chip" data-k="7">Qutu dönər</button><button class="chip" data-k="8">Burger</button><button class="chip" data-k="9">Lahmacun</button><button class="chip" data-k="10">Pide</button><button class="chip" data-k="11">Pizza</button><button class="chip" data-k="12">Şorba</button><button class="chip" data-k="13">Məzələr</button><button class="chip" data-k="14">Əlavələr</button><button class="chip" data-k="15">Qarnirlər</button></div></div>
+<div class="grid" id="grid"></div></div></section><section class="sec" id="seenw" style="display:none;padding-top:0"><div class="wrap"><h3 style="font-size:22px;margin-bottom:12px"><span data-ru="Вы недавно смотрели">Son baxdıqlarınız</span></h3><div class="hs recent" id="seen"></div></div></section><section class="sec tint" id="elaqe"><div class="wrap"><div class="sec-h rv"><div><span class="kicker"><span data-ru="Как нас найти">Bizi tapın</span></span><h2><span data-ru="Адрес и часы работы">Ünvan və iş saatları</span></h2></div></div>
+<div class="info"><div class="card-s rv" style="padding:22px"><h3 style="font-size:22px">📍 Khatai distr., Mehdi Mehdizade 50</h3><p class="muted" style="margin:6px 0 16px"><span data-ru="Можно поесть на месте.">Gəlib yerində də yeyə bilərsiniz.</span></p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn p sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Harrbidoner%20Khatai%20distr.%2C%20Mehdi%20Mehdizade%2050%20Bak%C4%B1">Google Maps</a><a class="btn o sm" target="_blank" rel="noopener" href="https://waze.com/ul?q=Khatai%20distr.%2C%20Mehdi%20Mehdizade%2050%20Bak%C4%B1">Waze</a><a class="btn o sm" href="tel:+994552899696">📞 <span data-ru="Позвонить">Zəng et</span></a></div>
+<div class="hours" style="margin-top:18px"><div data-day="monday"><span data-ru="Понедельник">Bazar ertəsi</span><b>11:00–22:30</b></div><div data-day="tuesday"><span data-ru="Вторник">Çərşənbə axşamı</span><b>11:00–22:30</b></div><div data-day="wednesday"><span data-ru="Среда">Çərşənbə</span><b>11:00–22:30</b></div><div data-day="thursday"><span data-ru="Четверг">Cümə axşamı</span><b>11:00–22:30</b></div><div data-day="friday"><span data-ru="Пятница">Cümə</span><b>11:00–22:30</b></div><div data-day="saturday"><span data-ru="Суббота">Şənbə</span><b>11:00–22:30</b></div><div data-day="sunday"><span data-ru="Воскресенье">Bazar</span><b>11:00–22:30</b></div></div></div>
+<div class="card-s faq rv" style="padding:8px 22px 18px"><h3 style="font-size:22px;margin-top:14px"><span data-ru="Частые вопросы">Tez-tez verilən suallar</span></h3><details><summary><span data-ru="Как быстро доставите?">Nə qədər vaxta çatır?</span></summary><p><span data-ru="В среднем 30–45 минут.">Orta hesabla 30–45 dəqiqə. Səbətdə “ən tez” seçin.</span></p></details><details><summary><span data-ru="Можно заказать на офис?">Ofisə toplu sifariş olar?</span></summary><p><span data-ru="Да, используйте групповой заказ.">Bəli, qrup sifarişində hər kəsin adını əlavə edin, sifariş adlara görə bölünüb gəlir.</span></p></details><details><summary><span data-ru="Можно изменить остроту?">Acılığı dəyişmək olar?</span></summary><p><span data-ru="Да, выберите в карточке.">Bəli, yeməyə toxunub acılığı seçin və ya qeyddə yazın.</span></p></details><details><summary><span data-ru="Можно забрать самому?">Gəlib götürmək olar?</span></summary><p><span data-ru="Да.">Bəli, səbətdə “Gəlib götürəcəm” seçin, hazır olanda yazırıq.</span></p></details></div></div></div></section><footer class="ft"><div class="wrap"><div class="nm">Harrbidoner</div><p style="opacity:.75;max-width:520px"><span data-ru="Горячо, быстро и сытно.">İsti, sürətli və doyurucu.</span></p>
+<p>📍 Khatai distr., Mehdi Mehdizade 50 · 🕘 11:00–22:30<br>📞 <a href="tel:+994552899696">+994 55 289 96 96</a></p><p class="tiny" style="opacity:.5">© 2026 Harrbidoner</p></div></footer><section class="owner" id="sahib"><div class="wrap">
+<span class="pill">Harrbidoner rəhbərliyi üçün izah</span>
+<h2>Bu sayt nədir?</h2>
+<p class="lead">Bu, <b style="color:#fff">Harrbidoner üçün xüsusi hazırladığımız nümunə saytdır.</b> Kataloqda sizin real məhsullarınız, şəkilləriniz və qiymətləriniz var. Dizayn və rənglər də sizin üslubunuza uyğun seçilib. Sayt hələ heç yerdə yayımlanmayıb, onu yalnız siz görürsünüz.</p>
+<p class="lead">Bəyənsəniz, sayt <b style="color:#fff">öz domeninizdə (məsələn, harrbidoner.az)</b> açılacaq. Müştəriləriniz Instagram-dakı linkdən, vitrindəki QR koddan və ya Google-dan girib birbaşa sizdən sifariş verəcək.</p>
+<h3>Necə işləyir?</h3>
+<div class="steps"><div><b>1</b><h4>Müştəri saytı açır</h4><p>Instagram-dakı linkdən, QR koddan və ya Google-da “Harrbidoner” yazaraq.</p></div>
+<div><b>2</b><h4>Kombosunu yığır</h4><p>Əsas yeməyi, qarniri, içkini seçir, acılığı təyin edir. Ofis üçün qrup sifarişi verir.</p></div>
+<div><b>3</b><h4>Sifariş sizə gəlir</h4><p>“Sifariş et” düyməsini basır, sifariş WhatsApp-ınıza hazır mesaj kimi düşür. Siz sadəcə təsdiqləyirsiniz.</p></div></div>
+<div class="og"><div class="phone"><div class="hd"><i>HA</i><div>Yeni müştəri<br><small style="color:#8696a0">WhatsApp</small></div></div><div class="bd"><div class="msg">🛍 Yeni sifariş #A7K2
+Harrbidoner saytından
+━━━━━━━━━━
+1) Combo Toyuq Dönər 100qr · 👤 Elvin × 2 — 29.98 ₼
+2) Öz kombom · 👤 Aysel × 1 — 17.99 ₼
+━━━━━━━━━━
+Cəmi: 47.97 ₼
+
+🌶 Acılıq: az acı
+
+🚚 Çatdırılma (Nəsimi)
+📅 Bu gün, ən tez
+📍 Ofis: Landmark, 5-ci mərtəbə<small>21:14 ✓✓</small></div></div></div>
+<div><h3 style="margin-top:0">Sifariş WhatsApp-ınıza belə gələcək</h3><p class="lead" style="font-size:16px">Solda real nümunədir: müştərinin seçdiyi hər şey bir mesajda, nömrəsi ilə gəlir. Telefonda uzun-uzun soruşmağa, səhv başa düşməyə ehtiyac qalmır.</p>
+<h3 style="font-size:20px">Sizin üçün faydası</h3><ul class="ben"><li><span><b>Komissiya yoxdur:</b> saytdan gələn sifarişə heç kim faiz kəsmir, bütün məbləğ sizə qalır.</span></li><li><span><b>Müştəri sizin olur:</b> nömrəsi sizdə qalır, bayramlarda və yeniliklərdə özünüz yaza bilərsiniz.</span></li><li><span><b>Google-da tapılırsınız:</b> “Bakıda dönər çatdırılması” axtaranlar sizin saytınıza düşə bilər.</span></li><li><span><b>Gecə də sifariş qəbul olunur:</b> siz bağlı olanda belə müştəri sifarişini yazıb göndərir, səhər cavab verirsiniz.</span></li><li><span><b>Instagram üçün ideal:</b> profildəki tək link bütün kataloqu, qiymətləri və sifarişi bir yerdə göstərir.</span></li></ul></div></div>
+<h3>Bu saytda müştəri üçün nələr var?</h3><div class="feats"><span>🍔 Kombo qurucusu (sinidə canlı görünüş)</span><span>🌶 Acılıq səviyyəsi</span><span>👥 Qrup sifarişi: hər kəs öz yeməyini seçir</span><span>🧾 Sifariş adlara görə bölünür</span><span>🧀 Əlavə pendir / ət seçimi</span><span>⚡ “Ən tez” çatdırılma</span><span>🛒 Səbət və WhatsApp sifarişi</span><span>🚚 Rayona görə çatdırılma qiyməti</span><span>🕑 Gün və saat seçimi</span><span>🎁 Hədiyyə kimi göndərmək</span><span>♥ Seçilmişlər və istək siyahısı</span><span>↻ Sifarişi bir kliklə təkrarlamaq</span><span>🔍 Axtarış və qiymətə görə sıralama</span><span>🕘 “Açıqdır / Bağlıdır” statusu</span><span>📍 Google Maps və Waze</span><span>🌐 Azərbaycan və rus dili</span></div>
+<h3>Hədiyyə: vitrin və qablaşdırma üçün QR kod</h3><div class="qrbox"><img src="qr.png" alt="QR"><div style="flex:1;min-width:200px"><p style="margin:0 0 12px;color:#d8d3ca">Çap edib vitrinə, kassaya və ya qablaşdırmaya yapışdırırsınız. Müştəri telefonla skan edir, saytınız açılır.</p><a class="btn w sm" href="qr.png" download="harrbidoner-qr.png">QR kodu yüklə</a></div></div>
+<h3>Bu sayt sizin olsun: tariflər</h3>
+<p class="lead" style="font-size:16px">Bütün tariflərdə: <b style="color:#fff">1 il domen və hostinq</b>, telefona uyğun dizayn, kataloq və qiymətlər sizinlə birlikdə yoxlanılır. Sayt <b style="color:#fff">2 həftədən başlayan müddətdə</b> tam hazır təhvil verilir. Dizayn və funksiyalar istəyinizə uyğun dəyişdirilə bilər.</p>
+<div class="tiers"><div class="tier "><b class="tn">Başlanğıc</b><span class="td">Sadə vizit kartı sayt</span><span class="tp">150 ₼</span><ul><li>1 səhifəlik sayt</li><li>Kataloq və şəkillər (30 məhsula qədər)</li><li>WhatsApp və zəng düyməsi</li><li>Ünvan xəritədə, iş saatları</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Harrbidoner%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Ba%C5%9Flan%C4%9F%C4%B1c%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier "><b class="tn">Standart</b><span class="td">Onlayn sifariş qəbul edən sayt</span><span class="tp">300 ₼</span><ul><li>Başlanğıcdakı hər şey</li><li>Tam kataloq: kateqoriyalar, axtarış</li><li>Səbət, sifariş WhatsApp-a gəlir</li><li>“Açıqdır / Bağlıdır” statusu</li><li>Google üçün SEO, QR kod</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Harrbidoner%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Standart%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier hl"><span class=rib>Bu demo bu tarifdir</span><b class="tn">Premium</b><span class="td">Bu demodakı sayt</span><span class="tp">600 ₼</span><ul><li>Standartdakı hər şey</li><li>Kombo qurucusu, acılıq seçimi</li><li>Qrup sifarişi (adlara görə)</li><li>Əlavələr və qeydlər</li><li>2 dil: Azərbaycan və rus</li><li>Rayona görə çatdırılma, saat seçimi</li><li>Seçilmişlər, istək siyahısı, sifarişi təkrarlama</li></ul><a class="btn a full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Harrbidoner%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Premium%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier "><b class="tn">Biznes</b><span class="td">Tam idarə olunan sayt</span><span class="tp">900 ₼</span><ul><li>Premiumdakı hər şey</li><li>Kataloq və qiymətləri özünüz dəyişirsiniz (idarə paneli)</li><li>Google Xəritələrdə biznes profili</li><li>3 ay texniki dəstək və dəyişikliklər</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Harrbidoner%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Biznes%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div></div>
+<p style="color:#b9b3a8;margin-top:18px">Düymələr WhatsApp-ı açır. Hansı tarifin sizə uyğun olduğunu bilmirsinizsə, yazın, birlikdə seçək.</p>
+</div></section>
+<div class="shade" id="shade"></div><div class="sheet qv" id="qv"><button class="x">✕</button><div id="qvb"></div></div><div class="sheet" id="cart"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:28px"><span data-ru="Корзина">Səbət</span></h3>
+<div id="clist"></div><div id="cform">
+<div class="prog" id="prog"></div>
+<div id="upsw"><b style="font-size:14px"><span data-ru="Добавьте ещё">Bunu da əlavə edin</span></b><div class="hs ups" id="ups" style="margin-top:8px"></div></div>
+<div class="seg" id="modeseg" style="margin-top:16px"><button data-m="del">🚚 <span data-ru="Доставка">Çatdırılma</span></button><button data-m="pick">🏬 <span data-ru="Самовывоз">Gəlib götürürəm</span></button></div>
+<div id="addrw"><label class="fld"><span><span data-ru="Район">Rayon</span> <small class="muted">(<span data-ru="цены — пример">qiymətlər nümunədir</span>)</small></span><select id="odist"></select></label>
+<label class="fld"><span><span data-ru="Адрес">Ünvan</span></span><input id="oaddr" placeholder="Küçə, ev, mənzil" data-ruph="Улица, дом, квартира"></label></div>
+<div class="fld"><span><span data-ru="День">Gün</span></span><div class="hs days" id="days"></div></div>
+<label class="fld"><span><span data-ru="Время">Saat</span></span><select id="slot"></select></label>
+<label class="fld"><span><span data-ru="Ваше имя">Adınız</span></span><input id="oname" placeholder="Məs: Rəşad" data-ruph="Напр.: Рашад"></label>
+
+<label style="display:flex;gap:10px;align-items:center;margin-top:14px;font-weight:700"><input type="checkbox" id="gift" style="width:20px;height:20px"> 🎁 <span data-ru="Отправить как подарок">Hədiyyə kimi göndərilsin</span></label>
+<div id="giftw" style="display:none"><label class="fld"><span><span data-ru="Кому (имя)">Kimə (ad)</span></span><input id="gto" placeholder="Məs: Leyla" data-ruph="Напр.: Лейла"></label><label class="fld"><span><span data-ru="Номер получателя">Alanın nömrəsi</span></span><input id="gph" type="tel" placeholder="+994"></label>
+<label class="fld"><span><span data-ru="Текст открытки">Açıqcaya yazı</span></span><textarea id="gmsg" rows="2" placeholder="Məs: Ad günün mübarək!" data-ruph="Напр.: С днём рождения!"></textarea></label>
+<label style="display:flex;gap:10px;align-items:center;margin-top:10px"><input type="checkbox" id="ganon" style="width:18px;height:18px"> <span data-ru="Не называть отправителя (сюрприз)">Adımı demədən çatdırın (sürpriz)</span></label></div>
+<label class="fld"><span><span data-ru="Комментарий">Qeyd</span></span><textarea id="onote" rows="2" placeholder="Məs: soğansız, əlavə sous" data-ruph="Напр.: без лука"></textarea></label>
+<div style="margin-top:16px"><div class="tot"><span><span data-ru="Товары">Məhsullar</span></span><b id="subv"></b></div><div class="tot" id="feerow"><span><span data-ru="Доставка">Çatdırılma</span></span><b id="feev"></b></div><div class="tot big"><span><span data-ru="Итого">Cəmi</span></span><span id="totv"></span></div></div>
+<button class="btn wa full" id="checkout" style="margin-top:14px;padding:17px"><svg width=22 height=22 fill=#fff viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg> <span data-ru="Заказать в WhatsApp">WhatsApp ilə sifariş et</span></button>
+<p class="tiny muted" style="text-align:center;margin:10px 0 0"><span data-ru="Заказ откроется готовым сообщением в WhatsApp">Sifariş hazır mesaj kimi WhatsApp-da açılır, sadəcə göndərin</span></p></div></div></div><div class="sheet" id="thx"><div class="grab"></div><button class="x">✕</button><div class="pad thx"><div class="big">🎉</div><h3 style="font-size:28px"><span data-ru="Спасибо!">Təşəkkür edirik!</span></h3><p><span data-ru="Ваш заказ">Sifarişiniz</span> <b id="thxno"></b> <span data-ru="готов в WhatsApp. Отправьте, мы скоро ответим.">WhatsApp-da hazırdır. Göndərin, tezliklə cavab verəcəyik.</span></p><button class="btn p full" onclick="closeSheets()"><span data-ru="Закрыть">Bağla</span></button></div></div>
+<div class="cbar" id="cbar"><div class="t" id="cbt"></div><b id="cbs"></b></div>
+<a class="fab" href="https://wa.me/994552899696" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a><div class="toast" id="toast"></div>
+<script>const C={"slug": "harrbidoner", "name": "Harrbidoner", "phone": "994552899696", "type": "fastfood", "addr": "Khatai distr., Mehdi Mehdizade 50", "sched": [{"day": "monday", "t": "11:00–22:30"}, {"day": "tuesday", "t": "11:00–22:30"}, {"day": "wednesday", "t": "11:00–22:30"}, {"day": "thursday", "t": "11:00–22:30"}, {"day": "friday", "t": "11:00–22:30"}, {"day": "saturday", "t": "11:00–22:30"}, {"day": "sunday", "t": "11:00–22:30"}], "cats": [{"name": "Combo", "items": [{"id": "3d22779ca1e20c150e52e212", "n": "Combo Toyuq Dönər 100qr", "p": 14.99, "d": "1 Toyuq Dönər 100qr + 1 Kartof Fri + 1 İçki", "i": "img/3d22779ca1e20c150e52e212.jpg"}, {"id": "adfd1e5658a843cb5b0eac1b", "n": "Combo Chicken Burger", "p": 11.0, "d": "1 Chicken Burger + 1Kartof Fri + 1 İçki", "i": "img/adfd1e5658a843cb5b0eac1b.jpg"}, {"id": "26370b8e7f41cbdb0367d875", "n": "Combo 2X Şaurma Toyuq 70qr", "p": 27.99, "d": "2 Toyuq Şaurma 70qr + 2 Kartof Fri + 2 İçki", "i": "img/26370b8e7f41cbdb0367d875.jpg"}]}, {"name": "Yarpaq dönər", "items": [{"id": "e3dc9e48ba7835870917d59a", "n": "Yarpaq Dönər Puff", "p": 10.9, "d": "Ət,mayonez,qırmızı soğan,pomidor,kartof fri", "i": "img/e3dc9e48ba7835870917d59a.jpg"}, {"id": "4a11fed469868b7ec1eb4366", "n": "Yarpaq Dönər Çörək", "p": 10.9, "d": "Ət, mayonez sousu, qırmızı soğan, pomidor, kartof fri", "i": "img/4a11fed469868b7ec1eb4366.jpg"}, {"id": "3a4fc9a67824fa6a20c26388", "n": "Yarpaq Dönər Lavaş", "p": 10.9, "d": "Ət, mayonez sousu, qırmızı soğan, pomidor, kartof fri", "i": "img/3a4fc9a67824fa6a20c26388.jpg"}, {"id": "d8b0a273058a88fd6f8fd268", "n": "Porsiyon Dönər", "p": 18.2, "d": "Ət, lavaş, kartof fri, pomidor", "i": "img/d8b0a273058a88fd6f8fd268.jpg"}, {"id": "5f87ef8c91e693515ab12fac", "n": "Plov Üstü Dönər", "p": 18.7, "d": "Ət, lavaş, düyü, kartof fri, pomidor", "i": "img/5f87ef8c91e693515ab12fac.jpg"}, {"id": "aad9f9bcdbbe0a6fdb149c88", "n": "Beyti dönər", "p": 21.6, "d": "Ət,holland pendiri,beyti sous,pomidor,bibər,qatıq", "i": "img/aad9f9bcdbbe0a6fdb149c88.jpg"}, {"id": "87e920a00bcf9a982637bdfb", "n": "Bomba Doner", "p": 16.8, "d": "Ət,fri,çedar pendiri,turşu xiyar,harrbi sous,holland pendiri,pomidor", "i": "img/87e920a00bcf9a982637bdfb.jpg"}, {"id": "58f62664196d9dfdd4e5003f", "n": "Simit Doner", "p": 15.0, "d": "Ət,holland pendiri,isgəndər sous", "i": "img/58f62664196d9dfdd4e5003f.jpg"}, {"id": "8a7f07fe26165afbdb163fb4", "n": "Soslu Dönər", "p": 18.0, "d": "Ət,Sous,qatıq", "i": "img/8a7f07fe26165afbdb163fb4.jpg"}, {"id": "7d78fdf06c28a76ee59ab481", "n": "Çökərtmə Dönər 100qr", "p": 19.4, "d": "Ət,kartof,sous", "i": "img/7d78fdf06c28a76ee59ab481.jpg"}, {"id": "9b92ff831b4bccd0184f6f07", "n": "Salat Dönər 100qr", "p": 15.3, "d": "Ət,pomidor,təzə xiyar,göyərti,reyhan", "i": "img/9b92ff831b4bccd0184f6f07.jpg"}, {"id": "9c672718c00c495ed8ae2dbf", "n": "Ustanın Dönəri Çörək", "p": 11.2, "d": "Ət,xırda doğranmış bibər,pomidor,turşu xiyar,göyərti,nanə", "i": "img/9c672718c00c495ed8ae2dbf.jpg"}]}, {"name": "Şaurma", "items": [{"id": "f33f6751125726563b2217ea", "n": "Şaurma Çörək", "p": 11.6, "d": "Ət, şaurma sousu, kartof fri, turşu xiyar", "i": "img/f33f6751125726563b2217ea.jpg"}, {"id": "f986d42d80ce5aa6d4757728", "n": "Şaurma Lavaş", "p": 11.6, "d": "Ət, şaurma sousu, kartof fri, turşu xiyar", "i": "img/f986d42d80ce5aa6d4757728.jpg"}]}, {"name": "Toyuq dönər", "items": [{"id": "ff912a3990e5a7fe29121b67", "n": "Toyuq Dönər Çörək", "p": 6.9, "d": "Toyuq əti, mayonez sousu, qırmızı soğan, pomidor, kartof fri", "i": "img/ff912a3990e5a7fe29121b67.jpg"}, {"id": "b0ff3de7036e005914bb414b", "n": "Toyuq Dönər Lavaş", "p": 6.9, "d": "Toyuq əti, mayonez sousu, qırmızı soğan, pomidor, kartof fri", "i": "img/b0ff3de7036e005914bb414b.jpg"}, {"id": "713235083233e922f1a3aa35", "n": "Toyuq Porsiyon", "p": 11.9, "d": "Toyuq əti, lavaş, kartof fri, pomidor", "i": "img/713235083233e922f1a3aa35.jpg"}, {"id": "4a8b7affbfc1fd0b0541894a", "n": "Toyuq Plov Üstü", "p": 12.4, "d": "Toyuq əti, lavaş, düyü, kartof fri, pomidor", "i": "img/4a8b7affbfc1fd0b0541894a.jpg"}]}, {"name": "Toyuq şaurma", "items": [{"id": "26e72c35b81928015959efb8", "n": "Toyuq Şaurma Çörək", "p": 7.9, "d": "Toyuq əti, şaurma sousu, kartof fri, turşu xiyar", "i": "img/26e72c35b81928015959efb8.jpg"}, {"id": "a7237316f901b66edbe45747", "n": "Toyuq Şaurma Lavaş", "p": 7.9, "d": "Toyuq əti, şaurma sousu, kartof fri, turşu xiyar", "i": "img/a7237316f901b66edbe45747.jpg"}]}, {"name": "Məzəli yarpaq dönər", "items": [{"id": "1130d90e3d8f24a2af17e2a8", "n": "Snejanka Dönər Çörək", "p": 11.9, "d": "Snejanka məzəsi,Ət", "i": "img/1130d90e3d8f24a2af17e2a8.jpg"}, {"id": "b8c1bb50d66ce8d2f9e00ca9", "n": "Snejanka Dönər Lavaş", "p": 11.9, "d": "Snejanka məzəsi,Ət", "i": "img/b8c1bb50d66ce8d2f9e00ca9.jpg"}, {"id": "613d4b351f1f5f3abaad077c", "n": "Köpoğlu Dönər Çörək", "p": 11.9, "d": "Köpoğlu məzəsi,Ət", "i": "img/613d4b351f1f5f3abaad077c.jpg"}, {"id": "23870391b404157afec84595", "n": "Köpoğlu Dönər Lavaş", "p": 11.9, "d": "Köpoğlu məzəsi,Ət", "i": "img/23870391b404157afec84595.jpg"}, {"id": "cb20f004fe5eb07a70672780", "n": "Acılı Əzmə Dönər Çörək", "p": 11.6, "d": "Ət, acılı əzmə məzəsi", "i": "img/cb20f004fe5eb07a70672780.jpg"}, {"id": "4a3700d633e79cc590de0070", "n": "Acılı Əzmə Dönər Lavaş", "p": 11.6, "d": "Ət, acılı əzmə məzəsi", "i": "img/4a3700d633e79cc590de0070.jpg"}, {"id": "583c49d87544981668142bf4", "n": "Atom Dönər Çörək", "p": 11.6, "d": "Ət, atom məzəsi", "i": "img/583c49d87544981668142bf4.jpg"}, {"id": "d31a5578c3581d1a8f0df21d", "n": "Atom Dönər Lavaş", "p": 11.6, "d": "Ət, atom məzəsi", "i": "img/d31a5578c3581d1a8f0df21d.jpg"}]}, {"name": "Məzəli dönər toyuq", "items": [{"id": "8aa1ffec2c82d427760024d1", "n": "Acılı Əzmə Dönər Toyuq Lavaş", "p": 6.8, "d": "Acılı əzmə məzəsi,Toyuq", "i": "img/8aa1ffec2c82d427760024d1.jpg"}, {"id": "41054807692842233bde3062", "n": "Acılı Əzmə Dönər Toyuq Çörək", "p": 6.8, "d": "Acılı əzmə məzəsi,Toyuq", "i": "img/41054807692842233bde3062.jpg"}, {"id": "af2bde04677fbe8a543c6298", "n": "Atom Dönər Toyuq Lavaş", "p": 6.8, "d": "Atom məzəsi,Toyuq", "i": "img/af2bde04677fbe8a543c6298.jpg"}, {"id": "aa3718dfc0a9c2aabbead459", "n": "Atom Dönər Toyuq Çörək", "p": 6.8, "d": "Atom məzəsi,Toyuq", "i": "img/aa3718dfc0a9c2aabbead459.jpg"}, {"id": "39ce75d4116154dc0bc4869b", "n": "Snejanka Dönər Toyuq Çörək", "p": 7.1, "d": "Snejanka məzəsi,Toyuq", "i": "img/39ce75d4116154dc0bc4869b.jpg"}, {"id": "aa4866237399897c13e04a31", "n": "Snejanka Dönər Toyuq Lavaş", "p": 7.1, "d": "Snejanka məzəsi,toyuq", "i": "img/aa4866237399897c13e04a31.jpg"}, {"id": "8e6619f7cf237adeccb950a7", "n": "Köpoğlu Dönər Toyuq Çörək", "p": 7.1, "d": "Köpoğlu məzəsi,toyuq", "i": "img/8e6619f7cf237adeccb950a7.jpg"}, {"id": "ea08374c11fbba4a36385b5f", "n": "Köpoğlu Dönər Toyuq Lavaş", "p": 7.1, "d": "Köpoğlu məzəsi,Toyuq", "i": "img/ea08374c11fbba4a36385b5f.jpg"}]}, {"name": "Qutu dönər", "items": [{"id": "78e08a8ef773b2013f2f838a", "n": "Qutu Dönər Ət", "p": 9.4, "d": "Ət,Fri", "i": "img/78e08a8ef773b2013f2f838a.jpg"}, {"id": "304b634850769c2fe1611483", "n": "Qutu Dönər Toyuq", "p": 7.4, "d": "Toyuq,Fri", "i": "img/304b634850769c2fe1611483.jpg"}]}, {"name": "Burger", "items": [{"id": "4fab0a4ff9e0524da5c76755", "n": "Chicken Burger", "p": 12.0, "d": "Toyuq Əti,Çedar Pendiri,Harrbi Sous,Kahı", "i": "img/4fab0a4ff9e0524da5c76755.jpg"}, {"id": "91d2288452ed3bfd71d19840", "n": "Hamburger", "p": 14.0, "d": "Dana əti,kahı,turşu xiyar,harrbi sous", "i": "img/91d2288452ed3bfd71d19840.jpg"}, {"id": "5dc7e24b531e473fb8651882", "n": "Cheeseburger", "p": 15.0, "d": "Dana əti,çedar pendiri,kahı,turşu xiyar,harrbi sous", "i": "img/5dc7e24b531e473fb8651882.jpg"}, {"id": "ff8a2dd2989b0ecc087a330e", "n": "Double cheeseburger", "p": 19.0, "d": "Dana əti (ikiqat),çedar pendiri (ikiqat),kahı,turşu xiyar,harrbi sous", "i": "img/ff8a2dd2989b0ecc087a330e.jpg"}, {"id": "bf4b152a3270dff58fa03659", "n": "Spicy burger", "p": 15.5, "d": "Dana əti,kahı,turşu xiyar,xalapenyo,çedar pendiri,harrbi sous,sriraça sous", "i": "img/bf4b152a3270dff58fa03659.jpg"}, {"id": "e19894d85334bf97c6170aba", "n": "Harrbi Burger", "p": 16.0, "d": "Dana əti,çedar pendiri,kahı,turşu xiyar,kokteyl sous,xalapenyo sousu", "i": "img/e19894d85334bf97c6170aba.jpg"}, {"id": "ea945eea0e0e675b0ba52051", "n": "Trufel Burger", "p": 16.5, "d": "Dana əti,çedar pendiri,kahı,xırtıldayan incə kartof,trufel mayonezi", "i": "img/ea945eea0e0e675b0ba52051.jpg"}, {"id": "496a6c30215bf5a2e52fee2a", "n": "Smash burger", "p": 15.5, "d": "Dana əti (ikiqat),çedar pendiri (ikiqat),kahı,turşu xiyar,ketçup (heinz),xardal", "i": "img/496a6c30215bf5a2e52fee2a.jpg"}, {"id": "949583533ecf010829e970fb", "n": "Dönər burger", "p": 14.5, "d": "Dönər əti,çedar pendiri,kahı,turşu xiyar,pomidor,harrbi sous", "i": "img/949583533ecf010829e970fb.jpg"}]}, {"name": "Lahmacun", "items": [{"id": "0253c33bcc2bf7f6874e1eee", "n": "Sadə lahmacun", "p": 6.4, "d": "Lahmacun", "i": "img/0253c33bcc2bf7f6874e1eee.jpg"}, {"id": "62842a1670f84014785cde7a", "n": "Pendirli lahmacun", "p": 6.9, "d": "Lahmacun Pendir", "i": "img/62842a1670f84014785cde7a.jpg"}, {"id": "ffcb7cdb3ffd5968ff04d4cb", "n": "Lahmacun dönər", "p": 14.0, "d": "Lahmacun Ət", "i": "img/ffcb7cdb3ffd5968ff04d4cb.jpg"}, {"id": "5738fb61dd9e596dcb1cb55b", "n": "Lahmacun dönər (Double)", "p": 19.0, "d": "Lahmacun,Ət", "i": "img/5738fb61dd9e596dcb1cb55b.jpg"}, {"id": "cb71a372887a0d29b176c1f3", "n": "Lahmacun Dönər Toyuq", "p": 9.9, "d": "Lahmacun Dönər Toyuq", "i": "img/cb71a372887a0d29b176c1f3.jpg"}, {"id": "2b1aff47641fa67f9316a81a", "n": "Lahmacun Dönər Toyuq (Double)", "p": 14.9, "d": "Lahmacun,Toyuq", "i": "img/2b1aff47641fa67f9316a81a.jpg"}]}, {"name": "Pide", "items": [{"id": "a21c390c67a3af688cae3bda", "n": "Pendirli pide", "p": 11.7, "d": "Pendir,Pide", "i": "img/a21c390c67a3af688cae3bda.jpg"}, {"id": "b07627ab6ff18b61bb489c6f", "n": "Qiyməli pide", "p": 14.0, "d": "Qiymə ət,Pide", "i": "img/b07627ab6ff18b61bb489c6f.jpg"}, {"id": "01f30d2795910a19336867e4", "n": "Toyuqlu pide", "p": 13.7, "d": "Pendir,Toyuq", "i": "img/01f30d2795910a19336867e4.jpg"}, {"id": "360cba51e215d36c6e379484", "n": "Dönərli pide", "p": 16.0, "d": "Pendir,Ət", "i": "img/360cba51e215d36c6e379484.jpg"}]}, {"name": "Pizza", "items": [{"id": "9890045e3c4702730bfe37b9", "n": "Margarita pizza", "p": 14.0, "d": "Pizza,Pendir", "i": "img/9890045e3c4702730bfe37b9.jpg"}, {"id": "caaab3f09e3a70e25466c810", "n": "Pizza dönər", "p": 18.0, "d": "Ət,Pendir", "i": "img/caaab3f09e3a70e25466c810.jpg"}, {"id": "3aab5200050bf6f1ba377a29", "n": "Pizza Dönər Toyuq", "p": 16.0, "d": "Pendir,Toyuq", "i": "img/3aab5200050bf6f1ba377a29.jpg"}]}, {"name": "Şorba", "items": [{"id": "87ff8ca2cee9637c11d39cdf", "n": "Mərci Şorbası", "p": 4.0, "d": "Mərci", "i": "img/87ff8ca2cee9637c11d39cdf.jpg"}]}, {"name": "Məzələr", "items": [{"id": "a3e917f70c4c7c41fdb283f1", "n": "Acılı əzmə", "p": 4.0, "d": "Acılı", "i": "img/a3e917f70c4c7c41fdb283f1.jpg"}, {"id": "d11e081826b670208cf23f3b", "n": "Atom", "p": 4.0, "d": "Atom əzmə", "i": "img/d11e081826b670208cf23f3b.jpg"}, {"id": "a6eef3c068e7fd00842ab30e", "n": "Köpoğlu", "p": 5.0, "d": "məzə", "i": "img/a6eef3c068e7fd00842ab30e.jpg"}, {"id": "e9412c7e17b412e15304296b", "n": "Snejanka", "p": 5.0, "d": "məzə", "i": "img/e9412c7e17b412e15304296b.jpg"}]}, {"name": "Əlavələr", "items": [{"id": "3ce144daf7a135469b87165a", "n": "Turşu Xiyar", "p": 2.0, "d": "Turşu Xiyar", "i": "img/3ce144daf7a135469b87165a.jpg"}, {"id": "57bdb020bff7d6fdf8833681", "n": "Acı Bibər (Yumuru)", "p": 2.2, "d": "biber", "i": "img/57bdb020bff7d6fdf8833681.jpg"}, {"id": "6dbcb5b059a2129d7e596617", "n": "Limon", "p": 1.7, "d": "Limon", "i": "img/6dbcb5b059a2129d7e596617.jpg"}, {"id": "f031521b6e88fdd53402aa1d", "n": "Çörək", "p": 1.5, "d": "Çörək", "i": "img/f031521b6e88fdd53402aa1d.jpg"}, {"id": "daf7b1fdc42a14fc058f1994", "n": "Xalapenyo", "p": 2.2, "d": "Xalapenyo", "i": "img/daf7b1fdc42a14fc058f1994.jpg"}, {"id": "0f6702c467aa1cbaa49f17e6", "n": "Lavaş", "p": 1.5, "d": "Lavaş", "i": "img/0f6702c467aa1cbaa49f17e6.jpg"}, {"id": "5122f28361a0ead7c77187a6", "n": "Qatıq", "p": 2.5, "d": "Qatıq", "i": "img/5122f28361a0ead7c77187a6.jpg"}, {"id": "c411f931a5b9d14009ab505b", "n": "Pomidor", "p": 1.2, "d": "Pomidor", "i": "img/c411f931a5b9d14009ab505b.jpg"}, {"id": "fe674d6fcd68f5673add3cb6", "n": "Soğan", "p": 1.5, "d": "Soğan", "i": "img/fe674d6fcd68f5673add3cb6.jpg"}, {"id": "9f66ea96dc347b9916771ceb", "n": "Kələm Turşu", "p": 2.0, "d": "Kələm Turşu", "i": "img/9f66ea96dc347b9916771ceb.jpg"}, {"id": "0e1add55feb22696876b286f", "n": "Pul Biber", "p": 1.0, "d": "Pul Biber", "i": "img/0e1add55feb22696876b286f.jpg"}]}, {"name": "Qarnirlər", "items": [{"id": "d540c4e6cd47c8e0b8e76bc4", "n": "Kartof Fri", "p": 5.2, "d": "Kartof Fri", "i": "img/d540c4e6cd47c8e0b8e76bc4.jpg"}, {"id": "34b490528e366d3c2531ceb0", "n": "Kənd Kartofu", "p": 5.4, "d": "Kənd Kartofu", "i": "img/34b490528e366d3c2531ceb0.jpg"}, {"id": "cf5a39985737305a456a2286", "n": "Pendirli fri", "p": 5.5, "d": "Pendirli fri", "i": "img/cf5a39985737305a456a2286.jpg"}, {"id": "04f019e37454b2edc7b3cc53", "n": "Kartof Fri Acılı", "p": 5.2, "d": "Kartof Fri Acılı", "i": "img/04f019e37454b2edc7b3cc53.jpg"}, {"id": "03b0062a50a9d3808e481b49", "n": "Düyü", "p": 3.5, "d": "Düyü", "i": "img/03b0062a50a9d3808e481b49.jpg"}]}], "free": 40, "fees": {"Nəsimi": 3, "Yasamal": 3, "Nərimanov": 3, "Səbail": 3, "Xətai": 4, "Nizami": 4, "Binəqədi": 4, "Sabunçu": 5, "Suraxanı": 6, "Xəzər": 6, "Qaradağ": 7, "Abşeron": 6}, "upsMax": 4, "prep": 30, "slot": 60, "asap": true, "pickupFirst": false, "opts": {"list": [{"az": "Acılıq", "ru": "Острота", "v": [["Acısız", 0, "Без остроты"], ["Az acı", 0, "Слегка"], ["Acı", 0, "Остро"]], "d0": 0, "when": "dönər|tantuni|şaurma|dürüm|lahmacun|burger|köftə|kombo|lavaş"}, {"az": "Əlavə", "ru": "Добавка", "v": [["Yox", 0, "Нет"], ["Əlavə pendir", 1.5, "Сыр"], ["Əlavə ət", 3, "Мясо"]], "d0": 0, "when": "dönər|tantuni|şaurma|dürüm|burger|pide|pizza|lavaş"}], "note": {"az": "Qeyd", "ru": "Комментарий", "ph": "Məs: soğansız", "phru": "Напр.: без лука"}}, "wishText": null, "logoimg": "img/cover.jpg"};
+window.MOD={
+ sel:[0,0,0],sp:1,P:[],cur:-1,
+ GR:[['Əsas','Основное','dönər|doner|tantuni|burger|şaurma|lavaş|dürüm|lahmacun|pide|pizza|kombo|köftə|hot.?dog|sendviç|toyuq'],['Qarnir','Гарнир','fri|kartof|qarnir|nuggets|soğan halq|salat|şorba|ayran'],['İçki','Напиток','içki|cola|kola|fanta|sprite|ayran|su\\b|limonad|şirə|çay|kompot|pepsi|drink|sərinləşdir']],
+ COLS:['#e63946','#2a9d8f','#f4a261','#6a4c93','#1d3557','#ff006e'],
+ init(){this.G=this.GR.map((g,k)=>{const rx=new RegExp(g[2],'i');let l=ALL.filter(i=>rx.test(i.n+' '+i.c));if(k===0)l=l.filter(i=>!/kombo|set|menyu/i.test(i.n)||l.length<6);if(k===2)l=l.sort((a,b)=>a.p-b.p);return l.slice(0,10)});
+  this.rows();$$('.spice button').forEach(b=>b.onclick=()=>{this.sp=+b.dataset.s;this.sr()});this.sr();
+  $('#cadd').onclick=()=>{const its=this.G.map((l,k)=>l[this.sel[k]]).filter(Boolean);if(!its.length)return;const t=its.reduce((a,i)=>a+i.p,0);
+   addCart({id:'combo'+Date.now(),n:L('Öz kombom','Моё комбо'),i:its[0].i},1,its.map(i=>i.n).join(' + ')+' · '+L('acılıq','острота')+': '+['acısız','az acı','acı','çox acı'][this.sp],Math.round(t*100)/100);openSheet('cart')};
+  $('#padd').onclick=()=>{const n=$('#pnm').value.trim();if(!n)return;if(this.P.length>=6){toast(L('Maksimum 6 nəfər','Максимум 6'));return}this.P.push(n);this.cur=this.P.length-1;$('#pnm').value='';this.pr()};
+  $('#pnm').onkeydown=e=>{if(e.key==='Enter')$('#padd').click()};this.pr();setInterval(()=>this.gs(),1200)},
+ rows(){$$('[data-cr]').forEach(el=>{const k=+el.dataset.cr;const l=this.G[k];el.closest('.cg').style.display=l.length?'':'none';
+  el.innerHTML=l.map((i,j)=>`<button class="${j===this.sel[k]?'on':''}" data-j="${j}"><img loading="lazy" src="${i.i}" alt="">${esc(i.n.slice(0,24))}<br><b>${fmt(i.p)}</b></button>`).join('');
+  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{this.sel[k]=+b.dataset.j;el.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));this.tr()})});this.tr()},
+ tr(){const its=this.G.map((l,k)=>l[this.sel[k]]);$('#pap').innerHTML=its.map((i,k)=>`<div>${i?`<img src="${i.i}" alt=""><span>${esc(i.n)}</span>`:L(this.GR[k][0],this.GR[k][1])}</div>`).join('');
+  $('#ctv').textContent=fmt(its.filter(Boolean).reduce((a,i)=>a+i.p,0))},
+ sr(){$$('.spice button').forEach(b=>b.classList.toggle('on',+b.dataset.s<=this.sp&&this.sp>0||(+b.dataset.s===0&&this.sp===0)));$('#spl').textContent=L(['Acısız','Az acı','Acı','Çox acı'][this.sp],['Без остроты','Слегка','Остро','Очень остро'][this.sp])},
+ pr(){$('#ppl').innerHTML=`<button class="${this.cur<0?'on':''}" data-p="-1"><i style="background:#999">✓</i>${L('Hamı','Все')}</button>`+this.P.map((n,k)=>`<button class="${k===this.cur?'on':''}" data-p="${k}"><i style="background:${this.COLS[k%6]}">${esc(n[0].toUpperCase())}</i>${esc(n)}</button>`).join('');
+  $$('#ppl button').forEach(b=>b.onclick=()=>{this.cur=+b.dataset.p;this.pr()});$('#pcur').innerHTML=this.cur<0?L('Məhsullar ümumi sifarişə düşür','Товары идут в общий заказ'):L(`İndi <b>${esc(this.P[this.cur])}</b> üçün seçirsiniz — kataloqdan əlavə edin`,`Сейчас выбираете для <b>${esc(this.P[this.cur])}</b>`);this.gs()},
+ tag(it){return this.cur>=0&&this.P[this.cur]?'👤 '+this.P[this.cur]:''},
+ gs(){const by={};CART.forEach(c=>{const m=(c.opt||'').match(/👤 ([^·]+)/);const k=m?m[1].trim():L('Ümumi','Общее');by[k]=(by[k]||0)+c.p*c.q});const e=Object.entries(by);
+  $('#gsum').innerHTML=e.length?e.map(([k,v])=>`<div class="p"><span>👤 ${esc(k)}</span><b>${fmt(v)}</b></div>`).join(''):`<p class="muted" style="margin:0">${L('Hələ heç nə seçilməyib','Пока ничего не выбрано')}</p>`},
+ lang(){this.rows();this.sr();this.pr()},
+ extraMsg(){return '\n🌶 Acılıq: '+['acısız','az acı','acı','çox acı'][this.sp]+'\n'}
+};
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let LANG=localStorage.getItem('lang')||'az';
+const L=(az,ru)=>LANG==='ru'&&ru?ru:az;
+const fmt=p=>(Math.round(p*100)/100).toLocaleString('en-US',{minimumFractionDigits:p%1?2:0,maximumFractionDigits:2})+' ₼';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().replace(/[əä]/g,'e').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/ö/g,'o').replace(/ü/g,'u').replace(/i̇/g,'i');
+const KEY=k=>C.slug+':'+k;
+const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(KEY(k)))??d}catch(e){return d}},set:(k,v)=>localStorage.setItem(KEY(k),JSON.stringify(v))};
+const ITEMS={};C.cats.forEach((c,ci)=>c.items.forEach(it=>{it.c=c.name;it.ci=ci;ITEMS[it.id]=it}));
+const ALL=Object.values(ITEMS);
+let CART=store.get('cart',[]),FAV=store.get('fav',[]),SEEN=store.get('seen',[]);
+const MOD=window.MOD||{};
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)}
+/* ---------- i18n ---------- */
+function applyLang(){document.documentElement.lang=LANG;
+ $$('[data-ru]').forEach(e=>{if(e.dataset.az===undefined)e.dataset.az=e.innerHTML;e.innerHTML=LANG==='ru'?e.dataset.ru:e.dataset.az});
+ $$('[data-ruph]').forEach(e=>{if(e.dataset.azph===undefined)e.dataset.azph=e.placeholder;e.placeholder=LANG==='ru'?e.dataset.ruph:e.dataset.azph});
+ $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
+ status();renderCart();MOD.lang&&MOD.lang()}
+$$('.lang button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;localStorage.setItem('lang',LANG);applyLang()});
+/* ---------- hours / status ---------- */
+const DAYS=['sunday','monday','tuesday','wednesday','thursday','friday','saturday'];
+const hm=s=>{const m=String(s).match(/(\d\d):(\d\d)/);return m?+m[1]*60+ +m[2]:null};
+function today(d=new Date()){const s=C.sched.find(x=>x.day===DAYS[d.getDay()]);if(!s||!s.t)return null;const m=s.t.match(/(\d\d:\d\d)\D+(\d\d:\d\d)/);if(!m)return null;let o=hm(m[1]),c=hm(m[2]);if(c<=o)c+=1440;return{o,c,os:m[1],cs:m[2]==='00:00'?'24:00':m[2]}}
+function isOpen(){const d=new Date(),t=today(d),n=d.getHours()*60+d.getMinutes();if(!t)return[false,null];if(n>=t.o&&n<t.c)return[true,t];
+ const y=today(new Date(Date.now()-864e5));if(y&&y.c>1440&&n<y.c-1440)return[true,y];return[false,t]}
+const sfx=t=>{const h=+t.slice(0,2);const d=h%10;return (h===10||h===0||h===30)?'da':(d===6||d===9)?'da':'də'};
+function status(){const [o,t]=isOpen();const el=$('#stat');if(!el)return;
+ if(o&&t.o===0&&t.c>=1440){el.innerHTML=`<i class="dot"></i>${L('24 saat açıqdır','Открыто 24 часа')}`;return}
+ if(o){el.innerHTML=`<i class="dot"></i>${L('Açıqdır · '+t.cs+'-dək','Открыто до '+t.cs)}`;return}
+ el.innerHTML=`<i class="dot off"></i>${t?L('Bağlıdır · '+t.os+'-'+sfx(t.os)+' açılır','Закрыто · откроется в '+t.os):L('Bu gün bağlıdır','Сегодня закрыто')}`}
+/* ---------- catalog ---------- */
+let Q='',SORT='rec',CAT=-1,ONLYFAV=false,WISH=null;
+const cardHTML=(it)=>{const inc=CART.filter(c=>c.id===it.id).reduce((a,b)=>a+b.q,0);
+ return `<article class="pc${inc?' inc':''}" data-id="${it.id}">${it.b?`<span class="badge">${esc(it.b)}</span>`:''}<button class="fav" data-f="${it.id}" aria-label="fav">${FAV.includes(it.id)?'♥':'♡'}</button>
+ <div class="im"><img loading="lazy" src="${it.i}" alt="${esc(it.n)}"><span class="qn">${inc} ${L('səbətdə','в корзине')}</span></div>
+ <div class="bd"><div class="nm">${esc(it.n)}</div>${it.d?`<div class="ds">${esc(it.d)}</div>`:''}<div class="ft"><span class="pr">${fmt(it.p)}</span><button class="ad" data-a="${it.id}" aria-label="+">+</button></div></div></article>`};
+function renderGrid(){const g=$('#grid');if(!g)return;let html='';const q=norm(Q);
+ const f=it=>(!q||norm(it.n+' '+it.d+' '+it.c).includes(q))&&(!ONLYFAV||FAV.includes(it.id))&&(!WISH||WISH.includes(it.id))&&(!MOD.filter||MOD.filter(it));
+ if(SORT==='rec'&&!q&&!ONLYFAV&&!WISH){C.cats.forEach((c,ci)=>{if(CAT>=0&&CAT!==ci)return;const its=c.items.filter(f);if(!its.length)return;html+=`<h3 class="cgh" id="cg${ci}">${esc(c.name)}<small>${its.length}</small></h3>`+its.map(cardHTML).join('')})}
+ else{let its=ALL.filter(f);if(CAT>=0&&!q)its=its.filter(i=>i.ci===CAT);if(SORT==='lo')its.sort((a,b)=>a.p-b.p);if(SORT==='hi')its.sort((a,b)=>b.p-a.p);
+  html=its.length?its.map(cardHTML).join(''):`<p class="muted" style="grid-column:1/-1;padding:30px 0;text-align:center">${L('Heç nə tapılmadı','Ничего не найдено')}</p>`}
+ g.innerHTML=html}
+function bindCatalog(){const g=$('#grid');if(!g)return;
+ g.addEventListener('click',e=>{const a=e.target.closest('[data-a]'),f=e.target.closest('[data-f]'),c=e.target.closest('.pc');
+  if(f){e.stopPropagation();toggleFav(f.dataset.f);f.textContent=FAV.includes(f.dataset.f)?'♥':'♡';return}
+  if(a){e.stopPropagation();const it=ITEMS[a.dataset.a];if(C.opts&&C.opts.must)return openQV(it.id);addCart(it,1);return}
+  if(c)openQV(c.dataset.id)});
+ const s=$('#q');s&&s.addEventListener('input',()=>{Q=s.value;renderGrid()});
+ const so=$('#sort');so&&so.addEventListener('change',()=>{SORT=so.value;renderGrid()});
+ $$('#tabs .chip').forEach(b=>b.onclick=()=>{const k=b.dataset.k;$$('#tabs .chip').forEach(x=>x.classList.toggle('on',x===b));
+  ONLYFAV=k==='fav';if(k==='fav'||k==='all'){CAT=-1;renderGrid();return}CAT=-1;renderGrid();const el=$('#cg'+k);el&&window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})});
+ $$('[data-cat]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();CAT=-1;ONLYFAV=false;renderGrid();const el=$('#cg'+a.dataset.cat);el&&window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})}))}
+function toggleFav(id){FAV=FAV.includes(id)?FAV.filter(x=>x!==id):[...FAV,id];store.set('fav',FAV);toast(FAV.includes(id)?L('Seçilmişlərə əlavə olundu ♥','Добавлено в избранное ♥'):L('Seçilmişlərdən çıxarıldı','Удалено из избранного'));renderWish()}
+function renderWish(){const b=$('#wishshare');if(b)b.style.display=FAV.length?'':'none'}
+function shareWish(){const u=location.href.split('#')[0]+'#w='+FAV.join('.');const t=L(C.wishText||'Mənim istək siyahım','Мой список желаний');if(navigator.share)navigator.share({title:t,text:t,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast(L('Link kopyalandı','Ссылка скопирована'))}}
+/* ---------- quick view ---------- */
+let QV=null,QVQ=1,QVO={};
+function openQV(id){const it=ITEMS[id];if(!it)return;QV=it;QVQ=1;QVO={};SEEN=[id,...SEEN.filter(x=>x!==id)].slice(0,12);store.set('seen',SEEN);renderSeen();
+ const opts=(C.opts&&C.opts.list||[]).filter(o=>!o.when||new RegExp(o.when,'i').test(it.n+' '+it.c));
+ $('#qvb').innerHTML=`<div class="im"><img src="${it.i}" alt=""></div><div class="pad"><div class="tiny muted">${esc(it.c)}</div><h3>${esc(it.n)}</h3><div class="pr" id="qvp">${fmt(it.p)}</div>${it.d?`<p class="muted" style="margin:10px 0 0">${esc(it.d)}</p>`:''}
+ ${opts.map((o,oi)=>`<div class="opt"><label>${L(o.az,o.ru)}</label><div class="chips">${o.v.map((v,vi)=>`<button class="chip${vi===(o.d0??-1)?' on':''}" data-o="${oi}" data-v="${vi}">${esc(L(v[0],v[2]||v[0]))}${v[1]?` <small>+${fmt(v[1])}</small>`:''}</button>`).join('')}</div></div>`).join('')}
+ ${C.opts&&C.opts.note?`<label class="fld"><span>${L(C.opts.note.az,C.opts.note.ru)}</span><input id="qvn" maxlength="80" placeholder="${esc(L(C.opts.note.ph,C.opts.note.phru))}"></label>`:''}
+ <div class="qrow"><div class="qty"><button data-d="-1">−</button><b id="qvq">1</b><button data-d="1">+</button></div><button class="btn p full" id="qva">${L('Səbətə at','В корзину')}</button></div>
+ <div style="display:flex;gap:8px;margin-top:10px"><button class="btn o sm" style="flex:1" id="qvf">${FAV.includes(id)?'♥':'♡'} ${L('Seçilmiş','Избранное')}</button><button class="btn o sm" style="flex:1" id="qvs">↗ ${L('Paylaş','Поделиться')}</button></div></div>`;
+ opts.forEach((o,oi)=>{if(o.d0!=null)QVO[oi]=o.d0});
+ const upd=()=>{let p=it.p;opts.forEach((o,oi)=>{if(QVO[oi]!=null)p+=o.v[QVO[oi]][1]||0});$('#qvp').textContent=fmt(p*QVQ);$('#qvq').textContent=QVQ;return p};
+ $$('#qvb [data-o]').forEach(b=>b.onclick=()=>{const oi=+b.dataset.o;QVO[oi]=+b.dataset.v;$$(`#qvb [data-o="${oi}"]`).forEach(x=>x.classList.toggle('on',x===b));upd()});
+ $$('#qvb [data-d]').forEach(b=>b.onclick=()=>{QVQ=Math.max(1,QVQ+ +b.dataset.d);upd()});
+ $('#qva').onclick=()=>{const miss=opts.findIndex((o,oi)=>o.req&&QVO[oi]==null);if(miss>=0){toast(L('Zəhmət olmasa seçin: ','Пожалуйста, выберите: ')+L(opts[miss].az,opts[miss].ru));return}
+  const p=upd();const ot=opts.map((o,oi)=>QVO[oi]!=null?o.v[QVO[oi]][0]:null).filter(Boolean);const n=$('#qvn')&&$('#qvn').value.trim();if(n)ot.push('“'+n+'”');addCart(it,QVQ,ot.join(', '),p);closeSheets()};
+ $('#qvf').onclick=()=>{toggleFav(id);$('#qvf').innerHTML=(FAV.includes(id)?'♥':'♡')+' '+L('Seçilmiş','Избранное');renderGrid()};
+ $('#qvs').onclick=()=>{const u=location.href.split('#')[0]+'#p='+id;const t=it.n+' — '+fmt(it.p);if(navigator.share)navigator.share({title:C.name,text:t,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast(L('Link kopyalandı','Ссылка скопирована'))}};
+ openSheet('qv')}
+function openSheet(id){$$('.sheet').forEach(s=>s.classList.toggle('on',s.id===id));$('#shade').classList.add('on');document.body.style.overflow='hidden'}
+function closeSheets(){$$('.sheet').forEach(s=>s.classList.remove('on'));$('#shade').classList.remove('on');document.body.style.overflow=''}
+/* ---------- recently seen ---------- */
+function renderSeen(){const b=$('#seen');if(!b)return;const its=SEEN.map(i=>ITEMS[i]).filter(Boolean);$('#seenw').style.display=its.length>1?'':'none';
+ b.innerHTML=its.map(it=>`<div class="it" data-id="${it.id}"><img src="${it.i}" alt="">${esc(it.n.slice(0,34))}</div>`).join('');$$('#seen .it').forEach(e=>e.onclick=()=>openQV(e.dataset.id))}
+/* ---------- cart ---------- */
+function addCart(it,q=1,opt='',price=null,extra={}){if(MOD.tag){const t=MOD.tag(it);if(t)opt=opt?opt+' · '+t:t}const p=price??it.p;const key=(it.id||'x')+'|'+opt;const ex=CART.find(c=>c.key===key);
+ if(ex)ex.q+=q;else CART.push({key,id:it.id,n:it.n,p,q,opt,i:it.i,...extra});saveCart();
+ toast('✓ '+L('Səbətə əlavə olundu','Добавлено в корзину'));const b=$('#cartbtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');renderGrid()}
+function saveCart(){store.set('cart',CART);renderCart()}
+const sub=()=>CART.reduce((a,c)=>a+c.p*c.q,0);
+let MODE=C.pickupFirst?'pick':'del',DIST='',DAY=0,SLOT='';
+function fee(){if(MODE!=='del'||!DIST)return 0;if(sub()>=C.free)return 0;return C.fees[DIST]||0}
+function renderCart(){const n=CART.reduce((a,c)=>a+c.q,0);$('#ccount').textContent=n;$('#ccount').style.display=n?'':'none';
+ const bar=$('#cbar');bar.classList.toggle('on',n>0);document.body.classList.toggle('hascart',n>0);
+ $('#cbt').innerHTML=`${n} ${L('məhsul','товар(ов)')}<small>${L('Səbətə bax','Открыть корзину')}</small>`;$('#cbs').textContent=fmt(sub()+fee());
+ const L1=$('#clist');if(!L1)return;
+ if(!n){L1.innerHTML=`<div style="text-align:center;padding:30px 0"><div style="font-size:48px">🛍</div><p class="muted">${L('Səbət hələ boşdur','Корзина пока пуста')}</p><button class="btn p" onclick="closeSheets();document.getElementById('katalog').scrollIntoView()">${L('Kataloqa keç','Перейти в каталог')}</button></div>`;$('#cform').style.display='none';return}
+ $('#cform').style.display='';
+ L1.innerHTML=CART.map((c,i)=>`<div class="ci"><img src="${c.i||C.logoimg||''}" alt=""><div class="t"><b>${esc(c.n)}</b>${c.opt?`<small>${esc(c.opt)}</small>`:''}<small>${fmt(c.p)}</small></div><div class="qty"><button data-ci="${i}" data-d="-1">−</button><b>${c.q}</b><button data-ci="${i}" data-d="1">+</button></div></div>`).join('');
+ $$('#clist [data-ci]').forEach(b=>b.onclick=()=>{const c=CART[+b.dataset.ci];c.q+= +b.dataset.d;if(c.q<=0)CART.splice(+b.dataset.ci,1);saveCart()});
+ const s=sub(),left=C.free-s;$('#prog').innerHTML=MODE==='del'?(left>0?`🚚 ${L(`Pulsuz çatdırılmaya <b>${fmt(left)}</b> qalıb`,`До бесплатной доставки <b>${fmt(left)}</b>`)}<div class="bar"><i style="width:${Math.min(100,s/C.free*100)}%"></i></div>`:`🎉 ${L('Çatdırılma pulsuzdur!','Доставка бесплатно!')}<div class="bar"><i style="width:100%"></i></div>`):`🏬 ${L('Gəlib götürmə','Самовывоз')}: ${esc(C.addr||'Bakı')}`;
+ const ups=ALL.filter(it=>!CART.some(c=>c.id===it.id)&&it.p<=C.upsMax).sort((a,b)=>a.p-b.p).slice(0,8);
+ $('#upsw').style.display=ups.length?'':'none';$('#ups').innerHTML=ups.map(it=>`<div class="it"><img src="${it.i}" alt=""><div>${esc(it.n.slice(0,30))}<br><b>${fmt(it.p)}</b><button data-u="${it.id}">+ ${L('Əlavə et','Добавить')}</button></div></div>`).join('');
+ $$('#ups [data-u]').forEach(b=>b.onclick=()=>addCart(ITEMS[b.dataset.u]));
+ $('#feerow').style.display=MODE==='del'?'':'none';$('#feev').textContent=DIST?(fee()?fmt(fee()):L('pulsuz','бесплатно')):L('rayon seçin','выберите район');
+ $('#subv').textContent=fmt(s);$('#totv').textContent=fmt(s+fee());$('#addrw').style.display=MODE==='del'?'':'none';
+ $$('#modeseg button').forEach(b=>b.classList.toggle('on',b.dataset.m===MODE));renderDays()}
+function renderDays(){const w=$('#days');if(!w)return;const now=new Date();let h='';
+ for(let i=0;i<7;i++){const d=new Date(now.getTime()+i*864e5);const nm=i===0?L('Bu gün','Сегодня'):i===1?L('Sabah','Завтра'):d.toLocaleDateString(LANG==='ru'?'ru-RU':'az-Latn-AZ',{weekday:'short'});
+  h+=`<button data-day="${i}" class="${i===DAY?'on':''}"><small>${nm}</small><b>${d.getDate()}.${String(d.getMonth()+1).padStart(2,'0')}</b></button>`}
+ w.innerHTML=h;$$('#days button').forEach(b=>b.onclick=()=>{DAY=+b.dataset.day;renderDays()});
+ const t=today(new Date(now.getTime()+DAY*864e5))||{o:600,c:1200};let o=t.o,c=Math.min(t.c,1440);if(DAY===0){const n=now.getHours()*60+now.getMinutes()+(C.prep||60);o=Math.max(o,Math.ceil(n/60)*60)}
+ const sl=[];if(C.asap&&DAY===0&&isOpen()[0])sl.push(L('Ən tez','Как можно скорее'));for(let m=Math.ceil(o/60)*60;m+60<=c;m+=C.slot||120)sl.push(`${String(m/60|0).padStart(2,'0')}:00–${String(Math.min(m+(C.slot||120),c)/60|0).padStart(2,'0')}:00`);
+ const sel=$('#slot');const cur=sel.value;sel.innerHTML=sl.length?sl.map(s=>`<option>${s}</option>`).join(''):`<option>${L('Bu gün üçün vaxt qalmayıb','На сегодня нет времени')}</option>`;if(sl.includes(cur))sel.value=cur}
+function orderNo(){return Math.random().toString(36).slice(2,6).toUpperCase()}
+function buildMsg(){const no=orderNo();const d=new Date(Date.now()+DAY*864e5);const ds=DAY===0?'Bu gün':DAY===1?'Sabah':d.toLocaleDateString('az-Latn-AZ',{day:'numeric',month:'long'});
+ let m=`🛍 *Yeni sifariş #${no}*\n${C.name} saytından\n━━━━━━━━━━\n`;
+ CART.forEach((c,i)=>{m+=`${i+1}) ${c.n} × ${c.q} — ${fmt(c.p*c.q)}\n${c.opt?'   ↳ '+c.opt+'\n':''}`});
+ m+=`━━━━━━━━━━\nMəhsullar: ${fmt(sub())}\n`;
+ if(MODE==='del')m+=`Çatdırılma: ${fee()?fmt(fee()):'pulsuz'}${DIST?' ('+DIST+')':''}\n`;
+ m+=`*Cəmi: ${fmt(sub()+fee())}*\n\n`;
+ m+=(MODE==='del'?'🚚 Çatdırılma':'🏬 Gəlib götürəcəm')+`\n📅 ${ds}, ${$('#slot').value}\n`;
+ const a=$('#oaddr').value.trim(),n=$('#oname').value.trim(),nt=$('#onote').value.trim();
+ if(MODE==='del'&&a)m+=`📍 ${a}\n`;if(n)m+=`👤 ${n}\n`;
+ if($('#gift')&&$('#gift').checked){m+=`\n🎁 *Hədiyyə kimi*\nKimə: ${$('#gto').value||'—'}${$('#gph').value?' ('+$('#gph').value+')':''}\n`;if($('#gmsg').value)m+=`Açıqca: “${$('#gmsg').value}”\n`;if($('#ganon').checked)m+='Adımı demədən çatdırın 🤫\n'}
+ if(MOD.extraMsg)m+=MOD.extraMsg();
+ if(nt)m+=`\n📝 ${nt}\n`;return[m,no]}
+function checkout(){if(MODE==='del'&&!DIST){toast(L('Rayonu seçin','Выберите район'));$('#odist').focus();return}
+ const[m,no]=buildMsg();store.set('last',CART);const hist=store.get('orders',0)+1;store.set('orders',hist);MOD.onOrder&&MOD.onOrder();
+ window.open('https://wa.me/'+C.phone+'?text='+encodeURIComponent(m),'_blank');
+ $('#thxno').textContent='#'+no;openSheet('thx');CART=[];saveCart()}
+function again(){const l=store.get('last',[]);if(!l.length)return;CART=l.map(x=>({...x}));saveCart();openSheet('cart')}
+/* ---------- ics reminder ---------- */
+function ics(title,date,desc,rrule,alarm='-P3D'){const d=date.replace(/-/g,'');const u=Date.now()+'@'+C.slug;
+ const s=`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//${C.name}//AZ\r\nBEGIN:VEVENT\r\nUID:${u}\r\nDTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').slice(0,15)}Z\r\nDTSTART;VALUE=DATE:${d}\r\nSUMMARY:${title}\r\nDESCRIPTION:${desc}\r\n${rrule?'RRULE:'+rrule+'\r\n':''}BEGIN:VALARM\r\nTRIGGER:${alarm}\r\nACTION:DISPLAY\r\nDESCRIPTION:${title}\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR`;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));a.download='xatirlatma.ics';a.click();toast(L('Təqvimə əlavə edin ✓','Добавьте в календарь ✓'))}
+/* ---------- init ---------- */
+document.addEventListener('click',e=>{const q=e.target.closest('[data-qv]');if(q&&ITEMS[q.dataset.qv]){e.preventDefault();openQV(q.dataset.qv)}});
+function init(){
+ $('#cartbtn').onclick=()=>openSheet('cart');$('#cbar').onclick=()=>openSheet('cart');$('#shade').onclick=closeSheets;$$('.sheet .x').forEach(b=>b.onclick=closeSheets);
+ $$('#modeseg button').forEach(b=>b.onclick=()=>{MODE=b.dataset.m;renderCart()});
+ $('#odist').innerHTML=`<option value="">${L('Rayon seçin','Выберите район')}</option>`+Object.entries(C.fees).map(([k,v])=>`<option value="${k}">${k} — ${fmt(v)}</option>`).join('');
+ $('#odist').onchange=e=>{DIST=e.target.value;renderCart()};
+ $('#gift')&&($('#gift').onchange=e=>$('#giftw').style.display=e.target.checked?'':'none');
+ $('#checkout').onclick=checkout;$('#again')&&($('#again').onclick=again);
+ $('#wishshare')&&($('#wishshare').onclick=shareWish);
+ const h=location.hash;if(h.startsWith('#w=')){WISH=h.slice(3).split('.').filter(i=>ITEMS[i]);if(WISH.length){$('#wishbar').style.display='block';$('#wishbar').innerHTML=`💝 ${L('Sizinlə paylaşılan istək siyahısı','Список желаний, которым с вами поделились')} (${WISH.length}) · <a href="#katalog" onclick="WISH=null;renderGrid();this.parentNode.style.display='none'" style="color:inherit">${L('Hamısını göstər','Показать все')}</a>`;setTimeout(()=>$('#katalog').scrollIntoView(),400)}}
+ if(h.startsWith('#p=')&&ITEMS[h.slice(3)])setTimeout(()=>openQV(h.slice(3)),500);
+ $$('[data-rq]').forEach(b=>b.onclick=()=>{$('#remn').value=b.textContent.trim();$('#remd').focus()});
+ $('#remadd')&&($('#remadd').onclick=()=>{const n=$('#remn').value.trim(),d=$('#remd').value;if(!n||!d){toast(L('Ad və tarixi yazın','Укажите имя и дату'));return}ics($('#remadd').dataset.e+' '+n+' — '+C.name,d,L('Sifariş etməyi unutmayın: ','Не забудьте заказать: ')+location.href.split('#')[0],'FREQ=YEARLY','-P3D')});
+ bindCatalog();renderGrid();renderSeen();renderWish();
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});$$('.rv').forEach(e=>io.observe(e));
+ const td=$(`.hours [data-day="${DAYS[new Date().getDay()]}"]`);td&&td.classList.add('today');
+ MOD.init&&MOD.init();applyLang();setInterval(status,60000);
+ if(store.get('last',[]).length&&$('#againw'))$('#againw').style.display='';
+}
+document.addEventListener('DOMContentLoaded',init);
+</script></body></html>
