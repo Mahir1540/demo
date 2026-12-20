@@ -8,7 +8,7 @@
 <meta name="description" content="Balli Bisi — Bakıda tortlar, əl işi şokolad və xüsusi sifarişlə tortlar. Tortunuzu yığın, WhatsApp ilə sifariş edin.">
 <meta property="og:title" content="Balli Bisi — tortlar və şokolad, Bakı">
 <meta property="og:description" content="Tortunuzu yığın, WhatsApp ilə sifariş edin. Bakı daxili çatdırılma.">
-<meta property="og:image" content="img/63ff393ee3828f5f0d5fea87-l.jpg">
+<meta property="og:image" content="https://mahir1540.github.io/demo/balli-bisi/img/63ff393ee3828f5f0d5fea87-l.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Bakery","name":"Balli Bisi","telephone":"+994702971519","servesCuisine":"Desserts","priceRange":"₼₼",
 "address":{"@type":"PostalAddress","streetAddress":"Əbdürrəhim bəy Haqverdiyev küç. 74A","addressLocality":"Bakı","addressCountry":"AZ"},
@@ -244,6 +244,7 @@ footer .logo{color:#fff;font-size:22px}
 
 
 /* new features */
+@media(max-width:600px){nav .logo{white-space:nowrap;font-size:clamp(17px,5.4vw,22px)}}
 .cprev{position:relative;margin-bottom:18px}.sum .cprev img{margin-bottom:0}
 #ptext{position:absolute;left:8%;right:8%;top:50%;transform:translateY(-50%) rotate(-4deg);text-align:center;font:400 clamp(26px,3.2vw,40px)/1.1 "Great Vibes",cursive;color:#fffaf0;text-shadow:0 2px 3px rgba(60,10,25,.9),0 0 14px rgba(60,10,25,.6);pointer-events:none;word-break:break-word}
 .dmin{display:block;font-size:13px;color:var(--muted);margin-top:6px}.dmin.bad{color:#c0392b;font-weight:700}
@@ -642,7 +643,7 @@ let cart=store.get("bb-cart",[]);
 function saveCart(){store.set("bb-cart",cart);$("#ccount").textContent=cart.reduce((a,c)=>a+c.q,0);rCart()}
 function addCart(it){const ex=cart.find(c=>c.n===it.n&&c.o===it.o);ex?ex.q++:cart.push(it);saveCart();toast({az:"Səbətə əlavə olundu",ru:"Добавлено в корзину",en:"Added to cart"}[lang])}
 function rCart(){$("#clist").innerHTML=cart.length?cart.map((c,i)=>`<div class="ci"><img src="img/${esc(c.i)}" alt=""><div><b>${esc(c.n)}</b>${c.o?`<small>${esc(c.o)}</small>`:""}<small>${c.fixed?"qiymət razılaşma ilə":fmt(c.p)}</small></div><div class="qty"><button data-d="${i}" aria-label="Azalt">−</button><span>${c.q}</span><button data-i="${i}" aria-label="Artır">+</button></div></div>`).join(""):`<p class="note">Səbət boşdur. Menyudan və ya konstruktordan məhsul əlavə edin.</p>`;
- const sub=cart.reduce((a,c)=>a+c.p*c.q,0),f=typeof fee==="function"?fee(sub):null;$("#feew").hidden=f===null;if(f!==null)$("#fee").textContent=f?fmt(f):"pulsuz";$("#ctotal").textContent=fmt(sub+(f||0))}
+ const sub=cart.reduce((a,c)=>a+c.p*c.q,0),f=typeof fee==="function"?fee(sub):null;$("#feew").hidden=f===null;if(f!==null)$("#fee").textContent=f?fmt(f):"pulsuz";const fx=cart.some(c=>c.fixed),tt=sub+(f||0);$("#ctotal").textContent=tt?fmt(tt)+(fx?" + tort":""):(fx?"razılaşma ilə":fmt(0))}
 $("#clist").addEventListener("click",e=>{const d=e.target.dataset;if(d.i!==undefined)cart[+d.i].q++;if(d.d!==undefined){cart[+d.d].q--;if(!cart[+d.d].q)cart.splice(+d.d,1)}saveCart()});
 const openCart=o=>document.body.classList.toggle("open-cart",o);
 $("#cartbtn").addEventListener("click",()=>openCart(true));$("#cclose").addEventListener("click",()=>openCart(false));$("#shade").addEventListener("click",()=>openCart(false));
