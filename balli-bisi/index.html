@@ -221,6 +221,20 @@ details p{margin-top:10px;color:var(--muted)}
 .offer .ob .from{font-size:13px;color:#f3cfd8;text-transform:uppercase;letter-spacing:.06em}
 .offer .ob .btn{margin-top:10px}.offer .ob small{color:#f3cfd8;font-size:13px;max-width:240px}
 @media(max-width:700px){.offer{flex-direction:column;align-items:stretch}.offer .ob{min-width:0}}
+.offer2{margin-top:60px}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px;align-items:stretch}
+@media(max-width:1000px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.tiers{grid-template-columns:1fr}}
+.tier{position:relative;background:#241016;border:1px solid #3a1a24;border-radius:22px;padding:24px 20px;display:flex;flex-direction:column;gap:6px}
+.tier.cur{background:var(--berry);border:2px solid var(--honey)}
+.tier em{position:absolute;top:-13px;left:20px;background:var(--honey);color:var(--ink);font-style:normal;font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px}
+.tier .tn{font-size:20px}.tier .td{color:#d9b7c0;font-size:14px}
+.tier .tp{font:700 40px Fraunces,serif;color:var(--honey);margin:6px 0}
+.tier ul{list-style:none;display:grid;gap:8px;margin:6px 0 18px;color:#f3dfe4;font-size:15px;flex:1;align-content:start}
+.tier li{padding-left:22px;position:relative}.tier li::before{content:"✓";position:absolute;left:0;color:var(--honey);font-weight:800}
+.tier .btn{width:100%;justify-content:center;font-size:15px;white-space:nowrap}
+.btn.line2{background:transparent;color:#fff;border:1.5px solid #6b3a48}
+.tnote{color:#d9b7c0;font-size:14px;margin-top:16px}
 .qrrow{display:flex;gap:18px;align-items:center;margin-top:22px;flex-wrap:wrap}
 .qrrow img{width:110px;height:110px;background:#fff;border-radius:14px;padding:6px}
 .qrrow a{color:var(--honey);font-weight:700}
@@ -398,23 +412,11 @@ footer .logo{color:#fff;font-size:22px}
 
   <div class="qrrow"><img src="img/qr-cap.png" alt="QR kod"><div><b>Hədiyyə: vitrin və tort qutuları üçün QR kod</b><br><span style="color:#d9b7c0">Çap edib vitrinə və ya qutuya yapışdırırsınız. Müştəri telefonla skan edir, menyunuz açılır.</span><br><a href="img/qr-cap.png" download>QR kodu yüklə</a></div></div>
 
-  <div class="offer">
-    <div class="ot">
-      <h3>Bu sayt sizin olsun</h3>
-      <ul>
-        <li>Öz domeniniz (məsələn, ballibisi.az), <b>1 il domen və hostinq daxil</b></li>
-        <li>Dizayn, bölmələr və funksiyalar <b>istəyinizə uyğun</b> dəyişdirilir</li>
-        <li>Menyu, qiymətlər və şəkillər sizinlə birlikdə yoxlanılır</li>
-        <li>Sayt <b>2 həftədən başlayan müddətdə</b> tam hazır şəkildə təhvil verilir</li>
-      </ul>
-    </div>
-    <div class="ob">
-      <span class="from">qiymət</span>
-      <span class="price">300 ₼-dan</span>
-      <span class="from">istəyə uyğun dəyişir</span>
-      <button class="btn honey" id="want">Bu saytı istəyirəm</button>
-      <small>Düymə WhatsApp-ı açır, suallarınızı cavablandıraq</small>
-    </div>
+  <div class="offer2">
+    <h2 class="sub" style="margin-top:0">Bu sayt sizin olsun: tariflər</h2>
+    <p class="lead" style="color:#d9b7c0">Bütün tariflərdə: <b style="color:#fff">1 il domen və hostinq</b>, telefona uyğun dizayn, menyu və qiymətlər sizinlə birlikdə yoxlanılır. Sayt <b style="color:#fff">2 həftədən başlayan müddətdə</b> tam hazır təhvil verilir. Dizayn və funksiyalar istəyinizə uyğun dəyişdirilə bilər.</p>
+    <div class="tiers"><div class="tier "><b class="tn">Başlanğıc</b><span class="td">Sadə vizit kartı sayt</span><span class="tp">150 ₼</span><ul><li>1 səhifəlik sayt</li><li>Menyu və şəkillər (30 məhsula qədər)</li><li>WhatsApp və zəng düyməsi</li><li>Ünvan xəritədə, iş saatları</li></ul><button class="btn line2 tbtn" data-tier="Başlanğıc">Bu tarifi seçirəm</button></div><div class="tier "><b class="tn">Standart</b><span class="td">Onlayn sifariş qəbul edən sayt</span><span class="tp">300 ₼</span><ul><li>Başlanğıcdakı hər şey</li><li>Tam menyu: kateqoriyalar, axtarış</li><li>Səbət, sifariş WhatsApp-a gəlir</li><li>“Açıqdır / Bağlıdır” statusu</li><li>Google üçün SEO, QR kod</li></ul><button class="btn line2 tbtn" data-tier="Standart">Bu tarifi seçirəm</button></div><div class="tier cur"><em>Bu demo bu tarifdir</em><b class="tn">Premium</b><span class="td">Bu demodakı sayt</span><span class="tp">600 ₼</span><ul><li>Standartdakı hər şey</li><li>Tort konstruktoru, ölçü bələdçisi</li><li>Hədiyyə göndərmə, çatdırılma tarixi</li><li>Bayram təqvimi, seçilmişlər</li><li>3 dil: AZ, RU, EN</li><li>Filiallar, korporativ forma, suallar</li></ul><button class="btn honey tbtn" data-tier="Premium">Bu tarifi seçirəm</button></div><div class="tier "><b class="tn">Biznes</b><span class="td">Tam idarə olunan sayt</span><span class="tp">900 ₼</span><ul><li>Premiumdakı hər şey</li><li>Menyu və qiymətləri özünüz dəyişirsiniz (idarə paneli)</li><li>Onlayn kartla ödəniş (bankınızın sistemi ilə)</li><li>Google Xəritələrdə biznes profili</li><li>3 ay texniki dəstək və dəyişikliklər</li></ul><button class="btn line2 tbtn" data-tier="Biznes">Bu tarifi seçirəm</button></div></div>
+    <p class="tnote">Düymələr WhatsApp-ı açır. Hansı tarifin sizə uyğun olduğunu bilmirsinizsə, yazın, birlikdə seçək.</p>
   </div>
 </div></section>
 
@@ -568,7 +570,7 @@ $("#corp").addEventListener("submit",e=>{e.preventDefault();wa(`Salam! Korporati
 
 /* owner section */
 $("#demoMsg").innerHTML=esc("Salam! Sifariş vermək istəyirəm:\n• 1 × Red Velvet tortu (12 nəfər, şam dəsti, yazı: “Ad günün mübarək, Leyla!”) — 73 ₼\n• 2 × Medalyon Südlü Şokoladlı — 50 ₼\nCəmi: 123 ₼\nTarix: "+plus(2)+"\nÇatdırılma: Nəsimi, Rəşid Behbudov küç.")+"<time>12:41</time>";
-$("#want").addEventListener("click",()=>wa("Salam! Balli Bisi üçün hazırladığınız saytı gördüm, maraqlanıram.",SELLER_WA));
+document.querySelectorAll(".tbtn").forEach(x=>x.addEventListener("click",()=>wa("Salam! Balli Bisi üçün hazırladığınız saytı gördüm, "+x.dataset.tier+" tarifi ilə maraqlanıram.",SELLER_WA)));
 $("#qrx").addEventListener("click",()=>$("#qrf").remove());
 
 /* language */
