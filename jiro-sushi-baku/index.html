@@ -1,0 +1,568 @@
+<!DOCTYPE html><html lang="az"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jiro Sushi Baku — suşi sifarişi</title><meta name="description" content="Jiro Sushi Baku: suşi setləri və rollar. Set kalkulyatoru, öz setini yığ, sifariş WhatsApp ilə."><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#e63946">
+<meta property="og:title" content="Jiro Sushi Baku — suşi və rollar"><meta property="og:description" content="Nəfər sayını seçin, ən sərfəli seti tapaq, sifariş WhatsApp-a gəlsin."><meta property="og:image" content="https://mahir1540.github.io/demo/jiro-sushi-baku/og.jpg"><meta property="og:url" content="https://mahir1540.github.io/demo/jiro-sushi-baku/"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#110d0e;--bg2:#2b2222;--surf:#1f1919;--ink:#f4f1ec;--muted:#b3ada4;--line:rgba(255,255,255,.14);--line2:rgba(255,255,255,.07);--tint:#1e1516;--pri:#e63946;--onpri:#ffffff;--acc:#f1c40f;--onacc:#151515;--deep:#0b0707;--deepink:#f3efe8;--deepmuted:#bdb6ab;--hbg:color-mix(in srgb,#110d0e 82%,transparent);--hink:#f4f1ec;--hmuted:#b3ada4;--imgbg:#1a1a1a;--herobg:#110d0e;--pricec:#f1c40f;--shade:rgba(0,0,0,.78);--fd:'Unbounded';--fb:'Inter';--fdw:700;--fdls:-0.02em;--r:16px;--rh:24px;--rb:999px;--rm:14px;--radd:50%;--rcat:50%;--sh:0 10px 30px -18px rgba(0,0,0,.35);--gap:12px;--ar:1/1;--motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30'%3E%3Cg fill='none' stroke='%23f1c40f' stroke-opacity='.5'%3E%3Ccircle cx='30' cy='30' r='26'/%3E%3Ccircle cx='30' cy='30' r='18'/%3E%3Ccircle cx='30' cy='30' r='10'/%3E%3Ccircle cx='0' cy='30' r='26'/%3E%3Ccircle cx='60' cy='30' r='26'/%3E%3C/g%3E%3C/svg%3E");--motifsz:60px 30px;--motifop:0.12;--eybbg:rgba(255,255,255,.1);--eybink:#f1c40f;--factbg:#1e1516}*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--fb),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,.disp{font-family:var(--fd);font-weight:var(--fdw);letter-spacing:var(--fdls);line-height:1.08;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sec{padding:64px 0;position:relative}
+.sec.tint{background:var(--tint)}
+.sec.dark{background:var(--deep);color:var(--deepink)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(28px,7vw,46px)}
+.sec-h p{margin:8px 0 0;color:var(--muted);max-width:560px}
+.dark .sec-h p{color:var(--deepmuted)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.kicker::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:var(--rb);padding:15px 22px;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--pri);color:var(--onpri);box-shadow:0 10px 24px -10px var(--pri)}
+.btn.a{background:var(--acc);color:var(--onacc)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.w{background:#fff;color:#111}
+.btn.wa{background:#1fae54;color:#fff}
+.btn.sm{padding:10px 16px;font-size:14px}
+.btn.full{width:100%}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:var(--surf);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--ink)}
+.chip.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.hs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 20px 6px;margin:0 -20px;scroll-snap-type:x proximity}
+.hs::-webkit-scrollbar{display:none}
+.hs>*{scroll-snap-align:start;flex:none}
+.card-s{background:var(--surf);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--line2)}
+.muted{color:var(--muted)}
+.tiny{font-size:12px}
+.note-s{font-size:12px;color:var(--muted);font-style:italic}
+/* demo strip */
+.demo{background:#111;color:#eee;font-size:13px;line-height:1.4;padding:9px 20px;text-align:center}
+.demo b{color:#fff}.demo a{color:#ffd166;font-weight:700}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--hbg);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line2);color:var(--hink)}
+header.top .in{display:flex;align-items:center;gap:10px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;flex:1}
+.mono{width:40px;height:40px;border-radius:var(--rm);display:grid;place-items:center;background:var(--pri);color:var(--onpri);font:var(--fdw) 17px/1 var(--fd);flex:none;letter-spacing:0;overflow:hidden}
+.mono img{width:100%;height:100%;object-fit:cover}
+.logo .nm{font:var(--fdw) 20px/1.05 var(--fd);letter-spacing:var(--fdls);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo .st{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--hmuted);margin-top:3px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#1fae54;box-shadow:0 0 0 3px rgba(31,174,84,.2)}
+.dot.off{background:#d9534f;box-shadow:0 0 0 3px rgba(217,83,79,.2)}
+.lang{display:flex;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);overflow:hidden;flex:none}
+.lang button{border:0;background:transparent;padding:7px 10px;font-size:12px;font-weight:800;cursor:pointer;color:var(--hmuted)}
+.lang button.on{background:var(--pri);color:var(--onpri)}
+.cartb{position:relative;width:44px;height:44px;border-radius:50%;border:0;background:var(--pri);color:var(--onpri);display:grid;place-items:center;cursor:pointer;flex:none}
+.cartb svg{width:22px;height:22px}
+.cartb i{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;border-radius:10px;background:var(--acc);color:var(--onacc);font:800 11px/20px var(--fb);font-style:normal;text-align:center;padding:0 5px;border:2px solid var(--bg)}
+.bump{animation:bump .45s}
+@keyframes bump{30%{transform:scale(1.25)}60%{transform:scale(.9)}}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero h1{font-size:clamp(40px,11vw,84px)}
+.hero .sub{font-size:clamp(16px,4.3vw,19px);margin:16px 0 26px;max-width:560px;opacity:.9}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .eyb{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;padding:7px 12px;border-radius:999px;background:var(--eybbg);color:var(--eybink)}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.facts>span{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--factbg)}
+/* hero: full */
+.hero.full{min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff}
+.hero.full .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.30) 30%,rgba(0,0,0,.66) 55%,rgba(0,0,0,.86) 100%)}
+.hero.full .wrap{position:relative;z-index:2;padding-bottom:44px;padding-top:120px;width:100%}
+.hero.full{--eybbg:rgba(255,255,255,.16);--eybink:#fff;--factbg:rgba(255,255,255,.14)}
+/* hero: split */
+.hero.split{padding:28px 0 52px;background:var(--herobg)}
+.hero.split .g{display:grid;gap:28px;align-items:center}
+.hero.split .ph{position:relative;aspect-ratio:1/1.02;border-radius:var(--rh);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.hero.split .ph img{width:100%;height:100%;object-fit:cover}
+.hero.split .ph .tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:#111;border-radius:16px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:75%}
+.hero.split .ph .tag b{display:block;font-size:17px;font-family:var(--fd)}
+@media(min-width:860px){.hero.split .g{grid-template-columns:1.05fr 1fr}.hero.split{padding:56px 0 72px}}
+/* hero: collage */
+.hero.collage{padding:26px 0 50px;background:var(--herobg)}
+.hero.collage .mos{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:clamp(300px,82vw,520px);margin-bottom:26px}
+.hero.collage .mos div{border-radius:var(--rh);overflow:hidden;position:relative;background:var(--tint)}
+.hero.collage .mos div:first-child{grid-row:span 2}
+.hero.collage .mos img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero.collage .mos div:hover img{transform:scale(1.05)}
+.hero.collage .mos .pr{position:absolute;right:8px;bottom:8px;background:var(--surf);color:var(--ink);font-weight:800;font-size:13px;border-radius:999px;padding:5px 10px}
+@media(min-width:860px){.hero.collage .g{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}.hero.collage .mos{order:2;margin:0}}
+/* hero: stack (big type + product rail) */
+.hero.stack{padding:36px 0 36px;background:var(--herobg)}
+.hero.stack h1{font-size:clamp(46px,13.5vw,110px);line-height:.95}
+.hero.stack .rail{margin-top:30px}
+.hero.stack .rail .it{width:150px;border-radius:var(--r);overflow:hidden;background:var(--surf);box-shadow:var(--sh);text-decoration:none;color:var(--ink)}
+.hero.stack .rail .it img{aspect-ratio:1;object-fit:cover;width:100%}
+.hero.stack .rail .it span{display:block;padding:8px 10px 10px;font-size:13px;font-weight:600;line-height:1.3}
+.hero.stack .rail .it b{display:block;color:var(--pri);font-family:var(--fd)}
+/* category chips w/ images */
+.cats{padding:22px 0 6px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:8px;width:84px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:600;text-align:center;line-height:1.25}
+.cat img{width:72px;height:72px;border-radius:var(--rcat);object-fit:cover;box-shadow:0 6px 16px -8px rgba(0,0,0,.4);border:3px solid var(--surf)}
+/* catalog */
+.tools{display:flex;gap:10px;margin-bottom:12px}
+.search{flex:1;display:flex;align-items:center;gap:8px;background:var(--surf);border:1.5px solid var(--line);border-radius:var(--rb);padding:0 14px;min-width:0}
+.search input{border:0;background:transparent;outline:0;padding:13px 0;width:100%;font-size:15px}
+.sort{border:1.5px solid var(--line);background:var(--surf);border-radius:var(--rb);padding:0 12px;font-size:14px;font-weight:600;max-width:42%}
+.tabs{position:sticky;top:64px;z-index:20;background:var(--bg);padding:10px 20px;margin:0 -20px 14px;border-bottom:1px solid var(--line2)}
+.dark .tabs{background:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1060px){.grid{grid-template-columns:repeat(4,1fr)}}
+.cgh{grid-column:1/-1;font:var(--fdw) 24px/1.1 var(--fd);margin:22px 0 2px;letter-spacing:var(--fdls);scroll-margin-top:140px}
+.cgh small{font:600 13px var(--fb);color:var(--muted);margin-left:6px;letter-spacing:0}
+.pc{position:relative;display:flex;flex-direction:column;background:var(--surf);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line2);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.pc:active{transform:scale(.985)}
+.pc .im{position:relative;aspect-ratio:var(--ar);overflow:hidden;background:var(--imgbg)}
+.pc .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pc:hover .im img{transform:scale(1.05)}
+.pc .bd{padding:11px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pc .nm{font-size:14px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ds{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ft{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px}
+.pc .pr{font:var(--fdw) 18px/1 var(--fd);color:var(--pricec)}
+.pc .ad{width:38px;height:38px;border-radius:var(--radd);border:0;background:var(--pri);color:var(--onpri);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;flex:none}
+.pc .fav{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;cursor:pointer;font-size:16px;color:#c0392b;z-index:2}
+.pc .badge{position:absolute;top:8px;left:8px;background:var(--acc);color:var(--onacc);font-size:11px;font-weight:800;padding:4px 8px;border-radius:999px;z-index:2}
+.pc .qn{position:absolute;bottom:8px;left:8px;background:var(--pri);color:var(--onpri);font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;display:none}
+.pc.inc .qn{display:block}
+/* card variants */
+.cv-overlay .pc .im{aspect-ratio:3/4}
+.cv-overlay .pc .bd{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff;padding-top:40px}
+.cv-overlay .pc .ds{color:rgba(255,255,255,.75)}
+.cv-overlay .pc .pr{color:#fff}
+.cv-row .grid{grid-template-columns:1fr}
+@media(min-width:760px){.cv-row .grid{grid-template-columns:1fr 1fr}}
+.cv-row .pc{flex-direction:row;align-items:stretch}
+.cv-row .pc .im{width:118px;aspect-ratio:auto;flex:none}
+.cv-row .pc .ds{-webkit-line-clamp:2}
+.cv-flat .pc{box-shadow:none;border:1.5px solid var(--line)}
+.cv-flat .pc .im{background:#fff;margin:8px;border-radius:calc(var(--r) - 6px)}
+.cv-flat .pc .im img{object-fit:contain;padding:8px}
+.cv-tall .pc{box-shadow:none;border:0;background:transparent;border-radius:0}
+.cv-tall .pc .im{aspect-ratio:3/4;border-radius:var(--r)}
+.cv-tall .pc .bd{padding:10px 2px 0}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+/* sheet / drawer */
+.shade{position:fixed;inset:0;background:rgba(10,10,12,.5);z-index:80;opacity:0;pointer-events:none;transition:.25s}
+.shade.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--surf);color:var(--ink);border-radius:26px 26px 0 0;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 -20px 60px rgba(0,0,0,.25);overscroll-behavior:contain}
+.sheet.on{transform:none}
+@media(min-width:760px){.sheet{left:50%;width:560px;margin-left:-280px;bottom:20px;border-radius:26px;max-height:88vh}}
+.sheet .grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:10px auto 0}
+.sheet .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--tint);cursor:pointer;font-size:18px;z-index:3;color:var(--ink)}
+.sheet .pad{padding:16px 20px 24px}
+.qv .im{aspect-ratio:1.15;overflow:hidden;background:var(--imgbg)}
+.qv .im img{width:100%;height:100%;object-fit:cover}
+.qv h3{font-size:24px;margin:4px 0 6px}
+.qv .pr{font:var(--fdw) 26px var(--fd);color:var(--pricec)}
+.qrow{display:flex;align-items:center;gap:12px;margin-top:16px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.qty button{width:42px;height:44px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--ink)}
+.qty b{min-width:26px;text-align:center}
+.opt{margin-top:14px}
+.opt label{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
+.opt .chips{display:flex;flex-wrap:wrap;gap:8px}
+.fld{display:block;margin-top:12px}
+
+.fld input,.fld select,.fld textarea{width:100%;border:1.5px solid var(--line);background:var(--bg2);border-radius:14px;padding:12px 14px;font-size:16px;outline:0}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--pri)}
+.seg{display:flex;background:var(--tint);border-radius:999px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:999px;padding:10px;font-weight:700;cursor:pointer;color:var(--ink)}
+.seg button.on{background:var(--surf);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+/* cart */
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line2)}
+.ci img{width:62px;height:62px;border-radius:14px;object-fit:cover;flex:none;background:var(--imgbg)}
+.ci .t{flex:1;min-width:0;font-size:14px;line-height:1.3}
+.ci .t b{display:block;font-weight:600}
+.ci .t small{color:var(--muted);display:block;margin-top:2px}
+.ci .qty button{width:34px;height:36px}
+.prog{background:var(--tint);border-radius:14px;padding:12px 14px;font-size:13.5px;font-weight:600;margin:12px 0}
+.prog .bar{height:7px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:8px}
+.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));border-radius:4px;transition:width .5s}
+.tot{display:flex;justify-content:space-between;font-size:15px;padding:4px 0}
+.tot.big{font:var(--fdw) 22px var(--fd);padding-top:10px}
+.ups .it{width:120px;background:var(--bg2);border-radius:14px;overflow:hidden;font-size:12px}
+.ups .it img{aspect-ratio:1;object-fit:cover;width:100%}
+.ups .it div{padding:6px 8px 8px;line-height:1.25}
+.ups .it button{margin-top:6px;width:100%;border:0;border-radius:999px;background:var(--pri);color:var(--onpri);font-weight:800;padding:6px;cursor:pointer}
+.days{display:flex;gap:8px}
+.days button{border:1.5px solid var(--line);background:var(--bg2);border-radius:14px;padding:8px 10px;min-width:64px;cursor:pointer;line-height:1.2;color:var(--ink)}
+.days button b{display:block;font-size:15px}
+.days button small{font-size:11px;color:var(--muted)}
+.days button.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.days button.on small{color:var(--onpri);opacity:.8}
+/* floating cart bar */
+.cbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--pri);color:var(--onpri);border-radius:999px;padding:8px 8px 8px 20px;display:flex;align-items:center;gap:12px;box-shadow:0 16px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1);cursor:pointer;max-width:560px;margin:0 auto}
+.cbar.on{transform:none}
+.cbar .t{flex:1;font-weight:700;font-size:15px;line-height:1.2}
+.cbar .t small{display:block;font-weight:600;font-size:12px;opacity:.8}
+.cbar b{background:var(--onpri);color:var(--pri);border-radius:999px;padding:11px 16px;font-size:15px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:55;width:56px;height:56px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(31,174,84,.7);transition:bottom .35s}
+.fab svg{width:30px;height:30px;fill:#fff}
+body.hascart .fab{bottom:86px}
+.toast{position:fixed;left:50%;top:76px;transform:translate(-50%,-20px);background:#111;color:#fff;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:120;opacity:0;pointer-events:none;transition:.3s;max-width:90%;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* info */
+.info{display:grid;gap:14px}
+@media(min-width:860px){.info{grid-template-columns:1fr 1fr}}
+.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.hours div.today{font-weight:800;color:var(--pri)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--pri)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--muted)}
+footer.ft{padding:40px 0 120px;background:var(--deep);color:var(--deepink);font-size:14px}
+footer.ft .nm{font:var(--fdw) 28px var(--fd)}
+footer.ft a{color:var(--deepink)}
+/* recently viewed / shared wishlist */
+.recent .it{width:96px;text-decoration:none;color:var(--ink);font-size:12px;line-height:1.25;cursor:pointer}
+.recent .it img{width:96px;height:96px;border-radius:16px;object-fit:cover;margin-bottom:6px}
+.wishbar{background:var(--acc);color:var(--onacc);padding:12px 20px;font-weight:700;text-align:center;display:none}
+/* motif */
+.motif{position:absolute;inset:0;pointer-events:none;opacity:var(--motifop);background-image:var(--motif);background-size:var(--motifsz)}
+/* thanks */
+.thx{text-align:center}
+.thx .big{font-size:56px}
+/* owner */
+.owner{background:#0f0f12;color:#f3f0ea;padding:70px 0 120px;font-size:16px}
+.owner .lead{font-size:18px;color:#d8d3ca;max-width:720px}
+.owner h2{font-family:var(--fd);font-size:clamp(32px,8vw,52px);color:#fff}
+.owner h3{font-family:var(--fd);font-size:24px;color:#fff;margin:44px 0 14px}
+.owner .pill{display:inline-block;background:#ffd166;color:#111;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.steps{display:grid;gap:12px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{background:#1b1b21;border-radius:20px;padding:18px}
+.steps b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ffd166;color:#111;margin-bottom:10px}
+.steps h4{margin:0 0 6px;font-size:17px;color:#fff}
+.steps p{margin:0;color:#b9b3a8;font-size:14.5px}
+.og{display:grid;gap:24px;align-items:center;margin-top:20px}
+@media(min-width:860px){.og{grid-template-columns:330px 1fr}}
+.phone{width:300px;max-width:100%;margin:0 auto;background:#0b141a;border-radius:34px;padding:12px;border:3px solid #2c2c33;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone .hd{display:flex;align-items:center;gap:10px;background:#1f2c33;border-radius:22px 22px 0 0;padding:12px;color:#e9edef;font-size:14px}
+.phone .hd i{width:34px;height:34px;border-radius:50%;background:var(--pri);display:grid;place-items:center;color:var(--onpri);font-style:normal;font-weight:800}
+.phone .bd{background:#0b141a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='1.2' fill='%23ffffff10'/%3E%3C/svg%3E");padding:14px 10px 18px;border-radius:0 0 22px 22px;min-height:300px}
+.phone .msg{background:#005c4b;color:#e9edef;border-radius:12px 0 12px 12px;padding:9px 11px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;margin-left:24px}
+.phone .msg small{display:block;text-align:right;color:#9fc5bb;font-size:10.5px;margin-top:4px}
+.ben{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ben li{display:flex;gap:12px;align-items:flex-start;color:#d8d3ca}
+.ben li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#1fae54;color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;margin-top:1px}
+.ben b{color:#fff}
+.feats{display:flex;flex-wrap:wrap;gap:8px}
+.feats span{background:#1b1b21;border:1px solid #2c2c33;border-radius:999px;padding:8px 13px;font-size:14px;color:#e9e4da}
+.tiers{display:grid;gap:14px}
+@media(min-width:760px){.tiers{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.tiers{grid-template-columns:repeat(4,1fr)}}
+.tier{background:#1b1b21;border:1.5px solid #2c2c33;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:6px;position:relative}
+.tier.hl{border-color:#ffd166;background:linear-gradient(180deg,#24211a,#1b1b21)}
+.tier .rib{position:absolute;top:-12px;left:20px;background:#ffd166;color:#111;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+.tier .tn{font-family:var(--fd);font-size:24px;color:#fff}
+.tier .td{color:#b9b3a8;font-size:14px}
+.tier .tp{font-family:var(--fd);font-size:40px;color:#ffd166;margin:6px 0}
+.tier ul{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px;color:#d8d3ca}
+.tier li::before{content:"• ";color:#ffd166}
+.tier .btn{margin-top:auto}
+.qrbox{display:flex;gap:18px;align-items:center;background:#1b1b21;border-radius:20px;padding:18px;flex-wrap:wrap}
+.qrbox img{width:120px;height:120px;border-radius:12px;background:#fff;padding:6px}
+.g>*,.cb>*,.finder>*,.box>*,.cardd>*,.info>*,.og>*,.split2>*{min-width:0}
+.fld>span{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px}
+.fld span{display:inline}
+
+.mono.wide{width:auto;height:42px;aspect-ratio:auto;padding:0;background:none}.mono.wide img{width:auto;height:42px;max-width:150px;object-fit:contain;border-radius:var(--rm)}
+.logo.lgw .nm{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero.full h1 em{color:color-mix(in srgb,var(--acc) 50%,#fff)!important}
+.t-susi{--fs:inherit}
+/*mw*/.board>*,.rolls>*,.sc>*,.sr>*,.sres>*{min-width:0}
+.t-susi .hero h1 em{font-style:normal;color:var(--acc)}
+.t-susi .kicker::after{content:" ・寿司";opacity:.5}
+.sc{display:grid;gap:18px}
+@media(min-width:900px){.sc{grid-template-columns:.9fr 1.3fr;align-items:start}}
+.scp{border:1px solid var(--line);border-radius:var(--rh);padding:20px;background:var(--surf)}
+.scp h4{margin:16px 0 10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}.scp h4:first-child{margin-top:0}
+.ppl2{display:flex;align-items:center;gap:14px}
+.ppl2 b{font:var(--fdw) 44px/1 var(--fd);min-width:56px;text-align:center}
+.ppl2 button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);font-size:22px;cursor:pointer}
+.faces{font-size:20px;letter-spacing:2px;margin-top:8px;min-height:26px;word-break:break-all}
+.need{margin-top:14px;font-size:14px;color:var(--muted)}.need b{color:var(--ink);font-size:18px}
+.sres{display:grid;gap:12px}
+.sr{display:grid;grid-template-columns:110px 1fr;gap:12px;border:1px solid var(--line);border-radius:var(--rh);padding:10px;background:var(--surf);animation:sl .5s both}
+.sr:nth-child(2){animation-delay:.08s}.sr:nth-child(3){animation-delay:.16s}
+@keyframes sl{from{opacity:0;transform:translateY(14px)}}
+.sr img{width:110px;height:110px;border-radius:calc(var(--r) - 4px);object-fit:cover;cursor:pointer}
+.sr small{color:var(--acc);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:10.5px}
+.sr b{display:block;font-size:15px;margin:3px 0}
+.pcs{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0}
+.pcs i{display:block;height:100%;background:var(--acc);border-radius:9px}
+.sr .meta{font-size:12.5px;color:var(--muted)}
+.board{display:grid;gap:18px}
+@media(min-width:900px){.board{grid-template-columns:1.1fr 1fr;align-items:start}}
+.geta{background:linear-gradient(180deg,#c89a62,#a97a45);border-radius:18px;padding:16px;box-shadow:0 14px 0 -6px #7a5530,0 30px 40px -20px rgba(0,0,0,.6);min-height:200px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;position:relative}
+.geta::before{content:"";position:absolute;inset:0;border-radius:18px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 22px)}
+.geta i{width:38px;height:38px;border-radius:50%;background-size:cover;background-position:center;border:3px solid #111;box-shadow:0 3px 6px rgba(0,0,0,.35);animation:pl .35s cubic-bezier(.3,1.6,.6,1) both;position:relative}
+@keyframes pl{from{transform:scale(0)}}
+.geta .em{color:rgba(255,255,255,.75);font-weight:700;position:relative;align-self:center;margin:auto}
+.prog2{margin-top:12px}.prog2 .bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden}.prog2 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));transition:width .3s}
+.rolls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-height:380px;overflow:auto}
+.rolls button{border:1px solid var(--line);background:var(--surf);border-radius:14px;padding:5px;cursor:pointer;color:var(--ink);font-size:11px;text-align:left;position:relative}
+.rolls button img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;margin-bottom:3px}
+.rolls button em{position:absolute;top:8px;right:8px;background:var(--acc);color:var(--onacc);border-radius:9px;font-style:normal;font-weight:800;padding:1px 7px;font-size:11px;display:none}
+.rolls button.on em{display:block}
+.logo .nm em{font-style:normal;color:var(--acc)}</style></head>
+<body class="t-susi dk"><div class="demo"><span data-ru="Уважаемое руководство &lt;b&gt;Jiro Sushi Baku&lt;/b&gt;, это &lt;b&gt;демо-сайт&lt;/b&gt;, подготовленный для вас.">Hörmətli <b>Jiro Sushi Baku</b> rəhbərliyi, bu sizin üçün hazırladığımız <b>nümunə saytdır</b>.</span> <a href="#sahib"><span data-ru="Подробнее ↓">Ətraflı ↓</span></a></div>
+<div class="wishbar" id="wishbar"></div>
+<header class="top"><div class="wrap in"><a class="logo" href="#"><span class="mono">JS</span><span style="min-width:0"><span class="nm">Jiro <em>Sushi Baku</em></span><span class="st" id="stat"></span></span></a>
+<div class="lang"><button data-l="az" class="on">AZ</button><button data-l="ru">RU</button></div><button class="cartb" id="cartbtn" aria-label="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><i id="ccount" style="display:none">0</i></button></div></header>
+<section class="hero split"><div class="motif"></div><div class="wrap g"><div class="ph rv"><img src="img/cover.jpg" alt=""><div class="tag"><span data-ru="Наш выбор">Seçimimiz</span><b>Assorti Set (52 əd.)</b>51 ₼</div></div><div><div class="eyb"><span lang="en">Jiro Sushi Baku</span> · <span data-ru="Баку">Bakı</span></div><h1><span data-ru="&lt;em&gt;Япония&lt;/em&gt; в каждом кусочке">Hər tikədə <em>Yaponiya</em></span></h1><p class="sub"><span data-ru="Укажите число гостей — калькулятор найдёт выгодный сет.">Nəfər sayını seçin, kalkulyator ən sərfəli seti tapsın. Ya da öz setinizi taxta lövhədə yığın.</span></p><div class="cta"><a class="btn a" href="#set-kalkulyator"><span data-ru="Посчитать">Hesabla</span></a><a class="btn o" href="#katalog"><span data-ru="Меню">Menyu</span></a></div><div class="facts"><span>🕘 11:00–23:00</span><span><span data-ru="🍣 Свежее каждый день">🍣 Hər gün təzə</span></span><span>✨ 80+ <span data-ru="позиций">çeşid</span></span></div></div></div></section><div id="againw" style="display:none" class="wrap"><div class="card-s" style="padding:14px 16px;margin:18px 0 0;display:flex;align-items:center;gap:12px"><span style="font-size:26px">↻</span><div style="flex:1;font-weight:700"><span data-ru="Повторите прошлый заказ">Əvvəlki sifarişinizi təkrarlayın</span></div><button class="btn p sm" id="again"><span data-ru="Повторить">Təkrarla</span></button></div></div>
+<section class="cats"><div class="wrap"><div class="hs"><a class="cat" href="#cg0" data-cat="0"><img loading="lazy" src="img/29c976c2b7dd81f3519c86e8.jpg" alt="">Suşi setlər</a><a class="cat" href="#cg1" data-cat="1"><img loading="lazy" src="img/a1d29e5cd8caa15fadb61ba5.jpg" alt="">Xüsusi təkliflər</a><a class="cat" href="#cg2" data-cat="2"><img loading="lazy" src="img/1f0ddb48a9f9b24e132575cf.jpg" alt="">Salatlar</a><a class="cat" href="#cg3" data-cat="3"><img loading="lazy" src="img/f9e9ea5648e3645372c0153a.jpg" alt="">Əriştə və düyü</a><a class="cat" href="#cg4" data-cat="4"><img loading="lazy" src="img/9539280bedf076df692b23be.jpg" alt="">Maki</a><a class="cat" href="#cg5" data-cat="5"><img loading="lazy" src="img/898448670c4ff66a2683b50a.jpg" alt="">Nigiri və gunkan</a><a class="cat" href="#cg6" data-cat="6"><img loading="lazy" src="img/3ceb7eb5525ca7936d0fea80.jpg" alt="">Bişmiş rollar</a><a class="cat" href="#cg7" data-cat="7"><img loading="lazy" src="img/bd0a2dcc043b789c583fd28a.jpg" alt="">İsti rollar</a><a class="cat" href="#cg8" data-cat="8"><img loading="lazy" src="img/d60cd60b8e32d1955879bc9d.jpg" alt="">Suşi rollar</a><a class="cat" href="#cg9" data-cat="9"><img loading="lazy" src="img/c9cc27d4ab858e55b9a2e786.jpg" alt="">İçkilər</a><a class="cat" href="#cg10" data-cat="10"><img loading="lazy" src="img/1b09e5681ff709155436723f.jpg" alt="">Souslar</a></div></div></section>
+<section class="sec" id="set-kalkulyator"><div class="motif"></div><div class="wrap">
+<div class="sec-h rv "><div><span class="kicker"><span data-ru="Калькулятор сетов">Set kalkulyatoru</span></span><h2><span data-ru="Сколько вас? Посчитаем, сколько нужно">Neçə nəfərsiniz? Lazım olanı hesablayaq</span></h2><p><span data-ru="Укажите число людей и аппетит — покажем, сколько штук нужно и самый выгодный вариант.">Nəfər sayını və iştahı seçin: neçə ədəd lazım olduğunu və ən sərfəli set kombinasiyasını göstərəcəyik.</span></p></div></div>
+<div class="sc"><div class="scp rv"><h4><span data-ru="Количество людей">Nəfər sayı</span></h4><div class="ppl2"><button data-pn="-1">−</button><b id="pv"></b><button data-pn="1">+</button></div><div class="faces" id="faces"></div>
+<h4><span data-ru="Аппетит">İştah</span></h4><div id="apt" style="display:flex;gap:8px;flex-wrap:wrap"><button class="chip" data-a="0">🥢 <span data-ru="Лёгкий">Yüngül</span></button><button class="chip on" data-a="1">🍣 <span data-ru="Обычный">Normal</span></button><button class="chip" data-a="2">🔥 <span data-ru="Очень голодны">Çox acıq</span></button></div>
+<p class="need" id="need"></p></div><div class="sres" id="sres"></div></div></div></section><section class="sec tint" id="oz"><div class="wrap"><div class="sec-h rv "><div><span class="kicker"><span data-ru="Собери свой сет">Öz setini yığ</span></span><h2><span data-ru="Заполните доску по своему вкусу">Taxta lövhəni öz zövqünüzə doldurun</span></h2><p><span data-ru="Нажимайте на роллы — они появятся на доске.">Rollara toxunun, lövhədə görünsün. Hədəf ədəd sayına nə qədər qaldığını və qiyməti dərhal görürsünüz.</span></p></div></div>
+<div class="board"><div class="rv"><div class="geta" id="geta"></div><div class="prog2"><div class="bar"><i id="gbar"></i></div><p id="gtxt" style="margin:8px 0 0"></p></div>
+<div style="display:flex;gap:8px;margin-top:10px"><button class="btn o sm" id="gclr">↺ <span data-ru="Очистить">Təmizlə</span></button><button class="btn p" id="gadd" style="flex:1">🍣 <span data-ru="В корзину">Setimi səbətə at</span></button></div></div>
+<div class="rolls rv" id="rolls"></div></div></div></section><section class="sec cv-flat" id="katalog"><div class="wrap">
+<div class="sec-h rv"><div><span class="kicker"><span data-ru="Меню">Menyu</span></span><h2><span data-ru="Всё меню">Bütün menyu</span></h2><p><span data-ru="Нажмите на ролл и выберите соус.">Rola toxunun, ekstra sous seçin, səbətə atın.</span></p></div><button class="btn o sm" id="wishshare" style="display:none">♥ <span data-ru="Поделиться избранным">İstək siyahısını paylaş</span></button></div>
+<div class="tools"><label class="search">🔍<input id="q" placeholder="Axtar: filadelfiya, set, tempura..." data-ruph="Поиск: филадельфия, сет..."></label><select class="sort" id="sort"><option value="rec" data-ru="Рекомендуем">Tövsiyə</option><option value="lo" data-ru="↑ Дешевле">↑ Ucuzdan</option><option value="hi" data-ru="↓ Дороже">↓ Bahadan</option></select></div>
+<div class="tabs"><div class="hs" id="tabs"><button class="chip on" data-k="all"><span data-ru="Все">Hamısı</span></button><button class="chip" data-k="fav">♥ <span data-ru="Избранное">Seçilmişlər</span></button><button class="chip" data-k="0">Suşi setlər</button><button class="chip" data-k="1">Xüsusi təkliflər</button><button class="chip" data-k="2">Salatlar</button><button class="chip" data-k="3">Əriştə və düyü</button><button class="chip" data-k="4">Maki</button><button class="chip" data-k="5">Nigiri və gunkan</button><button class="chip" data-k="6">Bişmiş rollar</button><button class="chip" data-k="7">İsti rollar</button><button class="chip" data-k="8">Suşi rollar</button><button class="chip" data-k="9">İçkilər</button><button class="chip" data-k="10">Souslar</button></div></div>
+<div class="grid" id="grid"></div></div></section><section class="sec" id="seenw" style="display:none;padding-top:0"><div class="wrap"><h3 style="font-size:22px;margin-bottom:12px"><span data-ru="Вы недавно смотрели">Son baxdıqlarınız</span></h3><div class="hs recent" id="seen"></div></div></section><section class="sec tint" id="elaqe"><div class="wrap"><div class="sec-h rv"><div><span class="kicker"><span data-ru="Как нас найти">Bizi tapın</span></span><h2><span data-ru="Адрес и часы работы">Ünvan və iş saatları</span></h2></div></div>
+<div class="info"><div class="card-s rv" style="padding:22px"><h3 style="font-size:22px">📍 Bakı</h3><p class="muted" style="margin:6px 0 16px"><span data-ru="Можно забрать самому.">Gəlib götürmək də olar.</span></p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn p sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Jiro%20Sushi%20Baku%20%20Bak%C4%B1">Google Maps</a><a class="btn o sm" target="_blank" rel="noopener" href="https://waze.com/ul?q=Bak%C4%B1%20Bak%C4%B1">Waze</a><a class="btn o sm" href="tel:+994559509005">📞 <span data-ru="Позвонить">Zəng et</span></a></div>
+<div class="hours" style="margin-top:18px"><div data-day="monday"><span data-ru="Понедельник">Bazar ertəsi</span><b>11:00–23:00</b></div><div data-day="tuesday"><span data-ru="Вторник">Çərşənbə axşamı</span><b>11:00–23:00</b></div><div data-day="wednesday"><span data-ru="Среда">Çərşənbə</span><b>11:00–23:00</b></div><div data-day="thursday"><span data-ru="Четверг">Cümə axşamı</span><b>11:00–23:00</b></div><div data-day="friday"><span data-ru="Пятница">Cümə</span><b>11:00–23:00</b></div><div data-day="saturday"><span data-ru="Суббота">Şənbə</span><b>11:00–23:00</b></div><div data-day="sunday"><span data-ru="Воскресенье">Bazar</span><b>11:00–23:00</b></div></div></div>
+<div class="card-s faq rv" style="padding:8px 22px 18px"><h3 style="font-size:22px;margin-top:14px"><span data-ru="Частые вопросы">Tez-tez verilən suallar</span></h3><details><summary><span data-ru="Сколько штук на человека?">Neçə nəfərə neçə ədəd lazımdır?</span></summary><p><span data-ru="В среднем 8–10. Калькулятор посчитает.">Orta hesabla nəfərə 8–10 ədəd. Set kalkulyatoru dəqiq hesablayır.</span></p></details><details><summary><span data-ru="Даёте палочки и соус?">Çubuq və sous verirsiniz?</span></summary><p><span data-ru="Да, укажите количество в корзине.">Bəli, səbətdə çubuq sayını yazın, ekstra sous seçmək olar.</span></p></details><details><summary><span data-ru="Как быстро доставка?">Nə qədər vaxta çatır?</span></summary><p><span data-ru="В среднем 45–60 минут.">Orta hesabla 45–60 dəqiqə. Tədbir üçün vaxtı əvvəlcədən seçin.</span></p></details><details><summary><span data-ru="Самовывоз есть?">Gəlib götürmək olar?</span></summary><p><span data-ru="Да.">Bəli, səbətdə “Gəlib götürəcəm” seçin.</span></p></details></div></div></div></section><footer class="ft"><div class="wrap"><div class="nm">Jiro Sushi Baku</div><p style="opacity:.75;max-width:520px"><span data-ru="Свежие суши и роллы.">Təzə suşi və rollar.</span></p>
+<p>📍 Bakı · 🕘 11:00–23:00<br>📞 <a href="tel:+994559509005">+994 55 950 90 05</a></p><p class="tiny" style="opacity:.5">© 2026 Jiro Sushi Baku</p></div></footer><section class="owner" id="sahib"><div class="wrap">
+<span class="pill">Jiro Sushi Baku rəhbərliyi üçün izah</span>
+<h2>Bu sayt nədir?</h2>
+<p class="lead">Bu, <b style="color:#fff">Jiro Sushi Baku üçün xüsusi hazırladığımız nümunə saytdır.</b> Kataloqda sizin real məhsullarınız, şəkilləriniz və qiymətləriniz var. Dizayn və rənglər də sizin üslubunuza uyğun seçilib. Sayt hələ heç yerdə yayımlanmayıb, onu yalnız siz görürsünüz.</p>
+<p class="lead">Bəyənsəniz, sayt <b style="color:#fff">öz domeninizdə (məsələn, jirosushibaku.az)</b> açılacaq. Müştəriləriniz Instagram-dakı linkdən, vitrindəki QR koddan və ya Google-dan girib birbaşa sizdən sifariş verəcək.</p>
+<h3>Necə işləyir?</h3>
+<div class="steps"><div><b>1</b><h4>Müştəri saytı açır</h4><p>Instagram-dakı linkdən, QR koddan və ya Google-da “Jiro Sushi Baku” yazaraq.</p></div>
+<div><b>2</b><h4>Setini seçir</h4><p>Nəfər sayını göstərir, kalkulyator ən sərfəli seti tapır. İstəsə öz setini lövhədə yığır.</p></div>
+<div><b>3</b><h4>Sifariş sizə gəlir</h4><p>“Sifariş et” düyməsini basır, sifariş WhatsApp-ınıza hazır mesaj kimi düşür. Siz sadəcə təsdiqləyirsiniz.</p></div></div>
+<div class="og"><div class="phone"><div class="hd"><i>JS</i><div>Yeni müştəri<br><small style="color:#8696a0">WhatsApp</small></div></div><div class="bd"><div class="msg">🛍 Yeni sifariş #A7K2
+Jiro Sushi Baku saytından
+━━━━━━━━━━
+1) Miks Set (42 əd.) × 1 — 49 ₼
+━━━━━━━━━━
+Cəmi: 49 ₼
+
+   ↳ 4 nəfərlik
+🥢 Çubuq: 4 dəst
+
+🚚 Çatdırılma (Yasamal)
+📅 Bu gün, 19:00–20:00<small>21:14 ✓✓</small></div></div></div>
+<div><h3 style="margin-top:0">Sifariş WhatsApp-ınıza belə gələcək</h3><p class="lead" style="font-size:16px">Solda real nümunədir: müştərinin seçdiyi hər şey bir mesajda, nömrəsi ilə gəlir. Telefonda uzun-uzun soruşmağa, səhv başa düşməyə ehtiyac qalmır.</p>
+<h3 style="font-size:20px">Sizin üçün faydası</h3><ul class="ben"><li><span><b>Komissiya yoxdur:</b> saytdan gələn sifarişə heç kim faiz kəsmir, bütün məbləğ sizə qalır.</span></li><li><span><b>Müştəri sizin olur:</b> nömrəsi sizdə qalır, bayramlarda və yeniliklərdə özünüz yaza bilərsiniz.</span></li><li><span><b>Google-da tapılırsınız:</b> “Bakıda suşi çatdırılması” axtaranlar sizin saytınıza düşə bilər.</span></li><li><span><b>Gecə də sifariş qəbul olunur:</b> siz bağlı olanda belə müştəri sifarişini yazıb göndərir, səhər cavab verirsiniz.</span></li><li><span><b>Instagram üçün ideal:</b> profildəki tək link bütün kataloqu, qiymətləri və sifarişi bir yerdə göstərir.</span></li></ul></div></div>
+<h3>Bu saytda müştəri üçün nələr var?</h3><div class="feats"><span>🧮 Set kalkulyatoru: nəfər + iştah → ən sərfəli set</span><span>🍣 Öz setini yığ (taxta lövhədə canlı)</span><span>📊 Ədəd sayı və qiymət göstəricisi</span><span>🥢 Çubuq sayı, ekstra sous</span><span>⚡ “Ən tez” çatdırılma</span><span>🛒 Səbət və WhatsApp sifarişi</span><span>🚚 Rayona görə çatdırılma qiyməti</span><span>🕑 Gün və saat seçimi</span><span>🎁 Hədiyyə kimi göndərmək</span><span>♥ Seçilmişlər və istək siyahısı</span><span>↻ Sifarişi bir kliklə təkrarlamaq</span><span>🔍 Axtarış və qiymətə görə sıralama</span><span>🕘 “Açıqdır / Bağlıdır” statusu</span><span>📍 Google Maps və Waze</span><span>🌐 Azərbaycan və rus dili</span></div>
+<h3>Hədiyyə: vitrin və qablaşdırma üçün QR kod</h3><div class="qrbox"><img src="qr.png" alt="QR"><div style="flex:1;min-width:200px"><p style="margin:0 0 12px;color:#d8d3ca">Çap edib vitrinə, kassaya və ya qablaşdırmaya yapışdırırsınız. Müştəri telefonla skan edir, saytınız açılır.</p><a class="btn w sm" href="qr.png" download="jiro-sushi-baku-qr.png">QR kodu yüklə</a></div></div>
+<h3>Bu sayt sizin olsun: tariflər</h3>
+<p class="lead" style="font-size:16px">Bütün tariflərdə: <b style="color:#fff">1 il domen və hostinq</b>, telefona uyğun dizayn, kataloq və qiymətlər sizinlə birlikdə yoxlanılır. Sayt <b style="color:#fff">2 həftədən başlayan müddətdə</b> tam hazır təhvil verilir. Dizayn və funksiyalar istəyinizə uyğun dəyişdirilə bilər.</p>
+<div class="tiers"><div class="tier "><b class="tn">Başlanğıc</b><span class="td">Sadə vizit kartı sayt</span><span class="tp">150 ₼</span><ul><li>1 səhifəlik sayt</li><li>Kataloq və şəkillər (30 məhsula qədər)</li><li>WhatsApp və zəng düyməsi</li><li>Ünvan xəritədə, iş saatları</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Jiro%20Sushi%20Baku%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Ba%C5%9Flan%C4%9F%C4%B1c%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier "><b class="tn">Standart</b><span class="td">Onlayn sifariş qəbul edən sayt</span><span class="tp">300 ₼</span><ul><li>Başlanğıcdakı hər şey</li><li>Tam kataloq: kateqoriyalar, axtarış</li><li>Səbət, sifariş WhatsApp-a gəlir</li><li>“Açıqdır / Bağlıdır” statusu</li><li>Google üçün SEO, QR kod</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Jiro%20Sushi%20Baku%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Standart%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier hl"><span class=rib>Bu demo bu tarifdir</span><b class="tn">Premium</b><span class="td">Bu demodakı sayt</span><span class="tp">600 ₼</span><ul><li>Standartdakı hər şey</li><li>Set kalkulyatoru (nəfər sayına görə)</li><li>Öz setini yığ</li><li>Çubuq və sous seçimi</li><li>2 dil: Azərbaycan və rus</li><li>Rayona görə çatdırılma, saat seçimi</li><li>Seçilmişlər, istək siyahısı, sifarişi təkrarlama</li></ul><a class="btn a full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Jiro%20Sushi%20Baku%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Premium%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier "><b class="tn">Biznes</b><span class="td">Tam idarə olunan sayt</span><span class="tp">900 ₼</span><ul><li>Premiumdakı hər şey</li><li>Kataloq və qiymətləri özünüz dəyişirsiniz (idarə paneli)</li><li>Google Xəritələrdə biznes profili</li><li>3 ay texniki dəstək və dəyişikliklər</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Jiro%20Sushi%20Baku%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Biznes%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div></div>
+<p style="color:#b9b3a8;margin-top:18px">Düymələr WhatsApp-ı açır. Hansı tarifin sizə uyğun olduğunu bilmirsinizsə, yazın, birlikdə seçək.</p>
+</div></section>
+<div class="shade" id="shade"></div><div class="sheet qv" id="qv"><button class="x">✕</button><div id="qvb"></div></div><div class="sheet" id="cart"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:28px"><span data-ru="Корзина">Səbət</span></h3>
+<div id="clist"></div><div id="cform">
+<div class="prog" id="prog"></div>
+<div id="upsw"><b style="font-size:14px"><span data-ru="Добавьте ещё">Bunu da əlavə edin</span></b><div class="hs ups" id="ups" style="margin-top:8px"></div></div>
+<div class="seg" id="modeseg" style="margin-top:16px"><button data-m="del">🚚 <span data-ru="Доставка">Çatdırılma</span></button><button data-m="pick">🏬 <span data-ru="Самовывоз">Gəlib götürürəm</span></button></div>
+<div id="addrw"><label class="fld"><span><span data-ru="Район">Rayon</span> <small class="muted">(<span data-ru="цены — пример">qiymətlər nümunədir</span>)</small></span><select id="odist"></select></label>
+<label class="fld"><span><span data-ru="Адрес">Ünvan</span></span><input id="oaddr" placeholder="Küçə, ev, mənzil" data-ruph="Улица, дом, квартира"></label></div>
+<div class="fld"><span><span data-ru="День">Gün</span></span><div class="hs days" id="days"></div></div>
+<label class="fld"><span><span data-ru="Время">Saat</span></span><select id="slot"></select></label>
+<label class="fld"><span><span data-ru="Ваше имя">Adınız</span></span><input id="oname" placeholder="Məs: Rəşad" data-ruph="Напр.: Рашад"></label>
+<label class="fld" style="margin-top:12px"><span>🥢 <span data-ru="Сколько палочек?">Neçə dəst çubuq?</span></span><input id="chops" type="number" min="0" max="30" value="2" inputmode="numeric"></label>
+<label style="display:flex;gap:10px;align-items:center;margin-top:14px;font-weight:700"><input type="checkbox" id="gift" style="width:20px;height:20px"> 🎁 <span data-ru="Отправить как подарок">Hədiyyə kimi göndərilsin</span></label>
+<div id="giftw" style="display:none"><label class="fld"><span><span data-ru="Кому (имя)">Kimə (ad)</span></span><input id="gto" placeholder="Məs: Leyla" data-ruph="Напр.: Лейла"></label><label class="fld"><span><span data-ru="Номер получателя">Alanın nömrəsi</span></span><input id="gph" type="tel" placeholder="+994"></label>
+<label class="fld"><span><span data-ru="Текст открытки">Açıqcaya yazı</span></span><textarea id="gmsg" rows="2" placeholder="Məs: Ad günün mübarək!" data-ruph="Напр.: С днём рождения!"></textarea></label>
+<label style="display:flex;gap:10px;align-items:center;margin-top:10px"><input type="checkbox" id="ganon" style="width:18px;height:18px"> <span data-ru="Не называть отправителя (сюрприз)">Adımı demədən çatdırın (sürpriz)</span></label></div>
+<label class="fld"><span><span data-ru="Комментарий">Qeyd</span></span><textarea id="onote" rows="2" placeholder="Məs: acı sous olmasın" data-ruph="Напр.: без острого"></textarea></label>
+<div style="margin-top:16px"><div class="tot"><span><span data-ru="Товары">Məhsullar</span></span><b id="subv"></b></div><div class="tot" id="feerow"><span><span data-ru="Доставка">Çatdırılma</span></span><b id="feev"></b></div><div class="tot big"><span><span data-ru="Итого">Cəmi</span></span><span id="totv"></span></div></div>
+<button class="btn wa full" id="checkout" style="margin-top:14px;padding:17px"><svg width=22 height=22 fill=#fff viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg> <span data-ru="Заказать в WhatsApp">WhatsApp ilə sifariş et</span></button>
+<p class="tiny muted" style="text-align:center;margin:10px 0 0"><span data-ru="Заказ откроется готовым сообщением в WhatsApp">Sifariş hazır mesaj kimi WhatsApp-da açılır, sadəcə göndərin</span></p></div></div></div><div class="sheet" id="thx"><div class="grab"></div><button class="x">✕</button><div class="pad thx"><div class="big">🎉</div><h3 style="font-size:28px"><span data-ru="Спасибо!">Təşəkkür edirik!</span></h3><p><span data-ru="Ваш заказ">Sifarişiniz</span> <b id="thxno"></b> <span data-ru="готов в WhatsApp. Отправьте, мы скоро ответим.">WhatsApp-da hazırdır. Göndərin, tezliklə cavab verəcəyik.</span></p><button class="btn p full" onclick="closeSheets()"><span data-ru="Закрыть">Bağla</span></button></div></div>
+<div class="cbar" id="cbar"><div class="t" id="cbt"></div><b id="cbs"></b></div>
+<a class="fab" href="https://wa.me/994559509005" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a><div class="toast" id="toast"></div>
+<script>const C={"slug": "jiro-sushi-baku", "name": "Jiro Sushi Baku", "phone": "994559509005", "type": "susi", "addr": "Bakı", "sched": [{"day": "monday", "t": "11:00–23:00"}, {"day": "tuesday", "t": "11:00–23:00"}, {"day": "wednesday", "t": "11:00–23:00"}, {"day": "thursday", "t": "11:00–23:00"}, {"day": "friday", "t": "11:00–23:00"}, {"day": "saturday", "t": "11:00–23:00"}, {"day": "sunday", "t": "11:00–23:00"}], "cats": [{"name": "Suşi setlər", "items": [{"id": "29c976c2b7dd81f3519c86e8", "n": "Miks Set (42 əd.)", "p": 49.0, "d": "Filadelfiya Roll (8 əd.), Kaliforniya Roll (8 əd.), \"Black Dragon\" Roll (8 əd.), Alyaska Roll (8 əd.), İsti Kani Roll (10 əd.)", "i": "img/29c976c2b7dd81f3519c86e8.jpg"}, {"id": "d6290c743fc68afda8ebc50e", "n": "Klassik Set (26 əd.)", "p": 28.0, "d": "Filadelfiya Roll (8 əd.), Kaliforniya Roll (8 əd.), İsti Kani Roll (10 əd.)", "i": "img/d6290c743fc68afda8ebc50e.jpg"}, {"id": "c4ca25dfbb46653c59d2f4e0", "n": "\"Best Seller\" Set (32 əd.)", "p": 43.0, "d": "Filadelfiya Roll (16 əd.), Kaliforniya Roll (16 əd.)", "i": "img/c4ca25dfbb46653c59d2f4e0.jpg"}, {"id": "6fa8551195218c54c5e27c53", "n": "Assorti Set (52 əd.)", "p": 51.0, "d": "Filadelfiya Roll (8 əd.), Kaliforniya Roll (8 əd.), Bişmiş Sake Maki (8 əd.), Alyaska Roll (8 əd.), İsti Kani Roll (10 əd), isti Qızılbalıq Roll (10 əd.)", "i": "img/6fa8551195218c54c5e27c53.jpg"}, {"id": "28b768493efcc20acf7f329c", "n": "Ekonom Set (60 əd.)", "p": 46.0, "d": "Bonito Roll (8 əd.), Bişmiş Kaliforniya Roll (8 əd.), Çuka Roll (8 əd.), Kappa Maki (8 əd.), Bişmiş Sezar Roll (8 əd.), İsti Kani Roll (10 əd.), İsti Roll Toyuq", "i": "img/28b768493efcc20acf7f329c.jpg"}, {"id": "32e7a0e103570ad7c282f6cf", "n": "Sake Set (34 əd.)", "p": 45.0, "d": "Filadelfiya Roll (8 əd.), Sake Kaliforniya Roll (8 əd.), Bişmiş Sake Maki (8 əd.), İsti Qızılbalıq Roll (10 əd.)", "i": "img/32e7a0e103570ad7c282f6cf.jpg"}, {"id": "7478027711035336146c9e68", "n": "Ebi Set (34 əd.)", "p": 47.0, "d": "Ebi Roll (8 əd.), Ebi Kaliforniya Roll (8 əd.), Xırtıldayan Ebi Roll (8 əd.), İsti Ebi Roll (10 əd.)", "i": "img/7478027711035336146c9e68.jpg"}, {"id": "96d72c8ffbb2a6fd9b186da2", "n": "Fuciyama Set (34 əd.)", "p": 40.0, "d": "Bişmiş \"Crazy\" Qızılbalıq Roll (8 əd.), Sezar Roll (8 əd.), Çuka Roll (8 əd.), Bişmiş İsti Kani Roll (10 əd.)", "i": "img/96d72c8ffbb2a6fd9b186da2.jpg"}, {"id": "c0b39c81cebf6c5c79076389", "n": "Geyşa Set (44 əd.)", "p": 41.0, "d": "Pendirli Roll (8 əd.), Kaliforniya Roll (8 əd.), Ebi Roll (8 əd.), İsti Kani Roll (10 əd.), İsti Qızılbalıq Roll (10 əd.)", "i": "img/c0b39c81cebf6c5c79076389.jpg"}, {"id": "1dd207d1762b8de7ca2a2f98", "n": "Vegetarian Set (42 əd.)", "p": 36.0, "d": "Vegan Freş Roll (8 əd.), Vegan Roll (8 əd.), Vegetarian Maki (8 əd.), Vegetarian Çuka Roll (8 əd.), İsti Vegetarian Roll (10 əd.)", "i": "img/1dd207d1762b8de7ca2a2f98.jpg"}, {"id": "ec787b47aed063d92bc2f5fa", "n": "Sakura Set (42 əd.)", "p": 44.0, "d": "Filadelfiya Roll (8 əd.), Kaliforniya Roll (8 əd.), Freş Roll (8 əd.), Bişmiş Sake Maki (8 əd.), İsti Kani Roll (10 əd.)", "i": "img/ec787b47aed063d92bc2f5fa.jpg"}, {"id": "54adee200d66913a10843135", "n": "Samuray Set Burger ilə (42 əd.)", "p": 47.0, "d": "Filadelfiya Roll (8 əd.), Kaliforniya Roll (8 əd.), Ebi Roll (8 əd.), Kappa Maki (8 əd.), İsti Kani Roll (10 əd.), Burger (1 əd.)", "i": "img/54adee200d66913a10843135.jpg"}]}, {"name": "Xüsusi təkliflər", "items": [{"id": "a1d29e5cd8caa15fadb61ba5", "n": "Kombo #1", "p": 32.0, "d": "Filadelfiya Roll (4 əd.), Kaliforniya Roll (4 əd.), İsti Kani Roll (10 əd.), Toyuqlu Noodles və ya Toyuqlu Düyü (1 porsiya), İçki Seçim ilə (1 əd.)", "i": "img/a1d29e5cd8caa15fadb61ba5.jpg"}, {"id": "3ff2a83d7cbd2df2443622a2", "n": "Kombo #2", "p": 42.0, "d": "Ebi Roll (8 əd.), Bişmiş Alyaska Roll (8 əd.), İsti Kani Roll (10 əd.), Toyuqlu Noodles və ya Toyuqlu Düyü (2 porsiya.), Coca Cola® 500 ml (2 əd.)", "i": "img/3ff2a83d7cbd2df2443622a2.jpg"}]}, {"name": "Salatlar", "items": [{"id": "1f0ddb48a9f9b24e132575cf", "n": "Çuka Salatı", "p": 8.0, "d": "Çuka dəniz yosunu, qoz sousu, küncüt, limon", "i": "img/1f0ddb48a9f9b24e132575cf.jpg"}]}, {"name": "Əriştə və düyü", "items": [{"id": "f9e9ea5648e3645372c0153a", "n": "Əriştə Toyuq ilə", "p": 12.0, "d": "Toyuq filesi, tərəvəz, əriştə, xüsusi sous", "i": "img/f9e9ea5648e3645372c0153a.jpg"}, {"id": "7ca5c98da98b3e43de19f5ee", "n": "Əriştə Tərəvəz ilə", "p": 10.0, "d": "Tərəvəz, əriştə, xüsusi sous", "i": "img/7ca5c98da98b3e43de19f5ee.jpg"}, {"id": "6126469a788ab2a56b972e63", "n": "Əriştə Qızılbalıq ilə", "p": 14.0, "d": "Qızılbalıq, tərəvəz, əriştə, xüsusi sous", "i": "img/6126469a788ab2a56b972e63.jpg"}, {"id": "3c9ffa817fa32151df56e51f", "n": "Əriştə Krevet ilə", "p": 15.0, "d": "Krevet, tərəvəz, əriştə, xüsusi sous", "i": "img/3c9ffa817fa32151df56e51f.jpg"}, {"id": "2e6e0ceebda4e46a59ceda10", "n": "Qızardılmış Düyü Toyuq ilə", "p": 12.0, "d": "Toyuq filesi, tərəvəz, düyü, xüsusi sous", "i": "img/2e6e0ceebda4e46a59ceda10.jpg"}, {"id": "ed15fb7ad4f45cb7448e4f7b", "n": "Qızardılmış Düyü Tərəvəz ilə", "p": 10.0, "d": "Tərəvəz, düyü, xüsusi sous", "i": "img/ed15fb7ad4f45cb7448e4f7b.jpg"}, {"id": "6e66421f7bac3293657e43c6", "n": "Qızardılmış Düyü Qızılbalıq ilə", "p": 14.0, "d": "Qızılbalıq, tərəvəz, düyü, xüsusi sous", "i": "img/6e66421f7bac3293657e43c6.jpg"}, {"id": "de159a5cc23ed279955135f5", "n": "Qızardılmış Düyü Krevet ilə", "p": 15.0, "d": "Krevet, tərəvəz, düyü, xüsusi sous", "i": "img/de159a5cc23ed279955135f5.jpg"}]}, {"name": "Maki", "items": [{"id": "9539280bedf076df692b23be", "n": "Kani Maki", "p": 8.0, "d": "Krab, nori, düyü", "i": "img/9539280bedf076df692b23be.jpg"}, {"id": "f1f105621cd054dafaa98d24", "n": "Sake Maki", "p": 10.0, "d": "Qızılbalıq, nori, düyü", "i": "img/f1f105621cd054dafaa98d24.jpg"}, {"id": "cfb01c42c83da9641cc0e08d", "n": "Unagi Maki", "p": 12.0, "d": "İlan balığı, nori, düyü, xiyar, küncüt, unagi sousu", "i": "img/cfb01c42c83da9641cc0e08d.jpg"}, {"id": "3780e62395eb4873c589a2be", "n": "Çuka Maki", "p": 7.0, "d": "Çuka, qoz sousu, nori, düyü, küncüt", "i": "img/3780e62395eb4873c589a2be.jpg"}, {"id": "00ac5a527a71cbea26f3f629", "n": "Ebi Pendirli Maki", "p": 9.0, "d": "Krevet, krem pendir, nori, düyü", "i": "img/00ac5a527a71cbea26f3f629.jpg"}, {"id": "e7be74629040426a294ced8e", "n": "Ebi Maki", "p": 8.0, "d": "Krevet, nori, düyü", "i": "img/e7be74629040426a294ced8e.jpg"}, {"id": "0511fb159d6f3d4e9e708c38", "n": "Kappa Maki", "p": 5.0, "d": "Xiyar, nori, düyü, küncüt", "i": "img/0511fb159d6f3d4e9e708c38.jpg"}]}, {"name": "Nigiri və gunkan", "items": [{"id": "898448670c4ff66a2683b50a", "n": "Ebi Nigiri", "p": 6.0, "d": "Krevet, düyü", "i": "img/898448670c4ff66a2683b50a.jpg"}, {"id": "7760508e0b9688a4e617e6f7", "n": "Unagi Nigiri", "p": 7.0, "d": "İlan balığı, unagi sousu, küncüt, düyü", "i": "img/7760508e0b9688a4e617e6f7.jpg"}, {"id": "c1221cfe71c17879518cf809", "n": "Sake Nigiri", "p": 5.0, "d": "Qızılbalıq, düyü", "i": "img/c1221cfe71c17879518cf809.jpg"}, {"id": "c7df9b51b055d1d78499b538", "n": "Kani Gunkan", "p": 5.0, "d": "Krab, nori, düyü, acılı sous, tobiko", "i": "img/c7df9b51b055d1d78499b538.jpg"}, {"id": "84b0b4c2e8d0438532e031bf", "n": "Ebi Gunkan", "p": 6.0, "d": "Krevet, nori, düyü", "i": "img/84b0b4c2e8d0438532e031bf.jpg"}, {"id": "f410821185ff97175566b23e", "n": "Unagi Gunkan", "p": 7.0, "d": "İlan balığı, nori, düyü, unagi sousu", "i": "img/f410821185ff97175566b23e.jpg"}, {"id": "bac4b434616152129cb5fc1f", "n": "Tobiko Gunkan", "p": 6.0, "d": "Tobiko, nori, düyü", "i": "img/bac4b434616152129cb5fc1f.jpg"}, {"id": "b01ce35d185b8b754e517cfb", "n": "Sake Gunkan", "p": 5.0, "d": "Qızılbalıq, nori, düyü", "i": "img/b01ce35d185b8b754e517cfb.jpg"}]}, {"name": "Bişmiş rollar", "items": [{"id": "3ceb7eb5525ca7936d0fea80", "n": "Bişmiş Alyaska Roll", "p": 12.0, "d": "Qızılbalıq, nori, düyü, krem pendir, küncüt, bişmiş sous", "i": "img/3ceb7eb5525ca7936d0fea80.jpg"}, {"id": "46e763b5bea73e2e01040f83", "n": "Bişmiş Kaliforniya Roll", "p": 12.0, "d": "Krab, nori, düyü, krem pendir, tobiko, bişmiş sous", "i": "img/46e763b5bea73e2e01040f83.jpg"}, {"id": "681965338cfa9194ad4bf5d9", "n": "Bişmiş Sezar Roll", "p": 11.0, "d": "Toyuq filesi, nori, düyü, krem pendir, özəl sous, parmezan pendiri, suxari", "i": "img/681965338cfa9194ad4bf5d9.jpg"}, {"id": "7a45fa1640710175dfcba092", "n": "Bişmiş Filadelfiya Roll", "p": 15.0, "d": "Qızılbalıq, nori, düyü, krem pendir, bişmiş sous", "i": "img/7a45fa1640710175dfcba092.jpg"}, {"id": "863865628b8a60999fb245a3", "n": "Bişmiş Sake Maki", "p": 10.0, "d": "Qızılbalıq, nori, düyü, bişmiş sous", "i": "img/863865628b8a60999fb245a3.jpg"}, {"id": "37e01497b8556b71cd3dbe82", "n": "Bişmiş \"Crazy\" Qızılbalıq Roll", "p": 14.0, "d": "Qızılbalıq, nori, düyü, krem pendir, bişmiş sous, küncüt", "i": "img/37e01497b8556b71cd3dbe82.jpg"}, {"id": "7633b9aed90ce627e8e4f39f", "n": "Bişmiş İsti Sezar Roll", "p": 11.0, "d": "Toyuq filesi, nori, düyü, krem pendir, bişmiş sous, parmezan, suxari", "i": "img/7633b9aed90ce627e8e4f39f.jpg"}]}, {"name": "İsti rollar", "items": [{"id": "bd0a2dcc043b789c583fd28a", "n": "İsti Ebi Roll", "p": 11.0, "d": "Krevet, unagi sousu, krem pendir, nori, düyü, suxari", "i": "img/bd0a2dcc043b789c583fd28a.jpg"}, {"id": "3836dd5900c78d45e4c63b0a", "n": "İsti Kaliforniya Roll", "p": 11.0, "d": "Krab, tobiko, avokado, nori, düyü, yapon mayonezi, suxari", "i": "img/3836dd5900c78d45e4c63b0a.jpg"}, {"id": "0991834e34db3d7b7744f70c", "n": "İsti Unagi Roll", "p": 16.0, "d": "İlan balığı, unagi sousu, nori, düyü, krem pendir, suxari", "i": "img/0991834e34db3d7b7744f70c.jpg"}, {"id": "81e271b0cb5adc4ee5935d65", "n": "İsti Kani Roll", "p": 10.0, "d": "Krab, unagi sousu, krem pendir, nori, düyü, suxari", "i": "img/81e271b0cb5adc4ee5935d65.jpg"}, {"id": "1255f7c286c66561477664d9", "n": "İsti Filadelfiya Roll", "p": 13.0, "d": "Qızılbalıq, düyü, nori, krem pendir, avokado, suxari", "i": "img/1255f7c286c66561477664d9.jpg"}, {"id": "964360580cf5fe11a0d1c682", "n": "İsti Roll Toyuq ilə", "p": 10.0, "d": "Toyuq filesi, nori, düyü, krem pendir, unagi sousu, suxari", "i": "img/964360580cf5fe11a0d1c682.jpg"}, {"id": "419a7f282a7280fe473d90d3", "n": "İsti Qızılbalıq Roll", "p": 11.0, "d": "Qızılbalıq, düyü, nori, krem pendir, unagi sousu, suxari", "i": "img/419a7f282a7280fe473d90d3.jpg"}, {"id": "a062366f3d4f6a2fb3f87a77", "n": "Suşi Burger", "p": 11.0, "d": "Qızılbalıq, düyü, nori, krem pendir, tobiko, suxari", "i": "img/a062366f3d4f6a2fb3f87a77.jpg"}]}, {"name": "Suşi rollar", "items": [{"id": "d60cd60b8e32d1955879bc9d", "n": "Filadelfiya Klassik Roll", "p": 14.0, "d": "Qızılbalıq, xiyar, nori, düyü, krem pendir", "i": "img/d60cd60b8e32d1955879bc9d.jpg"}, {"id": "83dda60d8f0aef6135547552", "n": "Filadelfiya Lüks Roll", "p": 18.0, "d": "Qızılbalıq, xiyar, nori, düyü, krem pendir, tobiko", "i": "img/83dda60d8f0aef6135547552.jpg"}, {"id": "370529e151af5b8fdef74938", "n": "Filadelfiya Roll", "p": 16.0, "d": "Qızılbalıq, avokado, nori, düyü, krem pendir", "i": "img/370529e151af5b8fdef74938.jpg"}, {"id": "09d764f7f8afdc45a67475ac", "n": "Alaska Roll", "p": 12.0, "d": "Qızılbalıq, xiyar, nori, düyü, krem pendir, küncüt", "i": "img/09d764f7f8afdc45a67475ac.jpg"}, {"id": "3b36a9c84845dff4dc64af65", "n": "Kaliforniya Klassik Roll", "p": 12.0, "d": "Krab, xiyar, nori, düyü, krem pendir, tobiko", "i": "img/3b36a9c84845dff4dc64af65.jpg"}, {"id": "ba02ddd5dc5758c9e6d56045", "n": "Sake Kaliforniya Roll", "p": 14.0, "d": "Qızılbalıq, xiyar, avokado, nori, düyü, krem pendir, tobiko", "i": "img/ba02ddd5dc5758c9e6d56045.jpg"}, {"id": "dbfe0155d6d27e2069ab14e8", "n": "Ebi Kaliforniya Roll", "p": 15.0, "d": "Krevet tempura, xiyar, avokado, nori, düyü, krem pendir, tobiko", "i": "img/dbfe0155d6d27e2069ab14e8.jpg"}, {"id": "f21a92f257364be9fd7490ed", "n": "Bonito Roll", "p": 11.0, "d": "Qızardılmış qızılbalıq, xiyar, nori, düyü, krem pendir, bonito", "i": "img/f21a92f257364be9fd7490ed.jpg"}, {"id": "05aa1eed764c80a97f59d483", "n": "\"Black Dragon\" Roll", "p": 18.0, "d": "İlan balığı, avokado, nori, düyü, krem pendir, küncüt, unagi sousu", "i": "img/05aa1eed764c80a97f59d483.jpg"}, {"id": "0e72543d82f96ae1773cc08b", "n": "\"Green Dragon\" Roll", "p": 16.0, "d": "Qızılbalıq, xiyar, avokado, nori, düyü, krem pendir", "i": "img/0e72543d82f96ae1773cc08b.jpg"}, {"id": "809b7efa734792f8a7c1f618", "n": "Ebi Roll", "p": 12.0, "d": "Krevet, xiyar, nori, düyü, krem pendir, küncüt, unagi sousu", "i": "img/809b7efa734792f8a7c1f618.jpg"}, {"id": "8993fca5bc127d14ae67b806", "n": "Ebi \"Crunch\" Roll", "p": 12.0, "d": "Krevet, avokado, unagi sousu, krem pendir, küncüt, düyü, nori", "i": "img/8993fca5bc127d14ae67b806.jpg"}]}, {"name": "İçkilər", "items": [{"id": "c9cc27d4ab858e55b9a2e786", "n": "Coca-Cola® 500 ml", "p": 3.0, "d": "Coca-Cola® 500 ml", "i": "img/c9cc27d4ab858e55b9a2e786.jpg"}, {"id": "6565eb9cdfd42584bc0eadda", "n": "Fanta® 500 ml", "p": 3.0, "d": "Fanta® 500 ml", "i": "img/6565eb9cdfd42584bc0eadda.jpg"}, {"id": "e2e45516b51e87a9d088dd9e", "n": "Sprite® 500 ml", "p": 3.0, "d": "Sprite® 500 ml", "i": "img/e2e45516b51e87a9d088dd9e.jpg"}, {"id": "ffc5c5582a365eb827dcf370", "n": "Coca-Cola® 1 L", "p": 4.0, "d": "Coca-Cola® 1 L", "i": "img/ffc5c5582a365eb827dcf370.jpg"}, {"id": "d997ab10e2067243bb12367c", "n": "Fanta® 1 L", "p": 4.0, "d": "Fanta® 1 L", "i": "img/d997ab10e2067243bb12367c.jpg"}, {"id": "27364705155ae9068e686e7f", "n": "Sprite® 1 L", "p": 4.0, "d": "Sprite® 1 L", "i": "img/27364705155ae9068e686e7f.jpg"}, {"id": "833d95a47a413246094c1e80", "n": "Sirab® Qazsız Su 500 ml", "p": 2.0, "d": "Sirab® Qazsız Su 500 ml", "i": "img/833d95a47a413246094c1e80.jpg"}, {"id": "e75f44a18707194c724631aa", "n": "Sirab® Qazlı Su 500 ml", "p": 2.0, "d": "Sirab® Qazlı Su 500 ml", "i": "img/e75f44a18707194c724631aa.jpg"}, {"id": "1650fb7a74ec4f02d7ce4851", "n": "Red Bull® 250 ml", "p": 8.0, "d": "Red Bull® 250 ml", "i": "img/1650fb7a74ec4f02d7ce4851.jpg"}]}, {"name": "Souslar", "items": [{"id": "1b09e5681ff709155436723f", "n": "Vasabi", "p": 0.5, "d": "Vasabi", "i": "img/1b09e5681ff709155436723f.jpg"}, {"id": "b40f4b7c9baec87d07e1755c", "n": "Şirin Çili Sousu", "p": 1.0, "d": "Şirin Çili Sousu", "i": "img/b40f4b7c9baec87d07e1755c.jpg"}, {"id": "f33ec4ef15431324a356f2fd", "n": "Soya Sousu", "p": 0.5, "d": "Soya Sousu", "i": "img/f33ec4ef15431324a356f2fd.jpg"}, {"id": "c2c2ecd288bffc978f80847b", "n": "Zəncəfil", "p": 0.5, "d": "Zəncəfil", "i": "img/c2c2ecd288bffc978f80847b.jpg"}, {"id": "463428a95d7a80771a0efd9e", "n": "Kimçi Sousu", "p": 1.0, "d": "Kimçi Sousu", "i": "img/463428a95d7a80771a0efd9e.jpg"}, {"id": "00413a0e521327def015825a", "n": "Qoz Sousu", "p": 1.0, "d": "Qoz Sousu", "i": "img/00413a0e521327def015825a.jpg"}]}], "free": 50, "fees": {"Nəsimi": 3, "Yasamal": 3, "Nərimanov": 3, "Səbail": 3, "Xətai": 4, "Nizami": 4, "Binəqədi": 4, "Sabunçu": 5, "Suraxanı": 6, "Xəzər": 6, "Qaradağ": 7, "Abşeron": 6}, "upsMax": 4, "prep": 60, "slot": 60, "asap": true, "pickupFirst": false, "opts": {"list": [{"az": "Əlavə", "ru": "Дополнительно", "v": [["Yox", 0, "Нет"], ["Ekstra soya sousu", 1, "Доп. соевый соус"], ["Ekstra vasabi + imbir", 1.5, "Доп. васаби + имбирь"]], "d0": 0}], "note": null}, "wishText": null, "logoimg": "img/cover.jpg"};
+window.MOD={
+ n:4,ap:1,mine:{},
+ pcs(i){const m=(i.n+' '+i.d).match(/(\d{1,3})\s*(əd|ədəd|ed\b|шт|pcs|parça|ad\.)/i);return m?+m[1]:0},
+ init(){$$('[data-pn]').forEach(b=>b.onclick=()=>{this.n=Math.max(1,Math.min(20,this.n+ +b.dataset.pn));this.run()});$$('#apt .chip').forEach(b=>b.onclick=()=>{this.ap=+b.dataset.a;$$('#apt .chip').forEach(x=>x.classList.toggle('on',x===b));this.run()});this.run();
+  this.R=ALL.filter(i=>!/set|сет|kombo/i.test(i.n)&&/roll|rol|maki|nigiri|gunkan|urama|filadelf|kaliforn|tempura|lava|futo|hoso|suşi|sushi/i.test(i.n+' '+i.c)).slice(0,24);
+  if(this.R.length<4){$('#oz').style.display='none';return}
+  $('#rolls').innerHTML=this.R.map(i=>`<button data-r="${i.id}"><em>0</em><img loading="lazy" src="${i.i}" alt="">${esc(i.n.slice(0,24))}<br><b>${fmt(i.p)}</b></button>`).join('');
+  $$('#rolls button').forEach(b=>b.onclick=()=>{this.mine[b.dataset.r]=(this.mine[b.dataset.r]||0)+1;this.br()});$('#gclr').onclick=()=>{this.mine={};this.br()};
+  $('#gadd').onclick=()=>{const e=Object.entries(this.mine);if(!e.length){toast(L('Roll seçin','Выберите роллы'));return}e.forEach(([id,q])=>addCart(ITEMS[id],q,L('Öz setim','Мой сет')));this.mine={};this.br();openSheet('cart')};this.br()},
+ per(){return [6,9,12][this.ap]},
+ run(){$('#pv').textContent=this.n;$('#faces').textContent='🙂'.repeat(Math.min(this.n,12))+(this.n>12?' +'+(this.n-12):'');const need=this.n*this.per();this.need=need;$('#need').innerHTML=L(`Təxminən <b>${need} ədəd</b> lazımdır`,`Нужно примерно <b>${need} шт.</b>`);
+  const sets=ALL.filter(i=>this.pcs(i)>=12).map(i=>({i,p:this.pcs(i)}));let opts=[];
+  sets.forEach(a=>{opts.push({l:[a],p:a.p,c:a.i.p});sets.forEach(b=>{if(b.i.id>=a.i.id)opts.push({l:[a,b],p:a.p+b.p,c:a.i.p+b.i.p})})});
+  opts=opts.filter(o=>o.p>=need*.9).sort((x,y)=>(x.c-y.c)||(x.p-y.p));const seen=new Set();const res=[];for(const o of opts){const k=o.l.map(x=>x.i.id).sort().join();if(seen.has(k))continue;seen.add(k);res.push(o);if(res.length>=3)break}
+  if(!res.length){const big=sets.sort((a,b)=>b.p-a.p)[0];if(big){const q=Math.ceil(need/big.p);res.push({l:Array(q).fill(big),p:big.p*q,c:big.i.p*q})}}
+  const lbl=[L('Ən sərfəli','Выгоднее всего'),L('Alternativ','Альтернатива'),L('Daha çox çeşid','Больше разнообразия')];
+  $('#sres').innerHTML=res.length?res.map((o,k)=>`<div class="sr"><img src="${o.l[0].i.i}" alt="" data-id="${o.l[0].i.id}"><div><small>${lbl[k]}</small><b>${o.l.map(x=>esc(x.i.n)).join(' + ')}</b><div class="pcs"><i style="width:${Math.min(100,o.p/need*100)}%"></i></div><div class="meta">${o.p} ${L('ədəd','шт.')} · ${L('nəfərə','на чел.')} ${(o.p/this.n).toFixed(1)} · <b class="price">${fmt(o.c)}</b></div><button class="btn p sm" style="margin-top:8px" data-sa="${k}">${L('Bunu seçirəm','Выбираю')}</button></div></div>`).join(''):`<p class="muted">${L('Set tapılmadı','Сеты не найдены')}</p>`;
+  $$('[data-sa]').forEach(b=>b.onclick=()=>{res[+b.dataset.sa].l.forEach(x=>addCart(x.i,1,this.n+' '+L('nəfərlik','на чел.')));openSheet('cart')})},
+ br(){let h='',tot=0,pc=0;Object.entries(this.mine).forEach(([id,q])=>{const i=ITEMS[id];tot+=i.p*q;const pp=this.pcs(i);const p=(pp>=4?pp:8)*q;pc+=p;for(let k=0;k<Math.min(p,40);k++)h+=`<i style="background-image:url(${i.i});animation-delay:${k*.02}s"></i>`});
+  $('#geta').innerHTML=h||`<span class="em">${L('Rollara toxunun →','Нажмите на роллы →')}</span>`;$$('#rolls button').forEach(b=>{const q=this.mine[b.dataset.r]||0;b.classList.toggle('on',q>0);b.querySelector('em').textContent='×'+q});
+  const goal=this.need||32;$('#gbar').style.width=Math.min(100,pc/goal*100)+'%';$('#gtxt').innerHTML=`<b>${pc}</b> / ${goal} ${L('ədəd','шт.')} · <b>${fmt(tot)}</b>`},
+ lang(){this.run();this.br&&$('#geta')&&this.br()},
+ extraMsg(){const c=$('#chops')&&$('#chops').value;return c?`\n🥢 Çubuq: ${c} dəst\n`:''}
+};
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let LANG=localStorage.getItem('lang')||'az';
+const L=(az,ru)=>LANG==='ru'&&ru?ru:az;
+const fmt=p=>(Math.round(p*100)/100).toLocaleString('en-US',{minimumFractionDigits:p%1?2:0,maximumFractionDigits:2})+' ₼';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().replace(/[əä]/g,'e').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/ö/g,'o').replace(/ü/g,'u').replace(/i̇/g,'i');
+const KEY=k=>C.slug+':'+k;
+const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(KEY(k)))??d}catch(e){return d}},set:(k,v)=>localStorage.setItem(KEY(k),JSON.stringify(v))};
+const ITEMS={};C.cats.forEach((c,ci)=>c.items.forEach(it=>{it.c=c.name;it.ci=ci;ITEMS[it.id]=it}));
+const ALL=Object.values(ITEMS);
+let CART=store.get('cart',[]),FAV=store.get('fav',[]),SEEN=store.get('seen',[]);
+const MOD=window.MOD||{};
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)}
+/* ---------- i18n ---------- */
+function applyLang(){document.documentElement.lang=LANG;
+ $$('[data-ru]').forEach(e=>{if(e.dataset.az===undefined)e.dataset.az=e.innerHTML;e.innerHTML=LANG==='ru'?e.dataset.ru:e.dataset.az});
+ $$('[data-ruph]').forEach(e=>{if(e.dataset.azph===undefined)e.dataset.azph=e.placeholder;e.placeholder=LANG==='ru'?e.dataset.ruph:e.dataset.azph});
+ $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
+ status();renderCart();MOD.lang&&MOD.lang()}
+$$('.lang button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;localStorage.setItem('lang',LANG);applyLang()});
+/* ---------- hours / status ---------- */
+const DAYS=['sunday','monday','tuesday','wednesday','thursday','friday','saturday'];
+const hm=s=>{const m=String(s).match(/(\d\d):(\d\d)/);return m?+m[1]*60+ +m[2]:null};
+function today(d=new Date()){const s=C.sched.find(x=>x.day===DAYS[d.getDay()]);if(!s||!s.t)return null;const m=s.t.match(/(\d\d:\d\d)\D+(\d\d:\d\d)/);if(!m)return null;let o=hm(m[1]),c=hm(m[2]);if(c<=o)c+=1440;return{o,c,os:m[1],cs:m[2]==='00:00'?'24:00':m[2]}}
+function isOpen(){const d=new Date(),t=today(d),n=d.getHours()*60+d.getMinutes();if(!t)return[false,null];if(n>=t.o&&n<t.c)return[true,t];
+ const y=today(new Date(Date.now()-864e5));if(y&&y.c>1440&&n<y.c-1440)return[true,y];return[false,t]}
+const sfx=t=>{const h=+t.slice(0,2);const d=h%10;return (h===10||h===0||h===30)?'da':(d===6||d===9)?'da':'də'};
+function status(){const [o,t]=isOpen();const el=$('#stat');if(!el)return;
+ if(o&&t.o===0&&t.c>=1440){el.innerHTML=`<i class="dot"></i>${L('24 saat açıqdır','Открыто 24 часа')}`;return}
+ if(o){el.innerHTML=`<i class="dot"></i>${L('Açıqdır · '+t.cs+'-dək','Открыто до '+t.cs)}`;return}
+ el.innerHTML=`<i class="dot off"></i>${t?L('Bağlıdır · '+t.os+'-'+sfx(t.os)+' açılır','Закрыто · откроется в '+t.os):L('Bu gün bağlıdır','Сегодня закрыто')}`}
+/* ---------- catalog ---------- */
+let Q='',SORT='rec',CAT=-1,ONLYFAV=false,WISH=null;
+const cardHTML=(it)=>{const inc=CART.filter(c=>c.id===it.id).reduce((a,b)=>a+b.q,0);
+ return `<article class="pc${inc?' inc':''}" data-id="${it.id}">${it.b?`<span class="badge">${esc(it.b)}</span>`:''}<button class="fav" data-f="${it.id}" aria-label="fav">${FAV.includes(it.id)?'♥':'♡'}</button>
+ <div class="im"><img loading="lazy" src="${it.i}" alt="${esc(it.n)}"><span class="qn">${inc} ${L('səbətdə','в корзине')}</span></div>
+ <div class="bd"><div class="nm">${esc(it.n)}</div>${it.d?`<div class="ds">${esc(it.d)}</div>`:''}<div class="ft"><span class="pr">${fmt(it.p)}</span><button class="ad" data-a="${it.id}" aria-label="+">+</button></div></div></article>`};
+function renderGrid(){const g=$('#grid');if(!g)return;let html='';const q=norm(Q);
+ const f=it=>(!q||norm(it.n+' '+it.d+' '+it.c).includes(q))&&(!ONLYFAV||FAV.includes(it.id))&&(!WISH||WISH.includes(it.id))&&(!MOD.filter||MOD.filter(it));
+ if(SORT==='rec'&&!q&&!ONLYFAV&&!WISH){C.cats.forEach((c,ci)=>{if(CAT>=0&&CAT!==ci)return;const its=c.items.filter(f);if(!its.length)return;html+=`<h3 class="cgh" id="cg${ci}">${esc(c.name)}<small>${its.length}</small></h3>`+its.map(cardHTML).join('')})}
+ else{let its=ALL.filter(f);if(CAT>=0&&!q)its=its.filter(i=>i.ci===CAT);if(SORT==='lo')its.sort((a,b)=>a.p-b.p);if(SORT==='hi')its.sort((a,b)=>b.p-a.p);
+  html=its.length?its.map(cardHTML).join(''):`<p class="muted" style="grid-column:1/-1;padding:30px 0;text-align:center">${L('Heç nə tapılmadı','Ничего не найдено')}</p>`}
+ g.innerHTML=html}
+function bindCatalog(){const g=$('#grid');if(!g)return;
+ g.addEventListener('click',e=>{const a=e.target.closest('[data-a]'),f=e.target.closest('[data-f]'),c=e.target.closest('.pc');
+  if(f){e.stopPropagation();toggleFav(f.dataset.f);f.textContent=FAV.includes(f.dataset.f)?'♥':'♡';return}
+  if(a){e.stopPropagation();const it=ITEMS[a.dataset.a];if(C.opts&&C.opts.must)return openQV(it.id);addCart(it,1);return}
+  if(c)openQV(c.dataset.id)});
+ const s=$('#q');s&&s.addEventListener('input',()=>{Q=s.value;renderGrid()});
+ const so=$('#sort');so&&so.addEventListener('change',()=>{SORT=so.value;renderGrid()});
+ $$('#tabs .chip').forEach(b=>b.onclick=()=>{const k=b.dataset.k;$$('#tabs .chip').forEach(x=>x.classList.toggle('on',x===b));
+  ONLYFAV=k==='fav';if(k==='fav'||k==='all'){CAT=-1;renderGrid();return}CAT=-1;renderGrid();const el=$('#cg'+k);el&&window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})});
+ $$('[data-cat]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();CAT=-1;ONLYFAV=false;renderGrid();const el=$('#cg'+a.dataset.cat);el&&window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})}))}
+function toggleFav(id){FAV=FAV.includes(id)?FAV.filter(x=>x!==id):[...FAV,id];store.set('fav',FAV);toast(FAV.includes(id)?L('Seçilmişlərə əlavə olundu ♥','Добавлено в избранное ♥'):L('Seçilmişlərdən çıxarıldı','Удалено из избранного'));renderWish()}
+function renderWish(){const b=$('#wishshare');if(b)b.style.display=FAV.length?'':'none'}
+function shareWish(){const u=location.href.split('#')[0]+'#w='+FAV.join('.');const t=L(C.wishText||'Mənim istək siyahım','Мой список желаний');if(navigator.share)navigator.share({title:t,text:t,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast(L('Link kopyalandı','Ссылка скопирована'))}}
+/* ---------- quick view ---------- */
+let QV=null,QVQ=1,QVO={};
+function openQV(id){const it=ITEMS[id];if(!it)return;QV=it;QVQ=1;QVO={};SEEN=[id,...SEEN.filter(x=>x!==id)].slice(0,12);store.set('seen',SEEN);renderSeen();
+ const opts=(C.opts&&C.opts.list||[]).filter(o=>!o.when||new RegExp(o.when,'i').test(it.n+' '+it.c));
+ $('#qvb').innerHTML=`<div class="im"><img src="${it.i}" alt=""></div><div class="pad"><div class="tiny muted">${esc(it.c)}</div><h3>${esc(it.n)}</h3><div class="pr" id="qvp">${fmt(it.p)}</div>${it.d?`<p class="muted" style="margin:10px 0 0">${esc(it.d)}</p>`:''}
+ ${opts.map((o,oi)=>`<div class="opt"><label>${L(o.az,o.ru)}</label><div class="chips">${o.v.map((v,vi)=>`<button class="chip${vi===(o.d0??-1)?' on':''}" data-o="${oi}" data-v="${vi}">${esc(L(v[0],v[2]||v[0]))}${v[1]?` <small>+${fmt(v[1])}</small>`:''}</button>`).join('')}</div></div>`).join('')}
+ ${C.opts&&C.opts.note?`<label class="fld"><span>${L(C.opts.note.az,C.opts.note.ru)}</span><input id="qvn" maxlength="80" placeholder="${esc(L(C.opts.note.ph,C.opts.note.phru))}"></label>`:''}
+ <div class="qrow"><div class="qty"><button data-d="-1">−</button><b id="qvq">1</b><button data-d="1">+</button></div><button class="btn p full" id="qva">${L('Səbətə at','В корзину')}</button></div>
+ <div style="display:flex;gap:8px;margin-top:10px"><button class="btn o sm" style="flex:1" id="qvf">${FAV.includes(id)?'♥':'♡'} ${L('Seçilmiş','Избранное')}</button><button class="btn o sm" style="flex:1" id="qvs">↗ ${L('Paylaş','Поделиться')}</button></div></div>`;
+ opts.forEach((o,oi)=>{if(o.d0!=null)QVO[oi]=o.d0});
+ const upd=()=>{let p=it.p;opts.forEach((o,oi)=>{if(QVO[oi]!=null)p+=o.v[QVO[oi]][1]||0});$('#qvp').textContent=fmt(p*QVQ);$('#qvq').textContent=QVQ;return p};
+ $$('#qvb [data-o]').forEach(b=>b.onclick=()=>{const oi=+b.dataset.o;QVO[oi]=+b.dataset.v;$$(`#qvb [data-o="${oi}"]`).forEach(x=>x.classList.toggle('on',x===b));upd()});
+ $$('#qvb [data-d]').forEach(b=>b.onclick=()=>{QVQ=Math.max(1,QVQ+ +b.dataset.d);upd()});
+ $('#qva').onclick=()=>{const miss=opts.findIndex((o,oi)=>o.req&&QVO[oi]==null);if(miss>=0){toast(L('Zəhmət olmasa seçin: ','Пожалуйста, выберите: ')+L(opts[miss].az,opts[miss].ru));return}
+  const p=upd();const ot=opts.map((o,oi)=>QVO[oi]!=null?o.v[QVO[oi]][0]:null).filter(Boolean);const n=$('#qvn')&&$('#qvn').value.trim();if(n)ot.push('“'+n+'”');addCart(it,QVQ,ot.join(', '),p);closeSheets()};
+ $('#qvf').onclick=()=>{toggleFav(id);$('#qvf').innerHTML=(FAV.includes(id)?'♥':'♡')+' '+L('Seçilmiş','Избранное');renderGrid()};
+ $('#qvs').onclick=()=>{const u=location.href.split('#')[0]+'#p='+id;const t=it.n+' — '+fmt(it.p);if(navigator.share)navigator.share({title:C.name,text:t,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast(L('Link kopyalandı','Ссылка скопирована'))}};
+ openSheet('qv')}
+function openSheet(id){$$('.sheet').forEach(s=>s.classList.toggle('on',s.id===id));$('#shade').classList.add('on');document.body.style.overflow='hidden'}
+function closeSheets(){$$('.sheet').forEach(s=>s.classList.remove('on'));$('#shade').classList.remove('on');document.body.style.overflow=''}
+/* ---------- recently seen ---------- */
+function renderSeen(){const b=$('#seen');if(!b)return;const its=SEEN.map(i=>ITEMS[i]).filter(Boolean);$('#seenw').style.display=its.length>1?'':'none';
+ b.innerHTML=its.map(it=>`<div class="it" data-id="${it.id}"><img src="${it.i}" alt="">${esc(it.n.slice(0,34))}</div>`).join('');$$('#seen .it').forEach(e=>e.onclick=()=>openQV(e.dataset.id))}
+/* ---------- cart ---------- */
+function addCart(it,q=1,opt='',price=null,extra={}){if(MOD.tag){const t=MOD.tag(it);if(t)opt=opt?opt+' · '+t:t}const p=price??it.p;const key=(it.id||'x')+'|'+opt;const ex=CART.find(c=>c.key===key);
+ if(ex)ex.q+=q;else CART.push({key,id:it.id,n:it.n,p,q,opt,i:it.i,...extra});saveCart();
+ toast('✓ '+L('Səbətə əlavə olundu','Добавлено в корзину'));const b=$('#cartbtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');renderGrid()}
+function saveCart(){store.set('cart',CART);renderCart()}
+const sub=()=>CART.reduce((a,c)=>a+c.p*c.q,0);
+let MODE=C.pickupFirst?'pick':'del',DIST='',DAY=0,SLOT='';
+function fee(){if(MODE!=='del'||!DIST)return 0;if(sub()>=C.free)return 0;return C.fees[DIST]||0}
+function renderCart(){const n=CART.reduce((a,c)=>a+c.q,0);$('#ccount').textContent=n;$('#ccount').style.display=n?'':'none';
+ const bar=$('#cbar');bar.classList.toggle('on',n>0);document.body.classList.toggle('hascart',n>0);
+ $('#cbt').innerHTML=`${n} ${L('məhsul','товар(ов)')}<small>${L('Səbətə bax','Открыть корзину')}</small>`;$('#cbs').textContent=fmt(sub()+fee());
+ const L1=$('#clist');if(!L1)return;
+ if(!n){L1.innerHTML=`<div style="text-align:center;padding:30px 0"><div style="font-size:48px">🛍</div><p class="muted">${L('Səbət hələ boşdur','Корзина пока пуста')}</p><button class="btn p" onclick="closeSheets();document.getElementById('katalog').scrollIntoView()">${L('Kataloqa keç','Перейти в каталог')}</button></div>`;$('#cform').style.display='none';return}
+ $('#cform').style.display='';
+ L1.innerHTML=CART.map((c,i)=>`<div class="ci"><img src="${c.i||C.logoimg||''}" alt=""><div class="t"><b>${esc(c.n)}</b>${c.opt?`<small>${esc(c.opt)}</small>`:''}<small>${fmt(c.p)}</small></div><div class="qty"><button data-ci="${i}" data-d="-1">−</button><b>${c.q}</b><button data-ci="${i}" data-d="1">+</button></div></div>`).join('');
+ $$('#clist [data-ci]').forEach(b=>b.onclick=()=>{const c=CART[+b.dataset.ci];c.q+= +b.dataset.d;if(c.q<=0)CART.splice(+b.dataset.ci,1);saveCart()});
+ const s=sub(),left=C.free-s;$('#prog').innerHTML=MODE==='del'?(left>0?`🚚 ${L(`Pulsuz çatdırılmaya <b>${fmt(left)}</b> qalıb`,`До бесплатной доставки <b>${fmt(left)}</b>`)}<div class="bar"><i style="width:${Math.min(100,s/C.free*100)}%"></i></div>`:`🎉 ${L('Çatdırılma pulsuzdur!','Доставка бесплатно!')}<div class="bar"><i style="width:100%"></i></div>`):`🏬 ${L('Gəlib götürmə','Самовывоз')}: ${esc(C.addr||'Bakı')}`;
+ const ups=ALL.filter(it=>!CART.some(c=>c.id===it.id)&&it.p<=C.upsMax).sort((a,b)=>a.p-b.p).slice(0,8);
+ $('#upsw').style.display=ups.length?'':'none';$('#ups').innerHTML=ups.map(it=>`<div class="it"><img src="${it.i}" alt=""><div>${esc(it.n.slice(0,30))}<br><b>${fmt(it.p)}</b><button data-u="${it.id}">+ ${L('Əlavə et','Добавить')}</button></div></div>`).join('');
+ $$('#ups [data-u]').forEach(b=>b.onclick=()=>addCart(ITEMS[b.dataset.u]));
+ $('#feerow').style.display=MODE==='del'?'':'none';$('#feev').textContent=DIST?(fee()?fmt(fee()):L('pulsuz','бесплатно')):L('rayon seçin','выберите район');
+ $('#subv').textContent=fmt(s);$('#totv').textContent=fmt(s+fee());$('#addrw').style.display=MODE==='del'?'':'none';
+ $$('#modeseg button').forEach(b=>b.classList.toggle('on',b.dataset.m===MODE));renderDays()}
+function renderDays(){const w=$('#days');if(!w)return;const now=new Date();let h='';
+ for(let i=0;i<7;i++){const d=new Date(now.getTime()+i*864e5);const nm=i===0?L('Bu gün','Сегодня'):i===1?L('Sabah','Завтра'):d.toLocaleDateString(LANG==='ru'?'ru-RU':'az-Latn-AZ',{weekday:'short'});
+  h+=`<button data-day="${i}" class="${i===DAY?'on':''}"><small>${nm}</small><b>${d.getDate()}.${String(d.getMonth()+1).padStart(2,'0')}</b></button>`}
+ w.innerHTML=h;$$('#days button').forEach(b=>b.onclick=()=>{DAY=+b.dataset.day;renderDays()});
+ const t=today(new Date(now.getTime()+DAY*864e5))||{o:600,c:1200};let o=t.o,c=Math.min(t.c,1440);if(DAY===0){const n=now.getHours()*60+now.getMinutes()+(C.prep||60);o=Math.max(o,Math.ceil(n/60)*60)}
+ const sl=[];if(C.asap&&DAY===0&&isOpen()[0])sl.push(L('Ən tez','Как можно скорее'));for(let m=Math.ceil(o/60)*60;m+60<=c;m+=C.slot||120)sl.push(`${String(m/60|0).padStart(2,'0')}:00–${String(Math.min(m+(C.slot||120),c)/60|0).padStart(2,'0')}:00`);
+ const sel=$('#slot');const cur=sel.value;sel.innerHTML=sl.length?sl.map(s=>`<option>${s}</option>`).join(''):`<option>${L('Bu gün üçün vaxt qalmayıb','На сегодня нет времени')}</option>`;if(sl.includes(cur))sel.value=cur}
+function orderNo(){return Math.random().toString(36).slice(2,6).toUpperCase()}
+function buildMsg(){const no=orderNo();const d=new Date(Date.now()+DAY*864e5);const ds=DAY===0?'Bu gün':DAY===1?'Sabah':d.toLocaleDateString('az-Latn-AZ',{day:'numeric',month:'long'});
+ let m=`🛍 *Yeni sifariş #${no}*\n${C.name} saytından\n━━━━━━━━━━\n`;
+ CART.forEach((c,i)=>{m+=`${i+1}) ${c.n} × ${c.q} — ${fmt(c.p*c.q)}\n${c.opt?'   ↳ '+c.opt+'\n':''}`});
+ m+=`━━━━━━━━━━\nMəhsullar: ${fmt(sub())}\n`;
+ if(MODE==='del')m+=`Çatdırılma: ${fee()?fmt(fee()):'pulsuz'}${DIST?' ('+DIST+')':''}\n`;
+ m+=`*Cəmi: ${fmt(sub()+fee())}*\n\n`;
+ m+=(MODE==='del'?'🚚 Çatdırılma':'🏬 Gəlib götürəcəm')+`\n📅 ${ds}, ${$('#slot').value}\n`;
+ const a=$('#oaddr').value.trim(),n=$('#oname').value.trim(),nt=$('#onote').value.trim();
+ if(MODE==='del'&&a)m+=`📍 ${a}\n`;if(n)m+=`👤 ${n}\n`;
+ if($('#gift')&&$('#gift').checked){m+=`\n🎁 *Hədiyyə kimi*\nKimə: ${$('#gto').value||'—'}${$('#gph').value?' ('+$('#gph').value+')':''}\n`;if($('#gmsg').value)m+=`Açıqca: “${$('#gmsg').value}”\n`;if($('#ganon').checked)m+='Adımı demədən çatdırın 🤫\n'}
+ if(MOD.extraMsg)m+=MOD.extraMsg();
+ if(nt)m+=`\n📝 ${nt}\n`;return[m,no]}
+function checkout(){if(MODE==='del'&&!DIST){toast(L('Rayonu seçin','Выберите район'));$('#odist').focus();return}
+ const[m,no]=buildMsg();store.set('last',CART);const hist=store.get('orders',0)+1;store.set('orders',hist);MOD.onOrder&&MOD.onOrder();
+ window.open('https://wa.me/'+C.phone+'?text='+encodeURIComponent(m),'_blank');
+ $('#thxno').textContent='#'+no;openSheet('thx');CART=[];saveCart()}
+function again(){const l=store.get('last',[]);if(!l.length)return;CART=l.map(x=>({...x}));saveCart();openSheet('cart')}
+/* ---------- ics reminder ---------- */
+function ics(title,date,desc,rrule,alarm='-P3D'){const d=date.replace(/-/g,'');const u=Date.now()+'@'+C.slug;
+ const s=`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//${C.name}//AZ\r\nBEGIN:VEVENT\r\nUID:${u}\r\nDTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').slice(0,15)}Z\r\nDTSTART;VALUE=DATE:${d}\r\nSUMMARY:${title}\r\nDESCRIPTION:${desc}\r\n${rrule?'RRULE:'+rrule+'\r\n':''}BEGIN:VALARM\r\nTRIGGER:${alarm}\r\nACTION:DISPLAY\r\nDESCRIPTION:${title}\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR`;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));a.download='xatirlatma.ics';a.click();toast(L('Təqvimə əlavə edin ✓','Добавьте в календарь ✓'))}
+/* ---------- init ---------- */
+document.addEventListener('click',e=>{const q=e.target.closest('[data-qv]');if(q&&ITEMS[q.dataset.qv]){e.preventDefault();openQV(q.dataset.qv)}});
+function init(){
+ $('#cartbtn').onclick=()=>openSheet('cart');$('#cbar').onclick=()=>openSheet('cart');$('#shade').onclick=closeSheets;$$('.sheet .x').forEach(b=>b.onclick=closeSheets);
+ $$('#modeseg button').forEach(b=>b.onclick=()=>{MODE=b.dataset.m;renderCart()});
+ $('#odist').innerHTML=`<option value="">${L('Rayon seçin','Выберите район')}</option>`+Object.entries(C.fees).map(([k,v])=>`<option value="${k}">${k} — ${fmt(v)}</option>`).join('');
+ $('#odist').onchange=e=>{DIST=e.target.value;renderCart()};
+ $('#gift')&&($('#gift').onchange=e=>$('#giftw').style.display=e.target.checked?'':'none');
+ $('#checkout').onclick=checkout;$('#again')&&($('#again').onclick=again);
+ $('#wishshare')&&($('#wishshare').onclick=shareWish);
+ const h=location.hash;if(h.startsWith('#w=')){WISH=h.slice(3).split('.').filter(i=>ITEMS[i]);if(WISH.length){$('#wishbar').style.display='block';$('#wishbar').innerHTML=`💝 ${L('Sizinlə paylaşılan istək siyahısı','Список желаний, которым с вами поделились')} (${WISH.length}) · <a href="#katalog" onclick="WISH=null;renderGrid();this.parentNode.style.display='none'" style="color:inherit">${L('Hamısını göstər','Показать все')}</a>`;setTimeout(()=>$('#katalog').scrollIntoView(),400)}}
+ if(h.startsWith('#p=')&&ITEMS[h.slice(3)])setTimeout(()=>openQV(h.slice(3)),500);
+ $$('[data-rq]').forEach(b=>b.onclick=()=>{$('#remn').value=b.textContent.trim();$('#remd').focus()});
+ $('#remadd')&&($('#remadd').onclick=()=>{const n=$('#remn').value.trim(),d=$('#remd').value;if(!n||!d){toast(L('Ad və tarixi yazın','Укажите имя и дату'));return}ics($('#remadd').dataset.e+' '+n+' — '+C.name,d,L('Sifariş etməyi unutmayın: ','Не забудьте заказать: ')+location.href.split('#')[0],'FREQ=YEARLY','-P3D')});
+ bindCatalog();renderGrid();renderSeen();renderWish();
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});$$('.rv').forEach(e=>io.observe(e));
+ const td=$(`.hours [data-day="${DAYS[new Date().getDay()]}"]`);td&&td.classList.add('today');
+ MOD.init&&MOD.init();applyLang();setInterval(status,60000);
+ if(store.get('last',[]).length&&$('#againw'))$('#againw').style.display='';
+}
+document.addEventListener('DOMContentLoaded',init);
+</script></body></html>

@@ -1,0 +1,581 @@
+<!DOCTYPE html><html lang="az"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Freya Coffee Bar — qəhvə və desertlər</title><meta name="description" content="Freya Coffee Bar: qəhvə, içkilər və desertlər. İçki qurucusu, növbəsiz götürmə, sifariş WhatsApp ilə."><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#283618">
+<meta property="og:title" content="Freya Coffee Bar — qəhvəniz hazır olsun"><meta property="og:description" content="Qəhvənizi yığın, gəlib növbəsiz götürün."><meta property="og:image" content="https://mahir1540.github.io/demo/freya-coffee-bar/og.jpg"><meta property="og:url" content="https://mahir1540.github.io/demo/freya-coffee-bar/"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#f5f4ea;--bg2:#f7f7ef;--surf:#ffffff;--ink:#1f2815;--muted:#6c7660;--line:#e6e4d1;--line2:#efeee1;--tint:#f0efdd;--pri:#283618;--onpri:#ffffff;--acc:#dda15e;--onacc:#151515;--deep:#1f2914;--deepink:#f3efe8;--deepmuted:#bdb6ab;--hbg:color-mix(in srgb,#f5f4ea 86%,transparent);--hink:#1f2815;--hmuted:#6c7660;--imgbg:#f2f2ed;--herobg:#f5f4ea;--pricec:#283618;--shade:rgba(0,0,0,.78);--fd:'Fraunces';--fb:'Outfit';--fdw:600;--fdls:-0.01em;--r:12px;--rh:20px;--rb:999px;--rm:12px;--radd:50%;--rcat:50%;--sh:0 10px 30px -18px rgba(0,0,0,.35);--gap:12px;--ar:1/1;--motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='%23283618' fill-opacity='.45'%3E%3Cellipse cx='25' cy='25' rx='9' ry='12' transform='rotate(30 25 25)'/%3E%3Cellipse cx='68' cy='64' rx='8' ry='11' transform='rotate(-40 68 64)'/%3E%3C/g%3E%3C/svg%3E");--motifsz:90px;--motifop:0.25;--eybbg:color-mix(in srgb,#283618 12%,transparent);--eybink:#283618;--factbg:#f0efdd}*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--fb),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,.disp{font-family:var(--fd);font-weight:var(--fdw);letter-spacing:var(--fdls);line-height:1.08;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sec{padding:64px 0;position:relative}
+.sec.tint{background:var(--tint)}
+.sec.dark{background:var(--deep);color:var(--deepink)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(28px,7vw,46px)}
+.sec-h p{margin:8px 0 0;color:var(--muted);max-width:560px}
+.dark .sec-h p{color:var(--deepmuted)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.kicker::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:var(--rb);padding:15px 22px;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--pri);color:var(--onpri);box-shadow:0 10px 24px -10px var(--pri)}
+.btn.a{background:var(--acc);color:var(--onacc)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.w{background:#fff;color:#111}
+.btn.wa{background:#1fae54;color:#fff}
+.btn.sm{padding:10px 16px;font-size:14px}
+.btn.full{width:100%}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:var(--surf);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--ink)}
+.chip.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.hs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 20px 6px;margin:0 -20px;scroll-snap-type:x proximity}
+.hs::-webkit-scrollbar{display:none}
+.hs>*{scroll-snap-align:start;flex:none}
+.card-s{background:var(--surf);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--line2)}
+.muted{color:var(--muted)}
+.tiny{font-size:12px}
+.note-s{font-size:12px;color:var(--muted);font-style:italic}
+/* demo strip */
+.demo{background:#111;color:#eee;font-size:13px;line-height:1.4;padding:9px 20px;text-align:center}
+.demo b{color:#fff}.demo a{color:#ffd166;font-weight:700}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--hbg);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line2);color:var(--hink)}
+header.top .in{display:flex;align-items:center;gap:10px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;flex:1}
+.mono{width:40px;height:40px;border-radius:var(--rm);display:grid;place-items:center;background:var(--pri);color:var(--onpri);font:var(--fdw) 17px/1 var(--fd);flex:none;letter-spacing:0;overflow:hidden}
+.mono img{width:100%;height:100%;object-fit:cover}
+.logo .nm{font:var(--fdw) 20px/1.05 var(--fd);letter-spacing:var(--fdls);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo .st{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--hmuted);margin-top:3px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#1fae54;box-shadow:0 0 0 3px rgba(31,174,84,.2)}
+.dot.off{background:#d9534f;box-shadow:0 0 0 3px rgba(217,83,79,.2)}
+.lang{display:flex;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);overflow:hidden;flex:none}
+.lang button{border:0;background:transparent;padding:7px 10px;font-size:12px;font-weight:800;cursor:pointer;color:var(--hmuted)}
+.lang button.on{background:var(--pri);color:var(--onpri)}
+.cartb{position:relative;width:44px;height:44px;border-radius:50%;border:0;background:var(--pri);color:var(--onpri);display:grid;place-items:center;cursor:pointer;flex:none}
+.cartb svg{width:22px;height:22px}
+.cartb i{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;border-radius:10px;background:var(--acc);color:var(--onacc);font:800 11px/20px var(--fb);font-style:normal;text-align:center;padding:0 5px;border:2px solid var(--bg)}
+.bump{animation:bump .45s}
+@keyframes bump{30%{transform:scale(1.25)}60%{transform:scale(.9)}}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero h1{font-size:clamp(40px,11vw,84px)}
+.hero .sub{font-size:clamp(16px,4.3vw,19px);margin:16px 0 26px;max-width:560px;opacity:.9}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .eyb{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;padding:7px 12px;border-radius:999px;background:var(--eybbg);color:var(--eybink)}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.facts>span{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--factbg)}
+/* hero: full */
+.hero.full{min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff}
+.hero.full .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.30) 30%,rgba(0,0,0,.66) 55%,rgba(0,0,0,.86) 100%)}
+.hero.full .wrap{position:relative;z-index:2;padding-bottom:44px;padding-top:120px;width:100%}
+.hero.full{--eybbg:rgba(255,255,255,.16);--eybink:#fff;--factbg:rgba(255,255,255,.14)}
+/* hero: split */
+.hero.split{padding:28px 0 52px;background:var(--herobg)}
+.hero.split .g{display:grid;gap:28px;align-items:center}
+.hero.split .ph{position:relative;aspect-ratio:1/1.02;border-radius:var(--rh);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.hero.split .ph img{width:100%;height:100%;object-fit:cover}
+.hero.split .ph .tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:#111;border-radius:16px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:75%}
+.hero.split .ph .tag b{display:block;font-size:17px;font-family:var(--fd)}
+@media(min-width:860px){.hero.split .g{grid-template-columns:1.05fr 1fr}.hero.split{padding:56px 0 72px}}
+/* hero: collage */
+.hero.collage{padding:26px 0 50px;background:var(--herobg)}
+.hero.collage .mos{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:clamp(300px,82vw,520px);margin-bottom:26px}
+.hero.collage .mos div{border-radius:var(--rh);overflow:hidden;position:relative;background:var(--tint)}
+.hero.collage .mos div:first-child{grid-row:span 2}
+.hero.collage .mos img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero.collage .mos div:hover img{transform:scale(1.05)}
+.hero.collage .mos .pr{position:absolute;right:8px;bottom:8px;background:var(--surf);color:var(--ink);font-weight:800;font-size:13px;border-radius:999px;padding:5px 10px}
+@media(min-width:860px){.hero.collage .g{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}.hero.collage .mos{order:2;margin:0}}
+/* hero: stack (big type + product rail) */
+.hero.stack{padding:36px 0 36px;background:var(--herobg)}
+.hero.stack h1{font-size:clamp(46px,13.5vw,110px);line-height:.95}
+.hero.stack .rail{margin-top:30px}
+.hero.stack .rail .it{width:150px;border-radius:var(--r);overflow:hidden;background:var(--surf);box-shadow:var(--sh);text-decoration:none;color:var(--ink)}
+.hero.stack .rail .it img{aspect-ratio:1;object-fit:cover;width:100%}
+.hero.stack .rail .it span{display:block;padding:8px 10px 10px;font-size:13px;font-weight:600;line-height:1.3}
+.hero.stack .rail .it b{display:block;color:var(--pri);font-family:var(--fd)}
+/* category chips w/ images */
+.cats{padding:22px 0 6px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:8px;width:84px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:600;text-align:center;line-height:1.25}
+.cat img{width:72px;height:72px;border-radius:var(--rcat);object-fit:cover;box-shadow:0 6px 16px -8px rgba(0,0,0,.4);border:3px solid var(--surf)}
+/* catalog */
+.tools{display:flex;gap:10px;margin-bottom:12px}
+.search{flex:1;display:flex;align-items:center;gap:8px;background:var(--surf);border:1.5px solid var(--line);border-radius:var(--rb);padding:0 14px;min-width:0}
+.search input{border:0;background:transparent;outline:0;padding:13px 0;width:100%;font-size:15px}
+.sort{border:1.5px solid var(--line);background:var(--surf);border-radius:var(--rb);padding:0 12px;font-size:14px;font-weight:600;max-width:42%}
+.tabs{position:sticky;top:64px;z-index:20;background:var(--bg);padding:10px 20px;margin:0 -20px 14px;border-bottom:1px solid var(--line2)}
+.dark .tabs{background:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1060px){.grid{grid-template-columns:repeat(4,1fr)}}
+.cgh{grid-column:1/-1;font:var(--fdw) 24px/1.1 var(--fd);margin:22px 0 2px;letter-spacing:var(--fdls);scroll-margin-top:140px}
+.cgh small{font:600 13px var(--fb);color:var(--muted);margin-left:6px;letter-spacing:0}
+.pc{position:relative;display:flex;flex-direction:column;background:var(--surf);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line2);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.pc:active{transform:scale(.985)}
+.pc .im{position:relative;aspect-ratio:var(--ar);overflow:hidden;background:var(--imgbg)}
+.pc .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pc:hover .im img{transform:scale(1.05)}
+.pc .bd{padding:11px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pc .nm{font-size:14px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ds{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ft{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px}
+.pc .pr{font:var(--fdw) 18px/1 var(--fd);color:var(--pricec)}
+.pc .ad{width:38px;height:38px;border-radius:var(--radd);border:0;background:var(--pri);color:var(--onpri);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;flex:none}
+.pc .fav{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;cursor:pointer;font-size:16px;color:#c0392b;z-index:2}
+.pc .badge{position:absolute;top:8px;left:8px;background:var(--acc);color:var(--onacc);font-size:11px;font-weight:800;padding:4px 8px;border-radius:999px;z-index:2}
+.pc .qn{position:absolute;bottom:8px;left:8px;background:var(--pri);color:var(--onpri);font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;display:none}
+.pc.inc .qn{display:block}
+/* card variants */
+.cv-overlay .pc .im{aspect-ratio:3/4}
+.cv-overlay .pc .bd{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff;padding-top:40px}
+.cv-overlay .pc .ds{color:rgba(255,255,255,.75)}
+.cv-overlay .pc .pr{color:#fff}
+.cv-row .grid{grid-template-columns:1fr}
+@media(min-width:760px){.cv-row .grid{grid-template-columns:1fr 1fr}}
+.cv-row .pc{flex-direction:row;align-items:stretch}
+.cv-row .pc .im{width:118px;aspect-ratio:auto;flex:none}
+.cv-row .pc .ds{-webkit-line-clamp:2}
+.cv-flat .pc{box-shadow:none;border:1.5px solid var(--line)}
+.cv-flat .pc .im{background:#fff;margin:8px;border-radius:calc(var(--r) - 6px)}
+.cv-flat .pc .im img{object-fit:contain;padding:8px}
+.cv-tall .pc{box-shadow:none;border:0;background:transparent;border-radius:0}
+.cv-tall .pc .im{aspect-ratio:3/4;border-radius:var(--r)}
+.cv-tall .pc .bd{padding:10px 2px 0}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+/* sheet / drawer */
+.shade{position:fixed;inset:0;background:rgba(10,10,12,.5);z-index:80;opacity:0;pointer-events:none;transition:.25s}
+.shade.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--surf);color:var(--ink);border-radius:26px 26px 0 0;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 -20px 60px rgba(0,0,0,.25);overscroll-behavior:contain}
+.sheet.on{transform:none}
+@media(min-width:760px){.sheet{left:50%;width:560px;margin-left:-280px;bottom:20px;border-radius:26px;max-height:88vh}}
+.sheet .grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:10px auto 0}
+.sheet .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--tint);cursor:pointer;font-size:18px;z-index:3;color:var(--ink)}
+.sheet .pad{padding:16px 20px 24px}
+.qv .im{aspect-ratio:1.15;overflow:hidden;background:var(--imgbg)}
+.qv .im img{width:100%;height:100%;object-fit:cover}
+.qv h3{font-size:24px;margin:4px 0 6px}
+.qv .pr{font:var(--fdw) 26px var(--fd);color:var(--pricec)}
+.qrow{display:flex;align-items:center;gap:12px;margin-top:16px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.qty button{width:42px;height:44px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--ink)}
+.qty b{min-width:26px;text-align:center}
+.opt{margin-top:14px}
+.opt label{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
+.opt .chips{display:flex;flex-wrap:wrap;gap:8px}
+.fld{display:block;margin-top:12px}
+
+.fld input,.fld select,.fld textarea{width:100%;border:1.5px solid var(--line);background:var(--bg2);border-radius:14px;padding:12px 14px;font-size:16px;outline:0}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--pri)}
+.seg{display:flex;background:var(--tint);border-radius:999px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:999px;padding:10px;font-weight:700;cursor:pointer;color:var(--ink)}
+.seg button.on{background:var(--surf);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+/* cart */
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line2)}
+.ci img{width:62px;height:62px;border-radius:14px;object-fit:cover;flex:none;background:var(--imgbg)}
+.ci .t{flex:1;min-width:0;font-size:14px;line-height:1.3}
+.ci .t b{display:block;font-weight:600}
+.ci .t small{color:var(--muted);display:block;margin-top:2px}
+.ci .qty button{width:34px;height:36px}
+.prog{background:var(--tint);border-radius:14px;padding:12px 14px;font-size:13.5px;font-weight:600;margin:12px 0}
+.prog .bar{height:7px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:8px}
+.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));border-radius:4px;transition:width .5s}
+.tot{display:flex;justify-content:space-between;font-size:15px;padding:4px 0}
+.tot.big{font:var(--fdw) 22px var(--fd);padding-top:10px}
+.ups .it{width:120px;background:var(--bg2);border-radius:14px;overflow:hidden;font-size:12px}
+.ups .it img{aspect-ratio:1;object-fit:cover;width:100%}
+.ups .it div{padding:6px 8px 8px;line-height:1.25}
+.ups .it button{margin-top:6px;width:100%;border:0;border-radius:999px;background:var(--pri);color:var(--onpri);font-weight:800;padding:6px;cursor:pointer}
+.days{display:flex;gap:8px}
+.days button{border:1.5px solid var(--line);background:var(--bg2);border-radius:14px;padding:8px 10px;min-width:64px;cursor:pointer;line-height:1.2;color:var(--ink)}
+.days button b{display:block;font-size:15px}
+.days button small{font-size:11px;color:var(--muted)}
+.days button.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.days button.on small{color:var(--onpri);opacity:.8}
+/* floating cart bar */
+.cbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--pri);color:var(--onpri);border-radius:999px;padding:8px 8px 8px 20px;display:flex;align-items:center;gap:12px;box-shadow:0 16px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1);cursor:pointer;max-width:560px;margin:0 auto}
+.cbar.on{transform:none}
+.cbar .t{flex:1;font-weight:700;font-size:15px;line-height:1.2}
+.cbar .t small{display:block;font-weight:600;font-size:12px;opacity:.8}
+.cbar b{background:var(--onpri);color:var(--pri);border-radius:999px;padding:11px 16px;font-size:15px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:55;width:56px;height:56px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(31,174,84,.7);transition:bottom .35s}
+.fab svg{width:30px;height:30px;fill:#fff}
+body.hascart .fab{bottom:86px}
+.toast{position:fixed;left:50%;top:76px;transform:translate(-50%,-20px);background:#111;color:#fff;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:120;opacity:0;pointer-events:none;transition:.3s;max-width:90%;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* info */
+.info{display:grid;gap:14px}
+@media(min-width:860px){.info{grid-template-columns:1fr 1fr}}
+.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.hours div.today{font-weight:800;color:var(--pri)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--pri)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--muted)}
+footer.ft{padding:40px 0 120px;background:var(--deep);color:var(--deepink);font-size:14px}
+footer.ft .nm{font:var(--fdw) 28px var(--fd)}
+footer.ft a{color:var(--deepink)}
+/* recently viewed / shared wishlist */
+.recent .it{width:96px;text-decoration:none;color:var(--ink);font-size:12px;line-height:1.25;cursor:pointer}
+.recent .it img{width:96px;height:96px;border-radius:16px;object-fit:cover;margin-bottom:6px}
+.wishbar{background:var(--acc);color:var(--onacc);padding:12px 20px;font-weight:700;text-align:center;display:none}
+/* motif */
+.motif{position:absolute;inset:0;pointer-events:none;opacity:var(--motifop);background-image:var(--motif);background-size:var(--motifsz)}
+/* thanks */
+.thx{text-align:center}
+.thx .big{font-size:56px}
+/* owner */
+.owner{background:#0f0f12;color:#f3f0ea;padding:70px 0 120px;font-size:16px}
+.owner .lead{font-size:18px;color:#d8d3ca;max-width:720px}
+.owner h2{font-family:var(--fd);font-size:clamp(32px,8vw,52px);color:#fff}
+.owner h3{font-family:var(--fd);font-size:24px;color:#fff;margin:44px 0 14px}
+.owner .pill{display:inline-block;background:#ffd166;color:#111;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.steps{display:grid;gap:12px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{background:#1b1b21;border-radius:20px;padding:18px}
+.steps b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ffd166;color:#111;margin-bottom:10px}
+.steps h4{margin:0 0 6px;font-size:17px;color:#fff}
+.steps p{margin:0;color:#b9b3a8;font-size:14.5px}
+.og{display:grid;gap:24px;align-items:center;margin-top:20px}
+@media(min-width:860px){.og{grid-template-columns:330px 1fr}}
+.phone{width:300px;max-width:100%;margin:0 auto;background:#0b141a;border-radius:34px;padding:12px;border:3px solid #2c2c33;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone .hd{display:flex;align-items:center;gap:10px;background:#1f2c33;border-radius:22px 22px 0 0;padding:12px;color:#e9edef;font-size:14px}
+.phone .hd i{width:34px;height:34px;border-radius:50%;background:var(--pri);display:grid;place-items:center;color:var(--onpri);font-style:normal;font-weight:800}
+.phone .bd{background:#0b141a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='1.2' fill='%23ffffff10'/%3E%3C/svg%3E");padding:14px 10px 18px;border-radius:0 0 22px 22px;min-height:300px}
+.phone .msg{background:#005c4b;color:#e9edef;border-radius:12px 0 12px 12px;padding:9px 11px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;margin-left:24px}
+.phone .msg small{display:block;text-align:right;color:#9fc5bb;font-size:10.5px;margin-top:4px}
+.ben{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ben li{display:flex;gap:12px;align-items:flex-start;color:#d8d3ca}
+.ben li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#1fae54;color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;margin-top:1px}
+.ben b{color:#fff}
+.feats{display:flex;flex-wrap:wrap;gap:8px}
+.feats span{background:#1b1b21;border:1px solid #2c2c33;border-radius:999px;padding:8px 13px;font-size:14px;color:#e9e4da}
+.tiers{display:grid;gap:14px}
+@media(min-width:760px){.tiers{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.tiers{grid-template-columns:repeat(4,1fr)}}
+.tier{background:#1b1b21;border:1.5px solid #2c2c33;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:6px;position:relative}
+.tier.hl{border-color:#ffd166;background:linear-gradient(180deg,#24211a,#1b1b21)}
+.tier .rib{position:absolute;top:-12px;left:20px;background:#ffd166;color:#111;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+.tier .tn{font-family:var(--fd);font-size:24px;color:#fff}
+.tier .td{color:#b9b3a8;font-size:14px}
+.tier .tp{font-family:var(--fd);font-size:40px;color:#ffd166;margin:6px 0}
+.tier ul{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px;color:#d8d3ca}
+.tier li::before{content:"• ";color:#ffd166}
+.tier .btn{margin-top:auto}
+.qrbox{display:flex;gap:18px;align-items:center;background:#1b1b21;border-radius:20px;padding:18px;flex-wrap:wrap}
+.qrbox img{width:120px;height:120px;border-radius:12px;background:#fff;padding:6px}
+.g>*,.cb>*,.finder>*,.box>*,.cardd>*,.info>*,.og>*,.split2>*{min-width:0}
+.fld>span{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px}
+.fld span{display:inline}
+
+.mono.wide{width:auto;height:42px;aspect-ratio:auto;padding:0;background:none}.mono.wide img{width:auto;height:42px;max-width:150px;object-fit:contain;border-radius:var(--rm)}
+.logo.lgw .nm{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero.full h1 em{color:color-mix(in srgb,var(--acc) 50%,#fff)!important}
+.t-kofe{--fs:"Caveat",cursive}
+/*mw*/.cupw>*,.db>*,.pt>*,.stamps>*{min-width:0}
+.db>*,.pt>*,.dbp{min-width:0}
+.t-kofe .hero h1 em{font-family:var(--fs);font-style:normal;font-weight:400;color:var(--acc);font-size:1.1em}
+.db{display:grid;gap:18px}
+@media(min-width:900px){.db{grid-template-columns:.9fr 1.2fr;align-items:center}}
+.cupw{display:grid;place-items:center;position:relative;min-height:330px}
+.cupw svg{width:230px;height:300px;overflow:visible;transition:transform .4s}
+.cupw .steam path{animation:stm 2.6s ease-in-out infinite;opacity:.0}
+.cupw .steam path:nth-child(2){animation-delay:.6s}.cupw .steam path:nth-child(3){animation-delay:1.2s}
+@keyframes stm{0%{opacity:0;transform:translateY(10px)}40%{opacity:.55}100%{opacity:0;transform:translateY(-26px)}}
+.cupw .lay{transition:all .5s cubic-bezier(.3,1.2,.5,1)}
+.cupw .tag{position:absolute;bottom:4px;background:var(--surf);border-radius:999px;padding:8px 16px;box-shadow:var(--sh);font-weight:800;display:flex;gap:10px;align-items:center}
+.cupw .tag b{font:var(--fdw) 22px var(--fd);color:var(--pri)}
+.dbp{background:var(--surf);border-radius:var(--rh);padding:20px;box-shadow:var(--sh)}
+.dbp h4{margin:14px 0 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.dbp h4:first-child{margin-top:0}
+.dbp .chips{display:flex;flex-wrap:wrap;gap:8px}
+.bases{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.bases button{flex:none;border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:8px 12px;cursor:pointer;color:var(--ink);font-weight:700;font-size:13px;text-align:left}
+.bases button small{display:block;color:var(--muted);font-weight:600}
+.bases button.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 10%,var(--surf))}
+.szs{display:flex;gap:10px;align-items:flex-end}
+.szs button{border:2px solid var(--line);background:var(--bg);border-radius:12px 12px 18px 18px;cursor:pointer;color:var(--ink);font-weight:800;display:grid;place-items:center}
+.szs button.on{border-color:var(--pri);background:var(--pri);color:var(--onpri)}
+.pt{display:grid;gap:18px}
+@media(min-width:900px){.pt{grid-template-columns:1fr 1fr;align-items:center}}
+.ptc{background:var(--surf);border-radius:var(--rh);padding:20px;box-shadow:var(--sh)}
+.ptc .tm{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.ptc .tm button{border:0;border-radius:14px;padding:14px 4px;background:var(--tint);cursor:pointer;color:var(--ink);font-weight:800;font-size:13px}
+.ptc .tm button b{display:block;font:var(--fdw) 24px var(--fd)}
+.ptc .tm button.on{background:var(--pri);color:var(--onpri)}
+.ptc .rdy{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--bg2);font-size:14px}
+.loy{background:var(--deep);color:var(--deepink);border-radius:var(--rh);padding:22px;position:relative;overflow:hidden}
+.loy::after{content:"☕";position:absolute;right:-12px;bottom:-30px;font-size:130px;opacity:.08}
+.loy h3{margin:0 0 4px;font:var(--fdw) 24px var(--fd)}
+.stamps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 8px}
+.stamps i{aspect-ratio:1;border-radius:50%;border:2px dashed rgba(255,255,255,.35);display:grid;place-items:center;font-style:normal;font-size:24px}
+.stamps i.on{border:0;background:var(--acc);animation:stp .5s cubic-bezier(.3,1.8,.5,1) both}
+.stamps i.gift{border-style:solid;border-color:var(--acc)}
+@keyframes stp{from{transform:scale(1.6) rotate(-20deg);opacity:0}}
+.logo .nm em{font-style:normal;color:var(--acc)}</style></head>
+<body class="t-kofe lt"><div class="demo"><span data-ru="Уважаемое руководство &lt;b&gt;Freya Coffee Bar&lt;/b&gt;, это &lt;b&gt;демо-сайт&lt;/b&gt;, подготовленный для вас.">Hörmətli <b>Freya Coffee Bar</b> rəhbərliyi, bu sizin üçün hazırladığımız <b>nümunə saytdır</b>.</span> <a href="#sahib"><span data-ru="Подробнее ↓">Ətraflı ↓</span></a></div>
+<div class="wishbar" id="wishbar"></div>
+<header class="top"><div class="wrap in"><a class="logo" href="#"><span class="mono">FC</span><span style="min-width:0"><span class="nm">Freya <em>Coffee Bar</em></span><span class="st" id="stat"></span></span></a>
+<div class="lang"><button data-l="az" class="on">AZ</button><button data-l="ru">RU</button></div><button class="cartb" id="cartbtn" aria-label="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><i id="ccount" style="display:none">0</i></button></div></header>
+<section class="hero stack"><div class="motif"></div><div class="wrap"><div class="eyb"><span lang="en">Freya Coffee Bar</span> · <span data-ru="Баку">Bakı</span></div><h1><span data-ru="Без очереди — &lt;em&gt;только&lt;/em&gt; вкус">Növbə yox, <em>yalnız</em> dad</span></h1><p class="sub"><span data-ru="Соберите свой напиток и заберите без очереди.">İçkinizi özünüz yığın: ölçü, süd, şirə. Yolda sifariş edin, gələndə hazır olsun.</span></p><div class="cta"><a class="btn a" href="#icki"><span data-ru="Собрать напиток">İçkini yığ</span></a><a class="btn o" href="#katalog"><span data-ru="Меню">Menyu</span></a></div><div class="facts"><span>🕘 08:00–23:00</span><span><span data-ru="⏱ Без очереди">⏱ Növbəsiz götürmə</span></span><span>✨ 60+ <span data-ru="напитков и десертов">içki və desert</span></span></div><div class="hs rail"><a class="it" href="#katalog" data-id="448fa0c38f3360acf9cd0d6b"><img src="img/448fa0c38f3360acf9cd0d6b.jpg" alt=""><span>Dondurma<b>4.9 ₼</b></span></a><a class="it" href="#katalog" data-id="5fd075123a79304c7bfc3fe9"><img src="img/5fd075123a79304c7bfc3fe9.jpg" alt=""><span>Sezar sendviç<b>12.5 ₼</b></span></a><a class="it" href="#katalog" data-id="e8b1b05a1e531b5114cd90fb"><img src="img/e8b1b05a1e531b5114cd90fb.jpg" alt=""><span>Sezar sendviç<b>12.5 ₼</b></span></a><a class="it" href="#katalog" data-id="fb5ff494122c322c2af88a4a"><img src="img/fb5ff494122c322c2af88a4a.jpg" alt=""><span>Dondurma 210 qr (3 Top)<b>12 ₼</b></span></a><a class="it" href="#katalog" data-id="a9faed7dd5fe08bc0880dca0"><img src="img/a9faed7dd5fe08bc0880dca0.jpg" alt=""><span>Püstə Siçanı<b>11.4 ₼</b></span></a><a class="it" href="#katalog" data-id="f9f6d48754f5dd6427fb0115"><img src="img/f9f6d48754f5dd6427fb0115.jpg" alt=""><span>Manqo Mus<b>10.4 ₼</b></span></a><a class="it" href="#katalog" data-id="350c9dd3cff036c681937691"><img src="img/350c9dd3cff036c681937691.jpg" alt=""><span>Lotus Berliner<b>3.4 ₼</b></span></a><a class="it" href="#katalog" data-id="81a7642f66705472ce94d63a"><img src="img/81a7642f66705472ce94d63a.jpg" alt=""><span>Nutella Berliner<b>3.4 ₼</b></span></a><a class="it" href="#katalog" data-id="6706b273ca64fe82ac6b53d1"><img src="img/6706b273ca64fe82ac6b53d1.jpg" alt=""><span>Vanil Kremi Berliner<b>3.4 ₼</b></span></a><a class="it" href="#katalog" data-id="5fd075123a79304c7bfc3fe9"><img src="img/5fd075123a79304c7bfc3fe9.jpg" alt=""><span>Sezar sendviç<b>12.5 ₼</b></span></a><a class="it" href="#katalog" data-id="2d08bfcee2927e26d9073654"><img src="img/2d08bfcee2927e26d9073654.jpg" alt=""><span>Dubai Crunch<b>10.3 ₼</b></span></a></div></div></section><div id="againw" style="display:none" class="wrap"><div class="card-s" style="padding:14px 16px;margin:18px 0 0;display:flex;align-items:center;gap:12px"><span style="font-size:26px">↻</span><div style="flex:1;font-weight:700"><span data-ru="Повторите прошлый заказ">Əvvəlki sifarişinizi təkrarlayın</span></div><button class="btn p sm" id="again"><span data-ru="Повторить">Təkrarla</span></button></div></div>
+<section class="cats"><div class="wrap"><div class="hs"><a class="cat" href="#cg0" data-cat="0"><img loading="lazy" src="img/448fa0c38f3360acf9cd0d6b.jpg" alt="">Xəbərlər</a><a class="cat" href="#cg1" data-cat="1"><img loading="lazy" src="img/65703c55e52cd8176af166b8.jpg" alt="">İsti qəhə</a><a class="cat" href="#cg2" data-cat="2"><img loading="lazy" src="img/e8b1b05a1e531b5114cd90fb.jpg" alt="">Sendviçler</a><a class="cat" href="#cg3" data-cat="3"><img loading="lazy" src="img/65703c55e52cd8176af166c9.jpg" alt="">Desert</a><a class="cat" href="#cg4" data-cat="4"><img loading="lazy" src="img/f9323330863dc7627769a653.jpg" alt="">kruvasan</a><a class="cat" href="#cg5" data-cat="5"><img loading="lazy" src="img/65703c55e52cd8176af166c5.jpg" alt="">Sozlu qəhə</a><a class="cat" href="#cg6" data-cat="6"><img loading="lazy" src="img/caaeb205df49fc03fbc453c5.jpg" alt="">Frappe</a><a class="cat" href="#cg7" data-cat="7"><img loading="lazy" src="img/65703c55e52cd8176af166d2.jpg" alt="">Limonad</a><a class="cat" href="#cg8" data-cat="8"><img loading="lazy" src="img/65703c55e52cd8176af166bf.jpg" alt="">ÇAY</a><a class="cat" href="#cg9" data-cat="9"><img loading="lazy" src="img/65703c55e52cd8176af166d7.jpg" alt="">Süddən şeykə</a><a class="cat" href="#cg10" data-cat="10"><img loading="lazy" src="img/251fcf2afc416f8b94cf4f00.jpg" alt="">Matcha Bar</a><a class="cat" href="#cg11" data-cat="11"><img loading="lazy" src="img/8df8cb4218f3d9fefee098b6.jpg" alt="">Dubay şokoladı</a><a class="cat" href="#cg12" data-cat="12"><img loading="lazy" src="img/ea5b2e111c535131ca8f3990.jpg" alt="">Şüşə İçki</a></div></div></section>
+<section class="sec" id="icki"><div class="motif"></div><div class="wrap">
+<div class="sec-h rv "><div><span class="kicker"><span data-ru="Конструктор напитка">İçki qurucusu</span></span><h2><span data-ru="Соберите кофе на свой вкус">Qəhvənizi öz zövqünüzə yığın</span></h2><p><span data-ru="Выберите напиток, размер, молоко, сироп и шот — чашка наполняется на глазах.">İçkini, ölçünü, südü, şirəni və əlavə shot-u seçin: fincan gözünüzün qarşısında dolur, qiymət dərhal hesablanır.</span></p></div></div>
+<div class="db"><div class="cupw rv"><svg viewBox="0 0 230 300" id="cup"><defs><clipPath id="cc"><path d="M40 70 L190 70 L172 272 Q170 285 156 285 L74 285 Q60 285 58 272 Z"/></clipPath></defs>
+<g class="steam" fill="none" stroke="var(--muted)" stroke-width="5" stroke-linecap="round"><path d="M90 50 q-10 -16 0 -30"/><path d="M115 46 q-10 -16 0 -30"/><path d="M140 50 q-10 -16 0 -30"/></g>
+<g clip-path="url(#cc)"><rect x="0" y="0" width="230" height="300" fill="#fff" opacity=".55"/><rect class="lay" id="lsy" x="0" width="230"/><rect class="lay" id="lco" x="0" width="230"/><rect class="lay" id="lmk" x="0" width="230"/><rect class="lay" id="lfo" x="0" width="230"/>
+<g id="ice" fill="rgba(255,255,255,.75)" stroke="rgba(160,200,230,.9)" stroke-width="2"><rect x="70" y="110" width="34" height="30" rx="6" transform="rotate(-12 87 125)"/><rect x="120" y="130" width="32" height="30" rx="6" transform="rotate(14 136 145)"/><rect x="92" y="170" width="30" height="28" rx="6" transform="rotate(-6 107 184)"/></g></g>
+<path d="M40 70 L190 70 L172 272 Q170 285 156 285 L74 285 Q60 285 58 272 Z" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
+<rect x="30" y="58" width="170" height="16" rx="8" fill="var(--pri)"/><rect x="70" y="150" width="90" height="56" rx="10" fill="var(--surf)" opacity=".9"/><text x="115" y="184" text-anchor="middle" font-size="16" font-weight="800" fill="var(--pri)" style="font-family:var(--fd)">Freya Coffee</text></svg>
+<div class="tag"><span id="dnm"></span><b id="dpr"></b></div></div>
+<div class="dbp rv"><h4><span data-ru="Напиток">İçki</span></h4><div class="bases" id="bases"></div>
+<h4><span data-ru="Размер">Ölçü</span></h4><div class="szs" id="szs"></div>
+<h4><span data-ru="Молоко">Süd</span></h4><div class="chips" id="mk"></div>
+<h4><span data-ru="Сироп">Şirə</span></h4><div class="chips" id="sy"></div>
+<h4><span data-ru="Доп. шот (+1.50 ₼)">Əlavə espresso shot (+1.50 ₼)</span></h4><div style="display:flex;align-items:center;gap:12px"><button class="btn o sm" data-sh="-1">−</button><b id="shv" style="font-size:22px">0</b><button class="btn o sm" data-sh="1">+</button></div>
+<button class="btn p full" id="dadd" style="margin-top:16px">☕ <span data-ru="В корзину">Səbətə at</span></button><p class="note-s" style="margin-top:8px"><span data-ru="Цены добавок — пример.">Əlavələrin qiymətləri nümunədir.</span></p></div></div></div></section><section class="sec tint" id="gotur"><div class="wrap"><div class="sec-h rv "><div><span class="kicker"><span data-ru="Без очереди">Növbəsiz götür</span></span><h2><span data-ru="Закажите по дороге — к приходу будет готово">Yolda sifariş edin, gələndə hazır olsun</span></h2><p><span data-ru="Выберите, когда придёте — приготовим к этому времени.">Nə vaxt gələcəyinizi seçin, içkiniz dəqiq o vaxta hazırlanır.</span></p></div></div>
+<div class="pt"><div class="ptc rv"><b><span data-ru="Когда придёте?">Nə vaxt gələcəksiniz?</span></b><div class="tm" id="ptm"><button data-t="0"><b>10</b><span data-ru="мин">dəq</span></button><button data-t="1" class="on"><b>15</b><span data-ru="мин">dəq</span></button><button data-t="2"><b>20</b><span data-ru="мин">dəq</span></button><button data-t="3"><b>30</b><span data-ru="мин">dəq</span></button></div><div class="rdy" id="rdy"></div></div>
+<div class="loy rv"><small style="letter-spacing:.16em;text-transform:uppercase;opacity:.7"><span data-ru="Карта лояльности · пример">Sadiqlik kartı · nümunə</span></small><h3><span data-ru="Каждый 8-й кофе — в подарок">Hər 8-ci qəhvə hədiyyə</span></h3><div class="stamps" id="stamps"></div><small style="opacity:.75"><span data-ru="Собрано:">Toplanıb:</span> <b id="lcnt"></b>/7 · <span data-ru="штамп за каждый заказ">hər sifarişdə avtomatik möhür</span></small></div></div></div></section><section class="sec cv-row" id="katalog"><div class="wrap">
+<div class="sec-h rv"><div><span class="kicker"><span data-ru="Меню">Menyu</span></span><h2><span data-ru="Всё меню">Bütün menyu</span></h2><p><span data-ru="Нажмите на напиток — выберите размер и молоко.">İçkiyə toxunun: ölçü və süd seçin.</span></p></div><button class="btn o sm" id="wishshare" style="display:none">♥ <span data-ru="Поделиться избранным">İstək siyahısını paylaş</span></button></div>
+<div class="tools"><label class="search">🔍<input id="q" placeholder="Axtar: latte, kruasan, matcha..." data-ruph="Поиск: латте, круассан..."></label><select class="sort" id="sort"><option value="rec" data-ru="Рекомендуем">Tövsiyə</option><option value="lo" data-ru="↑ Дешевле">↑ Ucuzdan</option><option value="hi" data-ru="↓ Дороже">↓ Bahadan</option></select></div>
+<div class="tabs"><div class="hs" id="tabs"><button class="chip on" data-k="all"><span data-ru="Все">Hamısı</span></button><button class="chip" data-k="fav">♥ <span data-ru="Избранное">Seçilmişlər</span></button><button class="chip" data-k="0">Xəbərlər</button><button class="chip" data-k="1">İsti qəhə</button><button class="chip" data-k="2">Sendviçler</button><button class="chip" data-k="3">Desert</button><button class="chip" data-k="4">kruvasan</button><button class="chip" data-k="5">Sozlu qəhə</button><button class="chip" data-k="6">Frappe</button><button class="chip" data-k="7">Limonad</button><button class="chip" data-k="8">ÇAY</button><button class="chip" data-k="9">Süddən şeykə</button><button class="chip" data-k="10">Matcha Bar</button><button class="chip" data-k="11">Dubay şokoladı</button><button class="chip" data-k="12">Şüşə İçki</button></div></div>
+<div class="grid" id="grid"></div></div></section><section class="sec" id="seenw" style="display:none;padding-top:0"><div class="wrap"><h3 style="font-size:22px;margin-bottom:12px"><span data-ru="Вы недавно смотрели">Son baxdıqlarınız</span></h3><div class="hs recent" id="seen"></div></div></section><section class="sec tint" id="elaqe"><div class="wrap"><div class="sec-h rv"><div><span class="kicker"><span data-ru="Как нас найти">Bizi tapın</span></span><h2><span data-ru="Адрес и часы работы">Ünvan və iş saatları</span></h2></div></div>
+<div class="info"><div class="card-s rv" style="padding:22px"><h3 style="font-size:22px">📍 186 ave. Huseyn Javid</h3><p class="muted" style="margin:6px 0 16px"><span data-ru="Приходите, отдыхайте.">Gəlin, oturun, dincəlin.</span></p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn p sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Freya%20Coffee%20Bar%20186%20ave.%20Huseyn%20Javid%20Bak%C4%B1">Google Maps</a><a class="btn o sm" target="_blank" rel="noopener" href="https://waze.com/ul?q=186%20ave.%20Huseyn%20Javid%20Bak%C4%B1">Waze</a><a class="btn o sm" href="tel:+994516494754">📞 <span data-ru="Позвонить">Zəng et</span></a></div>
+<div class="hours" style="margin-top:18px"><div data-day="monday"><span data-ru="Понедельник">Bazar ertəsi</span><b>08:00–23:00</b></div><div data-day="tuesday"><span data-ru="Вторник">Çərşənbə axşamı</span><b>08:00–23:00</b></div><div data-day="wednesday"><span data-ru="Среда">Çərşənbə</span><b>08:00–23:00</b></div><div data-day="thursday"><span data-ru="Четверг">Cümə axşamı</span><b>08:00–23:00</b></div><div data-day="friday"><span data-ru="Пятница">Cümə</span><b>08:00–23:00</b></div><div data-day="saturday"><span data-ru="Суббота">Şənbə</span><b>08:00–23:00</b></div><div data-day="sunday"><span data-ru="Воскресенье">Bazar</span><b>08:00–23:00</b></div></div></div>
+<div class="card-s faq rv" style="padding:8px 22px 18px"><h3 style="font-size:22px;margin-top:14px"><span data-ru="Частые вопросы">Tez-tez verilən suallar</span></h3><details><summary><span data-ru="Когда будет готово?">Sifarişi nə vaxt hazır edirsiniz?</span></summary><p><span data-ru="К выбранному времени.">Seçdiyiniz vaxta: 10, 15, 20 və ya 30 dəqiqəyə.</span></p></details><details><summary><span data-ru="Есть растительное молоко?">Bitki südü varmı?</span></summary><p><span data-ru="Да.">Bəli, içkiyə toxunub süd növünü seçin.</span></p></details><details><summary><span data-ru="Доставляете в офис?">Ofisə çatdırırsınız?</span></summary><p><span data-ru="Да.">Bəli, səbətdə “Çatdırılma” seçin, rayonu göstərin.</span></p></details><details><summary><span data-ru="Как работает карта?">Sadiqlik kartı necə işləyir?</span></summary><p><span data-ru="Каждый заказ — штамп, 8-й кофе в подарок (пример).">Hər sifariş bir möhürdür, 7 möhürdən sonra 8-ci qəhvə hədiyyə (nümunə proqram).</span></p></details></div></div></div></section><footer class="ft"><div class="wrap"><div class="nm">Freya Coffee Bar</div><p style="opacity:.75;max-width:520px"><span data-ru="Кофе, десерты и приятные моменты.">Qəhvə, desert və xoş anlar.</span></p>
+<p>📍 186 ave. Huseyn Javid · 🕘 08:00–23:00<br>📞 <a href="tel:+994516494754">+994 51 649 47 54</a></p><p class="tiny" style="opacity:.5">© 2026 Freya Coffee Bar</p></div></footer><section class="owner" id="sahib"><div class="wrap">
+<span class="pill">Freya Coffee Bar rəhbərliyi üçün izah</span>
+<h2>Bu sayt nədir?</h2>
+<p class="lead">Bu, <b style="color:#fff">Freya Coffee Bar üçün xüsusi hazırladığımız nümunə saytdır.</b> Kataloqda sizin real məhsullarınız, şəkilləriniz və qiymətləriniz var. Dizayn və rənglər də sizin üslubunuza uyğun seçilib. Sayt hələ heç yerdə yayımlanmayıb, onu yalnız siz görürsünüz.</p>
+<p class="lead">Bəyənsəniz, sayt <b style="color:#fff">öz domeninizdə (məsələn, freyacoffeebar.az)</b> açılacaq. Müştəriləriniz Instagram-dakı linkdən, vitrindəki QR koddan və ya Google-dan girib birbaşa sizdən sifariş verəcək.</p>
+<h3>Necə işləyir?</h3>
+<div class="steps"><div><b>1</b><h4>Müştəri saytı açır</h4><p>Instagram-dakı linkdən, QR koddan və ya Google-da “Freya Coffee Bar” yazaraq.</p></div>
+<div><b>2</b><h4>Qəhvəsini yığır</h4><p>İçkini, ölçünü, südü və şirəni seçir, fincan gözünün qarşısında dolur. 15 dəqiqəyə hazır olsun deyir.</p></div>
+<div><b>3</b><h4>Sifariş sizə gəlir</h4><p>“Sifariş et” düyməsini basır, sifariş WhatsApp-ınıza hazır mesaj kimi düşür. Siz sadəcə təsdiqləyirsiniz.</p></div></div>
+<div class="og"><div class="phone"><div class="hd"><i>FC</i><div>Yeni müştəri<br><small style="color:#8696a0">WhatsApp</small></div></div><div class="bd"><div class="msg">🛍 Yeni sifariş #A7K2
+Freya Coffee Bar saytından
+━━━━━━━━━━
+1) Latte (L, bitki südü, karamel) × 2 — 20.6 ₼
+━━━━━━━━━━
+Cəmi: 20.6 ₼
+
+🏬 Gəlib götürəcəm
+⏱ 15 dəqiqəyə hazır olsun
+👤 Nərmin<small>21:14 ✓✓</small></div></div></div>
+<div><h3 style="margin-top:0">Sifariş WhatsApp-ınıza belə gələcək</h3><p class="lead" style="font-size:16px">Solda real nümunədir: müştərinin seçdiyi hər şey bir mesajda, nömrəsi ilə gəlir. Telefonda uzun-uzun soruşmağa, səhv başa düşməyə ehtiyac qalmır.</p>
+<h3 style="font-size:20px">Sizin üçün faydası</h3><ul class="ben"><li><span><b>Komissiya yoxdur:</b> saytdan gələn sifarişə heç kim faiz kəsmir, bütün məbləğ sizə qalır.</span></li><li><span><b>Müştəri sizin olur:</b> nömrəsi sizdə qalır, bayramlarda və yeniliklərdə özünüz yaza bilərsiniz.</span></li><li><span><b>Google-da tapılırsınız:</b> “Bakıda qəhvə” axtaranlar sizin saytınıza düşə bilər.</span></li><li><span><b>Gecə də sifariş qəbul olunur:</b> siz bağlı olanda belə müştəri sifarişini yazıb göndərir, səhər cavab verirsiniz.</span></li><li><span><b>Instagram üçün ideal:</b> profildəki tək link bütün kataloqu, qiymətləri və sifarişi bir yerdə göstərir.</span></li></ul></div></div>
+<h3>Bu saytda müştəri üçün nələr var?</h3><div class="feats"><span>☕ İçki qurucusu: fincan canlı dolur</span><span>📏 Ölçü, süd, şirə, əlavə shot</span><span>⏱ Növbəsiz götürmə: “15 dəqiqəyə hazır olsun”</span><span>🎟 Sadiqlik kartı (hər 8-ci qəhvə)</span><span>🧾 Sifariş WhatsApp-a dəqiq reseptlə gəlir</span><span>🛒 Səbət və WhatsApp sifarişi</span><span>🚚 Rayona görə çatdırılma qiyməti</span><span>🕑 Gün və saat seçimi</span><span>🎁 Hədiyyə kimi göndərmək</span><span>♥ Seçilmişlər və istək siyahısı</span><span>↻ Sifarişi bir kliklə təkrarlamaq</span><span>🔍 Axtarış və qiymətə görə sıralama</span><span>🕘 “Açıqdır / Bağlıdır” statusu</span><span>📍 Google Maps və Waze</span><span>🌐 Azərbaycan və rus dili</span></div>
+<h3>Hədiyyə: vitrin və qablaşdırma üçün QR kod</h3><div class="qrbox"><img src="qr.png" alt="QR"><div style="flex:1;min-width:200px"><p style="margin:0 0 12px;color:#d8d3ca">Çap edib vitrinə, kassaya və ya qablaşdırmaya yapışdırırsınız. Müştəri telefonla skan edir, saytınız açılır.</p><a class="btn w sm" href="qr.png" download="freya-coffee-bar-qr.png">QR kodu yüklə</a></div></div>
+<h3>Bu sayt sizin olsun: tariflər</h3>
+<p class="lead" style="font-size:16px">Bütün tariflərdə: <b style="color:#fff">1 il domen və hostinq</b>, telefona uyğun dizayn, kataloq və qiymətlər sizinlə birlikdə yoxlanılır. Sayt <b style="color:#fff">2 həftədən başlayan müddətdə</b> tam hazır təhvil verilir. Dizayn və funksiyalar istəyinizə uyğun dəyişdirilə bilər.</p>
+<div class="tiers"><div class="tier "><b class="tn">Başlanğıc</b><span class="td">Sadə vizit kartı sayt</span><span class="tp">150 ₼</span><ul><li>1 səhifəlik sayt</li><li>Kataloq və şəkillər (30 məhsula qədər)</li><li>WhatsApp və zəng düyməsi</li><li>Ünvan xəritədə, iş saatları</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Freya%20Coffee%20Bar%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Ba%C5%9Flan%C4%9F%C4%B1c%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier "><b class="tn">Standart</b><span class="td">Onlayn sifariş qəbul edən sayt</span><span class="tp">300 ₼</span><ul><li>Başlanğıcdakı hər şey</li><li>Tam kataloq: kateqoriyalar, axtarış</li><li>Səbət, sifariş WhatsApp-a gəlir</li><li>“Açıqdır / Bağlıdır” statusu</li><li>Google üçün SEO, QR kod</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Freya%20Coffee%20Bar%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Standart%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier hl"><span class=rib>Bu demo bu tarifdir</span><b class="tn">Premium</b><span class="td">Bu demodakı sayt</span><span class="tp">600 ₼</span><ul><li>Standartdakı hər şey</li><li>İçki qurucusu (animasiyalı fincan)</li><li>Növbəsiz götürmə vaxtı</li><li>Sadiqlik kartı</li><li>2 dil: Azərbaycan və rus</li><li>Rayona görə çatdırılma, saat seçimi</li><li>Seçilmişlər, istək siyahısı, sifarişi təkrarlama</li></ul><a class="btn a full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Freya%20Coffee%20Bar%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Premium%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier "><b class="tn">Biznes</b><span class="td">Tam idarə olunan sayt</span><span class="tp">900 ₼</span><ul><li>Premiumdakı hər şey</li><li>Kataloq və qiymətləri özünüz dəyişirsiniz (idarə paneli)</li><li>Google Xəritələrdə biznes profili</li><li>3 ay texniki dəstək və dəyişikliklər</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Freya%20Coffee%20Bar%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Biznes%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div></div>
+<p style="color:#b9b3a8;margin-top:18px">Düymələr WhatsApp-ı açır. Hansı tarifin sizə uyğun olduğunu bilmirsinizsə, yazın, birlikdə seçək.</p>
+</div></section>
+<div class="shade" id="shade"></div><div class="sheet qv" id="qv"><button class="x">✕</button><div id="qvb"></div></div><div class="sheet" id="cart"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:28px"><span data-ru="Корзина">Səbət</span></h3>
+<div id="clist"></div><div id="cform">
+<div class="prog" id="prog"></div>
+<div id="upsw"><b style="font-size:14px"><span data-ru="Добавьте ещё">Bunu da əlavə edin</span></b><div class="hs ups" id="ups" style="margin-top:8px"></div></div>
+<div class="seg" id="modeseg" style="margin-top:16px"><button data-m="del">🚚 <span data-ru="Доставка">Çatdırılma</span></button><button data-m="pick">🏬 <span data-ru="Самовывоз">Gəlib götürürəm</span></button></div>
+<div id="addrw"><label class="fld"><span><span data-ru="Район">Rayon</span> <small class="muted">(<span data-ru="цены — пример">qiymətlər nümunədir</span>)</small></span><select id="odist"></select></label>
+<label class="fld"><span><span data-ru="Адрес">Ünvan</span></span><input id="oaddr" placeholder="Küçə, ev, mənzil" data-ruph="Улица, дом, квартира"></label></div>
+<div class="fld"><span><span data-ru="День">Gün</span></span><div class="hs days" id="days"></div></div>
+<label class="fld"><span><span data-ru="Время">Saat</span></span><select id="slot"></select></label>
+<label class="fld"><span><span data-ru="Ваше имя">Adınız</span></span><input id="oname" placeholder="Məs: Rəşad" data-ruph="Напр.: Рашад"></label>
+
+<label style="display:flex;gap:10px;align-items:center;margin-top:14px;font-weight:700"><input type="checkbox" id="gift" style="width:20px;height:20px"> 🎁 <span data-ru="Отправить как подарок">Hədiyyə kimi göndərilsin</span></label>
+<div id="giftw" style="display:none"><label class="fld"><span><span data-ru="Кому (имя)">Kimə (ad)</span></span><input id="gto" placeholder="Məs: Leyla" data-ruph="Напр.: Лейла"></label><label class="fld"><span><span data-ru="Номер получателя">Alanın nömrəsi</span></span><input id="gph" type="tel" placeholder="+994"></label>
+<label class="fld"><span><span data-ru="Текст открытки">Açıqcaya yazı</span></span><textarea id="gmsg" rows="2" placeholder="Məs: Ad günün mübarək!" data-ruph="Напр.: С днём рождения!"></textarea></label>
+<label style="display:flex;gap:10px;align-items:center;margin-top:10px"><input type="checkbox" id="ganon" style="width:18px;height:18px"> <span data-ru="Не называть отправителя (сюрприз)">Adımı demədən çatdırın (sürpriz)</span></label></div>
+<label class="fld"><span><span data-ru="Комментарий">Qeyd</span></span><textarea id="onote" rows="2" placeholder="Məs: şəkərsiz" data-ruph="Напр.: без сахара"></textarea></label>
+<div style="margin-top:16px"><div class="tot"><span><span data-ru="Товары">Məhsullar</span></span><b id="subv"></b></div><div class="tot" id="feerow"><span><span data-ru="Доставка">Çatdırılma</span></span><b id="feev"></b></div><div class="tot big"><span><span data-ru="Итого">Cəmi</span></span><span id="totv"></span></div></div>
+<button class="btn wa full" id="checkout" style="margin-top:14px;padding:17px"><svg width=22 height=22 fill=#fff viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg> <span data-ru="Заказать в WhatsApp">WhatsApp ilə sifariş et</span></button>
+<p class="tiny muted" style="text-align:center;margin:10px 0 0"><span data-ru="Заказ откроется готовым сообщением в WhatsApp">Sifariş hazır mesaj kimi WhatsApp-da açılır, sadəcə göndərin</span></p></div></div></div><div class="sheet" id="thx"><div class="grab"></div><button class="x">✕</button><div class="pad thx"><div class="big">🎉</div><h3 style="font-size:28px"><span data-ru="Спасибо!">Təşəkkür edirik!</span></h3><p><span data-ru="Ваш заказ">Sifarişiniz</span> <b id="thxno"></b> <span data-ru="готов в WhatsApp. Отправьте, мы скоро ответим.">WhatsApp-da hazırdır. Göndərin, tezliklə cavab verəcəyik.</span></p><button class="btn p full" onclick="closeSheets()"><span data-ru="Закрыть">Bağla</span></button></div></div>
+<div class="cbar" id="cbar"><div class="t" id="cbt"></div><b id="cbs"></b></div>
+<a class="fab" href="https://wa.me/994516494754" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a><div class="toast" id="toast"></div>
+<script>const C={"slug": "freya-coffee-bar", "name": "Freya Coffee Bar", "phone": "994516494754", "type": "kofe", "addr": "186 ave. Huseyn Javid", "sched": [{"day": "monday", "t": "08:00–23:00"}, {"day": "tuesday", "t": "08:00–23:00"}, {"day": "wednesday", "t": "08:00–23:00"}, {"day": "thursday", "t": "08:00–23:00"}, {"day": "friday", "t": "08:00–23:00"}, {"day": "saturday", "t": "08:00–23:00"}, {"day": "sunday", "t": "08:00–23:00"}], "cats": [{"name": "Xəbərlər", "items": [{"id": "448fa0c38f3360acf9cd0d6b", "n": "Dondurma", "p": 4.9, "d": "", "i": "img/448fa0c38f3360acf9cd0d6b.jpg"}, {"id": "350c9dd3cff036c681937691", "n": "Lotus Berliner", "p": 3.4, "d": "335 kkal Lotus Berliner — kremli Lotus biskvit karameli ilə doldurulmuş və üzərinə əzilmiş Lotus qırıntıları ilə doldurulmuş yumşaq və tüklü pişi. Hər dişləmədə", "i": "img/350c9dd3cff036c681937691.jpg"}, {"id": "81a7642f66705472ce94d63a", "n": "Nutella Berliner", "p": 3.4, "d": "226 Kkal. Çöldə xırtıldayan, içi zəngin Nutella ilə doludur. Hər dişləmədə saf şokolad ləzzəti.", "i": "img/81a7642f66705472ce94d63a.jpg"}, {"id": "6706b273ca64fe82ac6b53d1", "n": "Vanil Kremi Berliner", "p": 3.4, "d": "170 Kkal. Klassik və zərif – məxmər kimi vanil kremi ilə doldurulmuş, yastıq kimi yumşaq xəmirə bükülmüşdür. Zamansız bir müalicə.", "i": "img/6706b273ca64fe82ac6b53d1.jpg"}, {"id": "5fd075123a79304c7bfc3fe9", "n": "Sezar sendviç", "p": 12.5, "d": "", "i": "img/5fd075123a79304c7bfc3fe9.jpg"}, {"id": "2d08bfcee2927e26d9073654", "n": "Dubai Crunch", "p": 10.3, "d": "844,5 kkal. Püstə kremi, künefe, dondurma və soyuqla doldurulmuş xırıltılı şokolad stəkanı – ilk qurtumdan təhlükəli dərəcədə asılılıq yaradır. Bu ləzzət ancaq", "i": "img/2d08bfcee2927e26d9073654.jpg"}, {"id": "fb5ff494122c322c2af88a4a", "n": "Dondurma 210 qr (3 Top)", "p": 12.0, "d": "", "i": "img/fb5ff494122c322c2af88a4a.jpg"}]}, {"name": "İsti qəhə", "items": [{"id": "65703c55e52cd8176af166b8", "n": "Americano", "p": 5.3, "d": "11 Kkal. Klassik, möhkəm ləzzət üçün zəngin qəhvə və isti suyun mükəmməl qarışığı olan isti Americano-dan dadın.", "i": "img/65703c55e52cd8176af166b8.jpg"}, {"id": "65703c55e52cd8176af166b9", "n": "Latte", "p": 6.3, "d": "151 Kkal. Zəngin kofe və qaymaqlı südün mükəmməl qarışığı olan isti Latte-də əylənin. Hər qurtumda istilikdən həzz alın!", "i": "img/65703c55e52cd8176af166b9.jpg"}, {"id": "65703c55e52cd8176af166ba", "n": "Kapuçino", "p": 6.3, "d": "130 Kkal. Zəngin qəhvə, qaymaqlı süd və hamar süd köpüyü ilə ustalıqla dəmlənmiş isti Cappuccino-dan dadın.", "i": "img/65703c55e52cd8176af166ba.jpg"}, {"id": "65703c55e52cd8176af166bb", "n": "Mocha", "p": 6.8, "d": "283 Kkal. Tam qəhvə, qaymaqlı süd və ləzzətli şokoladın zəngin qarışığı olan isti Mocha-dan dadın.", "i": "img/65703c55e52cd8176af166bb.jpg"}, {"id": "65703c55e52cd8176af166bc", "n": "Raf", "p": 6.8, "d": "250 Kkal. Qəhvə, qaymaq və südün zəngin qarışığı olan isti Raf Qəhvəmizdən ləzzət alın.", "i": "img/65703c55e52cd8176af166bc.jpg"}, {"id": "65703c55e52cd8176af166bd", "n": "Çay çay latte", "p": 6.1, "d": "181 Kkal. Aromatik çay tozu və qaymaqlı südün qarışığı olan Chai Tea Latte ilə isti xidmət edin. Qəhvə həvəskarları üçün mükəmməldir!", "i": "img/65703c55e52cd8176af166bd.jpg"}, {"id": "65703c55e52cd8176af166be", "n": "İsti şokolad", "p": 6.1, "d": "311 Kkal. Zəngin şokolad və qaymaqlı südlə ustalıqla qarışdırılmış rahat bir fincan isti şokoladdan həzz alın. Soyuq günlər üçün mükəmməldir!", "i": "img/65703c55e52cd8176af166be.jpg"}, {"id": "657043f333974e791f41a998", "n": "Karamel Makyato", "p": 7.3, "d": "214 Kkal. Zəngin qəhvə, qaymaqlı süd köpüyü və şirin karamelin mükəmməl qarışığı olan isti Caramel Macchiato-da əylənin.", "i": "img/657043f333974e791f41a998.jpg"}, {"id": "65704410e749d31ddb304583", "n": "Düz Ağ", "p": 6.8, "d": "140 Kkal. Möhkəm qəhvə və qaymaqlı süd köpüyünün harmonik qarışığı olan isti Flat White-dan dadın. Qəhvə həvəskarları üçün mükəmməldir!", "i": "img/65704410e749d31ddb304583.jpg"}]}, {"name": "Sendviçler", "items": [{"id": "e8b1b05a1e531b5114cd90fb", "n": "Sezar sendviç", "p": 12.5, "d": "", "i": "img/e8b1b05a1e531b5114cd90fb.jpg"}]}, {"name": "Desert", "items": [{"id": "65703c55e52cd8176af166c9", "n": "San Sebastian", "p": 8.9, "d": "Karamelize edilmiş üst, qaymaqlı mərkəz – ikonik ispan yandırılmış cheesecake! Sadə görünür, unudulmaz dadı var. 🍰🔥", "i": "img/65703c55e52cd8176af166c9.jpg"}, {"id": "f3eb87b89e3e4b9a44b0cc89", "n": "Lotus Cheesecake", "p": 9.4, "d": "Kremli cheesecake və Lotus biskvitinin qatları, üstü karamel çiskinli - nostalji, zəngin və müqavimət göstərmək mümkün deyil! 🍯🍰✨", "i": "img/f3eb87b89e3e4b9a44b0cc89.jpg"}, {"id": "f9f6d48754f5dd6427fb0115", "n": "Manqo Mus", "p": 10.4, "d": "🥭🍫 Mango Chocolate Mousse – Zəngin şokoladla tropik manqonu qarışdıran yüngül və qaymaqlı mus.", "i": "img/f9f6d48754f5dd6427fb0115.jpg"}, {"id": "a9faed7dd5fe08bc0880dca0", "n": "Püstə Siçanı", "p": 11.4, "d": "🍫 Püstə Şokoladlı Mousse – Zəngin şokoladla mükəmməl balanslaşdırılmış püstə dadına malik yüngül mous.", "i": "img/a9faed7dd5fe08bc0880dca0.jpg"}, {"id": "7e9ef6ec97852f0d05b528cb", "n": "Diet Chocolate Crep", "p": 10.4, "d": "Diet Chocolate Crepe Pie – layered chocolate crepes in a sugar-free pie. A light, guilt-free indulgence.", "i": "img/7e9ef6ec97852f0d05b528cb.jpg"}, {"id": "90459a86e44d906dfdd57e80", "n": "Diyet Püstə Krep", "p": 10.4, "d": "Diet Pistachio Crep – şəkərsiz, yüngül kreplər arasında kremli fıstıq dadı. Sağlam və incə seçim.", "i": "img/90459a86e44d906dfdd57e80.jpg"}]}, {"name": "kruvasan", "items": [{"id": "f9323330863dc7627769a653", "n": "Chocolate NY Roll Croissant", "p": 6.9, "d": "Indulge in our decadent Chocolate Roll Croissant, filled with velvety Nutella, inspired by authentic New York-style rolls.", "i": "img/f9323330863dc7627769a653.jpg"}, {"id": "65703c55e52cd8176af166cc", "n": "Nutella kruvasan", "p": 6.9, "d": "Zəngin şokoladla dolu kərə yağı xəmiri olan dekadent Kruasan Şokoladımızdan zövq alın. Şirniyyat həvəskarları üçün mükəmməldir!", "i": "img/65703c55e52cd8176af166cc.jpg"}, {"id": "65703c55e52cd8176af166cb", "n": "kruvasan", "p": 4.9, "d": "Təzə bişmiş, yağlı və ləpələnmiş fransız kruassanı - hər dişləmədə xırtıldayan və yumşaqlığın mükəmməl tarazlığı. Səhər qəhvənizlə zamansız uyğunluq! 🥐☕🇫🇷", "i": "img/65703c55e52cd8176af166cb.jpg"}, {"id": "e309388c9f58906a12c174ec", "n": "Nutella Berliner", "p": 3.4, "d": "", "i": "img/e309388c9f58906a12c174ec.jpg"}, {"id": "206ad718971f4100cfb03557", "n": "Vanil Kremi Berliner", "p": 3.4, "d": "", "i": "img/206ad718971f4100cfb03557.jpg"}]}, {"name": "Sozlu qəhə", "items": [{"id": "65703c55e52cd8176af166c5", "n": "Buzlu Americano", "p": 5.8, "d": "11 Kkal. Buzlu Americano ilə yeniləyin! Möhkəm, sərin içki üçün mükəmməl dəmlənmiş qəhvə, soyudulmuş su və xırtıldayan buz.", "i": "img/65703c55e52cd8176af166c5.jpg"}, {"id": "65703c55e52cd8176af166c6", "n": "Buzlu Latte", "p": 6.3, "d": "128 Kkal. Buz, zəngin süd və qalın kofe ilə ustalıqla hazırlanmış təravətləndirici Buzlu Latte. Mükəmməl pick-me-up!", "i": "img/65703c55e52cd8176af166c6.jpg"}, {"id": "65703c55e52cd8176af166c8", "n": "Buzlu Raf", "p": 6.7, "d": "221 Kkal. Soyudulmuş Buzlu Raf: Zəngin qəhvə, hamar süd, şirin vanil və buz üzərində çırpılmış krem qarışığı.", "i": "img/65703c55e52cd8176af166c8.jpg"}, {"id": "65704508f749b9c6cf7ef7d8", "n": "Buzlu Mocha", "p": 7.3, "d": "335 Kkal. Buz, vanil, krem, süd və zəngin qəhvənin təravətləndirici qarışığı olan Iced Mocha-dan dadın.", "i": "img/65704508f749b9c6cf7ef7d8.jpg"}, {"id": "873d6a23a48ea8a349eea54a", "n": "Püstə Kremli Latte", "p": 7.9, "d": "Kremli süd və zəngin püstə Braziliya Dark espresso ilə qarışıb – hamar, qozlu və unudulmaz. Hər qurtumda yaşıl sevimli! 💚☕🥛", "i": "img/873d6a23a48ea8a349eea54a.jpg"}, {"id": "d22595eeb4c923e18559292d", "n": "Tiramisu Latte", "p": 7.9, "d": "Klassik tiramisudan ilhamlanan kremli latte – qat espresso, mascarpone ləzzəti və kakao toxunuşu ilə. İçkidən daha çox, bir fincanda bir desertdir! ☕🍰✨", "i": "img/d22595eeb4c923e18559292d.jpg"}]}, {"name": "Frappe", "items": [{"id": "caaeb205df49fc03fbc453c5", "n": "Fıstıklı Frappe", "p": 9.4, "d": "Pistachio Frappe Brazil Dark espresso, pista əzməsi və dondurma ilə hazırlanır – güclü krem şanti ilə həm ləzzətli, həm də vizual şöhrət! Qozlu kremlilik və kof", "i": "img/caaeb205df49fc03fbc453c5.jpg"}, {"id": "ee6a85ded18b799b9b8cf1f1", "n": "Vanil Frappe", "p": 7.9, "d": "228 Kkal.🍦 Vanil Frappe – Hamar vanil dadlı təravətləndirici kremli frappe.", "i": "img/ee6a85ded18b799b9b8cf1f1.jpg"}, {"id": "0799ed789d0f870347499617", "n": "Çiyələk frappe", "p": 8.9, "d": "Əsl çiyələk şərbəti, dondurma və süd ilə qarışdırılmış - mükəmməl şirin sərinlik üçün çırpılmış krem ilə doldurulmuşdur. Yayın çəhrayı təravəti! 🍓❄️", "i": "img/0799ed789d0f870347499617.jpg"}, {"id": "2bdb185968948257481a7bc6", "n": "Şokoladlı Frappe", "p": 8.9, "d": "Süd və buzla qarışdırılmış zəngin şokoladlı dondurma - üzərinə çırpılmış qaymaq və şokolad çiskinliyi əlavə olunur. Bir stəkanda desert! 🍫❄️", "i": "img/2bdb185968948257481a7bc6.jpg"}, {"id": "2fc3a1143e52ba38c8437f87", "n": "Duzlu Karamel Frappe", "p": 8.9, "d": "Duzlu Karamel Frappe – Şirin və duzun mükəmməl balansı! Qarşısıalınmaz dərəcədə hamar və doyurucu bir yemək üçün zəngin karamel, qalın qəhvə və dəniz duzunun tə", "i": "img/2fc3a1143e52ba38c8437f87.jpg"}]}, {"name": "Limonad", "items": [{"id": "65703c55e52cd8176af166d2", "n": "Çiyələk Mojito", "p": 5.9, "d": "Təravətləndirici Qarpız Limonadı - Şirəli qarpız, buz, acı limon, sirab suyu və şirin şərbətin qarışığı.", "i": "img/65703c55e52cd8176af166d2.jpg"}, {"id": "65703c55e52cd8176af166d3", "n": "Mojito", "p": 5.9, "d": "Təravətləndirici Mojito Limonad: Əzilmiş buz, qazlı sirab suyu, acı limon və şirin şərbətin qarışığı.", "i": "img/65703c55e52cd8176af166d3.jpg"}, {"id": "65703c55e52cd8176af166d5", "n": "Mixberry Mojito", "p": 5.9, "d": "Təravətləndirici Wildberry Limonad - Buz, sirab suyu, təzə limon və şirin şərbətin mükəmməl qarışığıdır.", "i": "img/65703c55e52cd8176af166d5.jpg"}, {"id": "65703c55e52cd8176af166d1", "n": "Mango və Maracuja", "p": 6.9, "d": "Təravətləndirici Mango & Maracuja Lemonade - Buzlu soyuq su, turş limon, şirin şərbət və ekzotik manqo və maracuja meyvələrinin canlı qarışığı.", "i": "img/65703c55e52cd8176af166d1.jpg"}]}, {"name": "ÇAY", "items": [{"id": "65703c55e52cd8176af166bf", "n": "İngilis Səhər Çayı", "p": 4.9, "d": "", "i": "img/65703c55e52cd8176af166bf.jpg"}, {"id": "65703c55e52cd8176af166c0", "n": "Yaşıl Jasmin Çayı", "p": 4.9, "d": "", "i": "img/65703c55e52cd8176af166c0.jpg"}, {"id": "65703c55e52cd8176af166c1", "n": "Yaşıl Sencha Çayı", "p": 4.9, "d": "", "i": "img/65703c55e52cd8176af166c1.jpg"}]}, {"name": "Süddən şeykə", "items": [{"id": "65703c55e52cd8176af166d7", "n": "Vanil Milkshake", "p": 7.4, "d": "Premium dondurma, təzə süd, bir tire şərbət və qarışdırılmış buz ilə hazırlanmış qaymaqlı Vanil Milkshake ilə əylənin. Klassik ləzzət!", "i": "img/65703c55e52cd8176af166d7.jpg"}, {"id": "65703c55e52cd8176af166d6", "n": "Çiyələk Milkshake", "p": 7.9, "d": "Əsl çiyələk püresi, dondurma və süd qaymaqlı, meyvəli və təravətləndirici sərin bir müalicəyə qarışıb. Yay klassikası! 🍓🥛❄️", "i": "img/65703c55e52cd8176af166d6.jpg"}, {"id": "65703c55e52cd8176af166d8", "n": "Nutella Milkshake", "p": 8.9, "d": "Nutella, dondurma və südün zəngin qarışığı - qaymaqlı, şokoladlı və mükəmməl qozlu. Hər qurtumda şirin bir ləzzət! 🍫🥛❄️", "i": "img/65703c55e52cd8176af166d8.jpg"}, {"id": "65703c55e52cd8176af166da", "n": "Püstə Milkshake", "p": 10.9, "d": "Püstə pastası, dondurma və südün qaymaqlı qarışığı – hamar, qozlu və təravətləndirici sərindir. Əsl yaşıl ləzzət! 💚🥛❄️", "i": "img/65703c55e52cd8176af166da.jpg"}]}, {"name": "Matcha Bar", "items": [{"id": "251fcf2afc416f8b94cf4f00", "n": "Ice Matcha Latte", "p": 6.4, "d": "Yapon matcha, süd və buzun təravətləndirici qarışığı – hamar, enerji verən və isti günlər üçün mükəmməldir! 🍵❄️🥛", "i": "img/251fcf2afc416f8b94cf4f00.jpg"}, {"id": "657043d47c6c49b63bdc0cf9", "n": "Matcha Latte", "p": 5.9, "d": "Premium Yapon matcha, buxarda hazırlanmış süd və ipək süd köpüyünün hamar birləşməsi - torpaq, qaymaqlı və enerji verən! 🍵🥛✨", "i": "img/657043d47c6c49b63bdc0cf9.jpg"}, {"id": "7c6db53020680a69e44721a1", "n": "Çiyələk Matcha Latte", "p": 7.4, "d": "Əsl çiyələk püresi və Yapon matchasının canlı qarışığı – meyvəli şirinlik bir gözəl içkidə torpaq enerjisi ilə görüşür! 🍓🍵🥛", "i": "img/7c6db53020680a69e44721a1.jpg"}, {"id": "e177f22e5769af46cc52be58", "n": "Buz Ehtiraslı Meyvəli Matcha Latte", "p": 7.4, "d": "Ice Passion Fruit Matcha Latte Yapon matcha tozu ilə tropik passion fruit püresi buzda görüşür – həm turşumsu təravət, həm təbii enerji! Tropiklərdən ilham alan", "i": "img/e177f22e5769af46cc52be58.jpg"}, {"id": "aa711a059d43b3c87f0389af", "n": "Blueberry Ice Matcha Latte", "p": 7.4, "d": "Yapon matcha və əsl qaragilə püresinin sərin qarışığı – meyvəli təravət hər qurtumda torpaq dərinliyi ilə tanış olur! 🫐🍵❄️", "i": "img/aa711a059d43b3c87f0389af.jpg"}, {"id": "55ccf06d46f7f354ddd132e2", "n": "Ice Blue Matcha Mixberry kokos südü", "p": 9.4, "d": "Kəpənək noxud çiçəklərindən mavi matcha, qarışıq giləmeyvə püresi və qaymaqlı kokos südündən - canlı, tropik və təravətləndirici. Bir stəkanda yay! 💙🍇🥥❄️", "i": "img/55ccf06d46f7f354ddd132e2.jpg"}, {"id": "630ca3b8068634cbf4e5d1e1", "n": "Matcha Tiramisu Latte", "p": 8.4, "d": "Japanese matcha blended with mascarpone cream and hints of vanilla – a green twist on the classic tiramisu! Sweet, creamy, and naturally energizing. 🍵🍰✨", "i": "img/630ca3b8068634cbf4e5d1e1.jpg"}]}, {"name": "Dubay şokoladı", "items": [{"id": "8df8cb4218f3d9fefee098b6", "n": "Yeni Pismaniye & Püstə Dubay Şokoladı", "p": 3.9, "d": "İçərisində yumşaq türk pişiyi, zəngin püstə krem mərkəzi, hamısı ipək kimi Dubay şokoladı ilə örtülmüşdür – Şərq və zərifliyin dəbdəbəli birləşməsidir! Hər dişl", "i": "img/8df8cb4218f3d9fefee098b6.jpg"}]}, {"name": "Şüşə İçki", "items": [{"id": "ea5b2e111c535131ca8f3990", "n": "Hələ Su", "p": 3.4, "d": "Sirab qazlı 0,5", "i": "img/ea5b2e111c535131ca8f3990.jpg"}, {"id": "7804a5867ed4be2cd8de8657", "n": "Qazlı su", "p": 3.4, "d": "Sirab qazlı 0,5", "i": "img/7804a5867ed4be2cd8de8657.jpg"}]}], "free": 30, "fees": {"Nəsimi": 3, "Yasamal": 3, "Nərimanov": 3, "Səbail": 3, "Xətai": 4, "Nizami": 4, "Binəqədi": 4, "Sabunçu": 5, "Suraxanı": 6, "Xəzər": 6, "Qaradağ": 7, "Abşeron": 6}, "upsMax": 5, "prep": 15, "slot": 30, "asap": true, "pickupFirst": true, "opts": {"list": [{"az": "Ölçü", "ru": "Размер", "v": [["S", 0], ["M", 0.8], ["L", 1.6]], "d0": 1, "when": "latte|kapu|cappu|americ|amerik|raf|mocha|flat|kakao|matcha|çay|tea|qəhvə|frappe|ice|buzlu|limonad|smuzi|fresh|şeyk|shake"}, {"az": "Süd", "ru": "Молоко", "v": [["Adi", 0, "Обычное"], ["Bitki südü", 1.5, "Растительное"], ["Laktozasız", 1, "Без лактозы"]], "d0": 0, "when": "latte|kapu|cappu|raf|mocha|flat|matcha|kakao"}], "note": {"az": "Qeyd", "ru": "Комментарий", "ph": "Məs: şəkərsiz, çox isti", "phru": "Напр.: без сахара"}}, "wishText": null, "logoimg": "img/cover.jpg"};
+window.MOD={
+ b:0,sz:1,mk:0,sy:0,sh:0,pt:1,
+ SZ:[['S',0,34],['M',1,40],['L',2,46]],
+ MK:[['Adi süd',0,'Обычное','#f3e4cf'],['Bitki südü',1.5,'Растительное','#efe6d2'],['Laktozasız',1,'Без лактозы','#f6ead8'],['Südsüz',0,'Без молока','']],
+ SY:[['Yox',0,'Нет',''],['Karamel',1,'Карамель','#c98b3a'],['Vanil',1,'Ваниль','#f2e2b6'],['Fındıq',1,'Фундук','#a8754a']],
+ init(){this.B=ALL.filter(i=>/latte|kapu|cappu|americ|amerik|espresso|flat|raf|mocha|moka|kofe|qəhvə|kakao|matcha|macchiato|frappe|ice|buzlu|cold/i.test(i.n)).slice(0,14);if(!this.B.length)this.B=ALL.filter(i=>i.p<12).slice(0,10);if(!this.B.length)this.B=ALL.slice(0,8);
+  $('#bases').innerHTML=this.B.map((i,k)=>`<button data-b="${k}" class="${k===this.b?'on':''}">${esc(i.n.slice(0,22))}<small>${fmt(i.p)}</small></button>`).join('');
+  $$('#bases button').forEach(x=>x.onclick=()=>{this.b=+x.dataset.b;$$('#bases button').forEach(y=>y.classList.toggle('on',y===x));this.upd()});this.ch();
+  $$('#ptm button').forEach(x=>x.onclick=()=>{this.pt=+x.dataset.t;$$('#ptm button').forEach(y=>y.classList.toggle('on',y===x));this.ptu()});this.ptu();
+  $('#dadd').onclick=()=>{const i=this.B[this.b];addCart({id:i.id,n:i.n,i:i.i},1,this.desc(),this.price);openSheet('cart')};this.loy()},
+ ch(){$('#szs').innerHTML=this.SZ.map((s,k)=>`<button data-s="${k}" class="${k===this.sz?'on':''}" style="width:${s[2]+4}px;height:${s[2]+16}px">${s[0]}</button>`).join('');$$('#szs button').forEach(x=>x.onclick=()=>{this.sz=+x.dataset.s;this.ch()});
+  const mk=(id,arr,key)=>{$(id).innerHTML=arr.map((a,k)=>`<button class="chip${k===this[key]?' on':''}" data-k="${k}">${esc(L(a[0],a[2]))}${a[1]?` <small>+${fmt(a[1])}</small>`:''}</button>`).join('');$$(id+' .chip').forEach(x=>x.onclick=()=>{this[key]=+x.dataset.k;this.ch()})};
+  mk('#mk',this.MK,'mk');mk('#sy',this.SY,'sy');$('#shv').textContent=this.sh;$$('[data-sh]').forEach(x=>x.onclick=()=>{this.sh=Math.max(0,Math.min(3,this.sh+ +x.dataset.sh));$('#shv').textContent=this.sh;this.upd()});this.upd()},
+ desc(){return [this.SZ[this.sz][0],L(this.MK[this.mk][0],this.MK[this.mk][2]),this.sy?L(this.SY[this.sy][0],this.SY[this.sy][2])+' '+L('şirəsi','сироп'):'',this.sh?'+'+this.sh+' shot':''].filter(Boolean).join(', ')},
+ upd(){const i=this.B[this.b];if(!i)return;this.price=Math.round((i.p+this.SZ[this.sz][1]*.8+this.MK[this.mk][1]+this.SY[this.sy][1]+this.sh*1.5)*100)/100;
+  $('#dpr').textContent=fmt(this.price);$('#dnm').textContent=i.n.slice(0,22);
+  const iced=/ice|buzlu|frappe|cold|soyuq/i.test(i.n);const sc=[.82,.92,1][this.sz];$('#cup').style.transform=`scale(${sc})`;
+  const milk=this.MK[this.mk][3];const H=200;const cof=this.mk===3?.85:.38-this.sh*.04;const syr=this.sy?.1:0;
+  const y0=270,top=70;const tot=y0-top;let y=y0;const set=(id,h,c)=>{const e=$(id);y-=h;e.setAttribute('y',y);e.setAttribute('height',h);if(c)e.setAttribute('fill',c)};
+  set('#lsy',tot*syr,this.SY[this.sy][3]||'#c98b3a');set('#lco',tot*Math.max(.18,cof),this.sh>1?'#3b2316':'#5b3a24');set('#lmk',milk?tot*(1-syr-Math.max(.18,cof)-.12):0,milk||'#f3e4cf');set('#lfo',milk?tot*.12:tot*.05,milk?'#fbf3e6':'#c9a27a');
+  $('#ice').style.display=iced?'':'none';$('.steam').style.display=iced?'none':''},
+ ptu(){const m=[10,15,20,30][this.pt];const d=new Date(Date.now()+m*6e4);$('#rdy').innerHTML=L(`☕ Qəhvəniz <b>${d.toTimeString().slice(0,5)}</b>-da hazır olacaq. Gəlin, növbə gözləmədən götürün.`,`☕ Будет готов к <b>${d.toTimeString().slice(0,5)}</b> — заберите без очереди.`)},
+ loy(){const n=Math.min(7,3+store.get('orders',0));$('#stamps').innerHTML=Array.from({length:8},(_,k)=>k<7?`<i class="${k<n?'on':''}" style="animation-delay:${k*.08}s">${k<n?'☕':''}</i>`:`<i class="gift">🎁</i>`).join('');$('#lcnt').textContent=n},
+ lang(){this.ch();this.ptu();$$('#bases button').forEach((x,k)=>x.querySelector('small').textContent=fmt(this.B[k].p))},
+ extraMsg(){return MODE==='pick'?`\n⏱ ${[10,15,20,30][this.pt]} dəqiqəyə hazır olsun\n`:''}
+};
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let LANG=localStorage.getItem('lang')||'az';
+const L=(az,ru)=>LANG==='ru'&&ru?ru:az;
+const fmt=p=>(Math.round(p*100)/100).toLocaleString('en-US',{minimumFractionDigits:p%1?2:0,maximumFractionDigits:2})+' ₼';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().replace(/[əä]/g,'e').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/ö/g,'o').replace(/ü/g,'u').replace(/i̇/g,'i');
+const KEY=k=>C.slug+':'+k;
+const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(KEY(k)))??d}catch(e){return d}},set:(k,v)=>localStorage.setItem(KEY(k),JSON.stringify(v))};
+const ITEMS={};C.cats.forEach((c,ci)=>c.items.forEach(it=>{it.c=c.name;it.ci=ci;ITEMS[it.id]=it}));
+const ALL=Object.values(ITEMS);
+let CART=store.get('cart',[]),FAV=store.get('fav',[]),SEEN=store.get('seen',[]);
+const MOD=window.MOD||{};
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)}
+/* ---------- i18n ---------- */
+function applyLang(){document.documentElement.lang=LANG;
+ $$('[data-ru]').forEach(e=>{if(e.dataset.az===undefined)e.dataset.az=e.innerHTML;e.innerHTML=LANG==='ru'?e.dataset.ru:e.dataset.az});
+ $$('[data-ruph]').forEach(e=>{if(e.dataset.azph===undefined)e.dataset.azph=e.placeholder;e.placeholder=LANG==='ru'?e.dataset.ruph:e.dataset.azph});
+ $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
+ status();renderCart();MOD.lang&&MOD.lang()}
+$$('.lang button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;localStorage.setItem('lang',LANG);applyLang()});
+/* ---------- hours / status ---------- */
+const DAYS=['sunday','monday','tuesday','wednesday','thursday','friday','saturday'];
+const hm=s=>{const m=String(s).match(/(\d\d):(\d\d)/);return m?+m[1]*60+ +m[2]:null};
+function today(d=new Date()){const s=C.sched.find(x=>x.day===DAYS[d.getDay()]);if(!s||!s.t)return null;const m=s.t.match(/(\d\d:\d\d)\D+(\d\d:\d\d)/);if(!m)return null;let o=hm(m[1]),c=hm(m[2]);if(c<=o)c+=1440;return{o,c,os:m[1],cs:m[2]==='00:00'?'24:00':m[2]}}
+function isOpen(){const d=new Date(),t=today(d),n=d.getHours()*60+d.getMinutes();if(!t)return[false,null];if(n>=t.o&&n<t.c)return[true,t];
+ const y=today(new Date(Date.now()-864e5));if(y&&y.c>1440&&n<y.c-1440)return[true,y];return[false,t]}
+const sfx=t=>{const h=+t.slice(0,2);const d=h%10;return (h===10||h===0||h===30)?'da':(d===6||d===9)?'da':'də'};
+function status(){const [o,t]=isOpen();const el=$('#stat');if(!el)return;
+ if(o&&t.o===0&&t.c>=1440){el.innerHTML=`<i class="dot"></i>${L('24 saat açıqdır','Открыто 24 часа')}`;return}
+ if(o){el.innerHTML=`<i class="dot"></i>${L('Açıqdır · '+t.cs+'-dək','Открыто до '+t.cs)}`;return}
+ el.innerHTML=`<i class="dot off"></i>${t?L('Bağlıdır · '+t.os+'-'+sfx(t.os)+' açılır','Закрыто · откроется в '+t.os):L('Bu gün bağlıdır','Сегодня закрыто')}`}
+/* ---------- catalog ---------- */
+let Q='',SORT='rec',CAT=-1,ONLYFAV=false,WISH=null;
+const cardHTML=(it)=>{const inc=CART.filter(c=>c.id===it.id).reduce((a,b)=>a+b.q,0);
+ return `<article class="pc${inc?' inc':''}" data-id="${it.id}">${it.b?`<span class="badge">${esc(it.b)}</span>`:''}<button class="fav" data-f="${it.id}" aria-label="fav">${FAV.includes(it.id)?'♥':'♡'}</button>
+ <div class="im"><img loading="lazy" src="${it.i}" alt="${esc(it.n)}"><span class="qn">${inc} ${L('səbətdə','в корзине')}</span></div>
+ <div class="bd"><div class="nm">${esc(it.n)}</div>${it.d?`<div class="ds">${esc(it.d)}</div>`:''}<div class="ft"><span class="pr">${fmt(it.p)}</span><button class="ad" data-a="${it.id}" aria-label="+">+</button></div></div></article>`};
+function renderGrid(){const g=$('#grid');if(!g)return;let html='';const q=norm(Q);
+ const f=it=>(!q||norm(it.n+' '+it.d+' '+it.c).includes(q))&&(!ONLYFAV||FAV.includes(it.id))&&(!WISH||WISH.includes(it.id))&&(!MOD.filter||MOD.filter(it));
+ if(SORT==='rec'&&!q&&!ONLYFAV&&!WISH){C.cats.forEach((c,ci)=>{if(CAT>=0&&CAT!==ci)return;const its=c.items.filter(f);if(!its.length)return;html+=`<h3 class="cgh" id="cg${ci}">${esc(c.name)}<small>${its.length}</small></h3>`+its.map(cardHTML).join('')})}
+ else{let its=ALL.filter(f);if(CAT>=0&&!q)its=its.filter(i=>i.ci===CAT);if(SORT==='lo')its.sort((a,b)=>a.p-b.p);if(SORT==='hi')its.sort((a,b)=>b.p-a.p);
+  html=its.length?its.map(cardHTML).join(''):`<p class="muted" style="grid-column:1/-1;padding:30px 0;text-align:center">${L('Heç nə tapılmadı','Ничего не найдено')}</p>`}
+ g.innerHTML=html}
+function bindCatalog(){const g=$('#grid');if(!g)return;
+ g.addEventListener('click',e=>{const a=e.target.closest('[data-a]'),f=e.target.closest('[data-f]'),c=e.target.closest('.pc');
+  if(f){e.stopPropagation();toggleFav(f.dataset.f);f.textContent=FAV.includes(f.dataset.f)?'♥':'♡';return}
+  if(a){e.stopPropagation();const it=ITEMS[a.dataset.a];if(C.opts&&C.opts.must)return openQV(it.id);addCart(it,1);return}
+  if(c)openQV(c.dataset.id)});
+ const s=$('#q');s&&s.addEventListener('input',()=>{Q=s.value;renderGrid()});
+ const so=$('#sort');so&&so.addEventListener('change',()=>{SORT=so.value;renderGrid()});
+ $$('#tabs .chip').forEach(b=>b.onclick=()=>{const k=b.dataset.k;$$('#tabs .chip').forEach(x=>x.classList.toggle('on',x===b));
+  ONLYFAV=k==='fav';if(k==='fav'||k==='all'){CAT=-1;renderGrid();return}CAT=-1;renderGrid();const el=$('#cg'+k);el&&window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})});
+ $$('[data-cat]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();CAT=-1;ONLYFAV=false;renderGrid();const el=$('#cg'+a.dataset.cat);el&&window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})}))}
+function toggleFav(id){FAV=FAV.includes(id)?FAV.filter(x=>x!==id):[...FAV,id];store.set('fav',FAV);toast(FAV.includes(id)?L('Seçilmişlərə əlavə olundu ♥','Добавлено в избранное ♥'):L('Seçilmişlərdən çıxarıldı','Удалено из избранного'));renderWish()}
+function renderWish(){const b=$('#wishshare');if(b)b.style.display=FAV.length?'':'none'}
+function shareWish(){const u=location.href.split('#')[0]+'#w='+FAV.join('.');const t=L(C.wishText||'Mənim istək siyahım','Мой список желаний');if(navigator.share)navigator.share({title:t,text:t,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast(L('Link kopyalandı','Ссылка скопирована'))}}
+/* ---------- quick view ---------- */
+let QV=null,QVQ=1,QVO={};
+function openQV(id){const it=ITEMS[id];if(!it)return;QV=it;QVQ=1;QVO={};SEEN=[id,...SEEN.filter(x=>x!==id)].slice(0,12);store.set('seen',SEEN);renderSeen();
+ const opts=(C.opts&&C.opts.list||[]).filter(o=>!o.when||new RegExp(o.when,'i').test(it.n+' '+it.c));
+ $('#qvb').innerHTML=`<div class="im"><img src="${it.i}" alt=""></div><div class="pad"><div class="tiny muted">${esc(it.c)}</div><h3>${esc(it.n)}</h3><div class="pr" id="qvp">${fmt(it.p)}</div>${it.d?`<p class="muted" style="margin:10px 0 0">${esc(it.d)}</p>`:''}
+ ${opts.map((o,oi)=>`<div class="opt"><label>${L(o.az,o.ru)}</label><div class="chips">${o.v.map((v,vi)=>`<button class="chip${vi===(o.d0??-1)?' on':''}" data-o="${oi}" data-v="${vi}">${esc(L(v[0],v[2]||v[0]))}${v[1]?` <small>+${fmt(v[1])}</small>`:''}</button>`).join('')}</div></div>`).join('')}
+ ${C.opts&&C.opts.note?`<label class="fld"><span>${L(C.opts.note.az,C.opts.note.ru)}</span><input id="qvn" maxlength="80" placeholder="${esc(L(C.opts.note.ph,C.opts.note.phru))}"></label>`:''}
+ <div class="qrow"><div class="qty"><button data-d="-1">−</button><b id="qvq">1</b><button data-d="1">+</button></div><button class="btn p full" id="qva">${L('Səbətə at','В корзину')}</button></div>
+ <div style="display:flex;gap:8px;margin-top:10px"><button class="btn o sm" style="flex:1" id="qvf">${FAV.includes(id)?'♥':'♡'} ${L('Seçilmiş','Избранное')}</button><button class="btn o sm" style="flex:1" id="qvs">↗ ${L('Paylaş','Поделиться')}</button></div></div>`;
+ opts.forEach((o,oi)=>{if(o.d0!=null)QVO[oi]=o.d0});
+ const upd=()=>{let p=it.p;opts.forEach((o,oi)=>{if(QVO[oi]!=null)p+=o.v[QVO[oi]][1]||0});$('#qvp').textContent=fmt(p*QVQ);$('#qvq').textContent=QVQ;return p};
+ $$('#qvb [data-o]').forEach(b=>b.onclick=()=>{const oi=+b.dataset.o;QVO[oi]=+b.dataset.v;$$(`#qvb [data-o="${oi}"]`).forEach(x=>x.classList.toggle('on',x===b));upd()});
+ $$('#qvb [data-d]').forEach(b=>b.onclick=()=>{QVQ=Math.max(1,QVQ+ +b.dataset.d);upd()});
+ $('#qva').onclick=()=>{const miss=opts.findIndex((o,oi)=>o.req&&QVO[oi]==null);if(miss>=0){toast(L('Zəhmət olmasa seçin: ','Пожалуйста, выберите: ')+L(opts[miss].az,opts[miss].ru));return}
+  const p=upd();const ot=opts.map((o,oi)=>QVO[oi]!=null?o.v[QVO[oi]][0]:null).filter(Boolean);const n=$('#qvn')&&$('#qvn').value.trim();if(n)ot.push('“'+n+'”');addCart(it,QVQ,ot.join(', '),p);closeSheets()};
+ $('#qvf').onclick=()=>{toggleFav(id);$('#qvf').innerHTML=(FAV.includes(id)?'♥':'♡')+' '+L('Seçilmiş','Избранное');renderGrid()};
+ $('#qvs').onclick=()=>{const u=location.href.split('#')[0]+'#p='+id;const t=it.n+' — '+fmt(it.p);if(navigator.share)navigator.share({title:C.name,text:t,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast(L('Link kopyalandı','Ссылка скопирована'))}};
+ openSheet('qv')}
+function openSheet(id){$$('.sheet').forEach(s=>s.classList.toggle('on',s.id===id));$('#shade').classList.add('on');document.body.style.overflow='hidden'}
+function closeSheets(){$$('.sheet').forEach(s=>s.classList.remove('on'));$('#shade').classList.remove('on');document.body.style.overflow=''}
+/* ---------- recently seen ---------- */
+function renderSeen(){const b=$('#seen');if(!b)return;const its=SEEN.map(i=>ITEMS[i]).filter(Boolean);$('#seenw').style.display=its.length>1?'':'none';
+ b.innerHTML=its.map(it=>`<div class="it" data-id="${it.id}"><img src="${it.i}" alt="">${esc(it.n.slice(0,34))}</div>`).join('');$$('#seen .it').forEach(e=>e.onclick=()=>openQV(e.dataset.id))}
+/* ---------- cart ---------- */
+function addCart(it,q=1,opt='',price=null,extra={}){if(MOD.tag){const t=MOD.tag(it);if(t)opt=opt?opt+' · '+t:t}const p=price??it.p;const key=(it.id||'x')+'|'+opt;const ex=CART.find(c=>c.key===key);
+ if(ex)ex.q+=q;else CART.push({key,id:it.id,n:it.n,p,q,opt,i:it.i,...extra});saveCart();
+ toast('✓ '+L('Səbətə əlavə olundu','Добавлено в корзину'));const b=$('#cartbtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');renderGrid()}
+function saveCart(){store.set('cart',CART);renderCart()}
+const sub=()=>CART.reduce((a,c)=>a+c.p*c.q,0);
+let MODE=C.pickupFirst?'pick':'del',DIST='',DAY=0,SLOT='';
+function fee(){if(MODE!=='del'||!DIST)return 0;if(sub()>=C.free)return 0;return C.fees[DIST]||0}
+function renderCart(){const n=CART.reduce((a,c)=>a+c.q,0);$('#ccount').textContent=n;$('#ccount').style.display=n?'':'none';
+ const bar=$('#cbar');bar.classList.toggle('on',n>0);document.body.classList.toggle('hascart',n>0);
+ $('#cbt').innerHTML=`${n} ${L('məhsul','товар(ов)')}<small>${L('Səbətə bax','Открыть корзину')}</small>`;$('#cbs').textContent=fmt(sub()+fee());
+ const L1=$('#clist');if(!L1)return;
+ if(!n){L1.innerHTML=`<div style="text-align:center;padding:30px 0"><div style="font-size:48px">🛍</div><p class="muted">${L('Səbət hələ boşdur','Корзина пока пуста')}</p><button class="btn p" onclick="closeSheets();document.getElementById('katalog').scrollIntoView()">${L('Kataloqa keç','Перейти в каталог')}</button></div>`;$('#cform').style.display='none';return}
+ $('#cform').style.display='';
+ L1.innerHTML=CART.map((c,i)=>`<div class="ci"><img src="${c.i||C.logoimg||''}" alt=""><div class="t"><b>${esc(c.n)}</b>${c.opt?`<small>${esc(c.opt)}</small>`:''}<small>${fmt(c.p)}</small></div><div class="qty"><button data-ci="${i}" data-d="-1">−</button><b>${c.q}</b><button data-ci="${i}" data-d="1">+</button></div></div>`).join('');
+ $$('#clist [data-ci]').forEach(b=>b.onclick=()=>{const c=CART[+b.dataset.ci];c.q+= +b.dataset.d;if(c.q<=0)CART.splice(+b.dataset.ci,1);saveCart()});
+ const s=sub(),left=C.free-s;$('#prog').innerHTML=MODE==='del'?(left>0?`🚚 ${L(`Pulsuz çatdırılmaya <b>${fmt(left)}</b> qalıb`,`До бесплатной доставки <b>${fmt(left)}</b>`)}<div class="bar"><i style="width:${Math.min(100,s/C.free*100)}%"></i></div>`:`🎉 ${L('Çatdırılma pulsuzdur!','Доставка бесплатно!')}<div class="bar"><i style="width:100%"></i></div>`):`🏬 ${L('Gəlib götürmə','Самовывоз')}: ${esc(C.addr||'Bakı')}`;
+ const ups=ALL.filter(it=>!CART.some(c=>c.id===it.id)&&it.p<=C.upsMax).sort((a,b)=>a.p-b.p).slice(0,8);
+ $('#upsw').style.display=ups.length?'':'none';$('#ups').innerHTML=ups.map(it=>`<div class="it"><img src="${it.i}" alt=""><div>${esc(it.n.slice(0,30))}<br><b>${fmt(it.p)}</b><button data-u="${it.id}">+ ${L('Əlavə et','Добавить')}</button></div></div>`).join('');
+ $$('#ups [data-u]').forEach(b=>b.onclick=()=>addCart(ITEMS[b.dataset.u]));
+ $('#feerow').style.display=MODE==='del'?'':'none';$('#feev').textContent=DIST?(fee()?fmt(fee()):L('pulsuz','бесплатно')):L('rayon seçin','выберите район');
+ $('#subv').textContent=fmt(s);$('#totv').textContent=fmt(s+fee());$('#addrw').style.display=MODE==='del'?'':'none';
+ $$('#modeseg button').forEach(b=>b.classList.toggle('on',b.dataset.m===MODE));renderDays()}
+function renderDays(){const w=$('#days');if(!w)return;const now=new Date();let h='';
+ for(let i=0;i<7;i++){const d=new Date(now.getTime()+i*864e5);const nm=i===0?L('Bu gün','Сегодня'):i===1?L('Sabah','Завтра'):d.toLocaleDateString(LANG==='ru'?'ru-RU':'az-Latn-AZ',{weekday:'short'});
+  h+=`<button data-day="${i}" class="${i===DAY?'on':''}"><small>${nm}</small><b>${d.getDate()}.${String(d.getMonth()+1).padStart(2,'0')}</b></button>`}
+ w.innerHTML=h;$$('#days button').forEach(b=>b.onclick=()=>{DAY=+b.dataset.day;renderDays()});
+ const t=today(new Date(now.getTime()+DAY*864e5))||{o:600,c:1200};let o=t.o,c=Math.min(t.c,1440);if(DAY===0){const n=now.getHours()*60+now.getMinutes()+(C.prep||60);o=Math.max(o,Math.ceil(n/60)*60)}
+ const sl=[];if(C.asap&&DAY===0&&isOpen()[0])sl.push(L('Ən tez','Как можно скорее'));for(let m=Math.ceil(o/60)*60;m+60<=c;m+=C.slot||120)sl.push(`${String(m/60|0).padStart(2,'0')}:00–${String(Math.min(m+(C.slot||120),c)/60|0).padStart(2,'0')}:00`);
+ const sel=$('#slot');const cur=sel.value;sel.innerHTML=sl.length?sl.map(s=>`<option>${s}</option>`).join(''):`<option>${L('Bu gün üçün vaxt qalmayıb','На сегодня нет времени')}</option>`;if(sl.includes(cur))sel.value=cur}
+function orderNo(){return Math.random().toString(36).slice(2,6).toUpperCase()}
+function buildMsg(){const no=orderNo();const d=new Date(Date.now()+DAY*864e5);const ds=DAY===0?'Bu gün':DAY===1?'Sabah':d.toLocaleDateString('az-Latn-AZ',{day:'numeric',month:'long'});
+ let m=`🛍 *Yeni sifariş #${no}*\n${C.name} saytından\n━━━━━━━━━━\n`;
+ CART.forEach((c,i)=>{m+=`${i+1}) ${c.n} × ${c.q} — ${fmt(c.p*c.q)}\n${c.opt?'   ↳ '+c.opt+'\n':''}`});
+ m+=`━━━━━━━━━━\nMəhsullar: ${fmt(sub())}\n`;
+ if(MODE==='del')m+=`Çatdırılma: ${fee()?fmt(fee()):'pulsuz'}${DIST?' ('+DIST+')':''}\n`;
+ m+=`*Cəmi: ${fmt(sub()+fee())}*\n\n`;
+ m+=(MODE==='del'?'🚚 Çatdırılma':'🏬 Gəlib götürəcəm')+`\n📅 ${ds}, ${$('#slot').value}\n`;
+ const a=$('#oaddr').value.trim(),n=$('#oname').value.trim(),nt=$('#onote').value.trim();
+ if(MODE==='del'&&a)m+=`📍 ${a}\n`;if(n)m+=`👤 ${n}\n`;
+ if($('#gift')&&$('#gift').checked){m+=`\n🎁 *Hədiyyə kimi*\nKimə: ${$('#gto').value||'—'}${$('#gph').value?' ('+$('#gph').value+')':''}\n`;if($('#gmsg').value)m+=`Açıqca: “${$('#gmsg').value}”\n`;if($('#ganon').checked)m+='Adımı demədən çatdırın 🤫\n'}
+ if(MOD.extraMsg)m+=MOD.extraMsg();
+ if(nt)m+=`\n📝 ${nt}\n`;return[m,no]}
+function checkout(){if(MODE==='del'&&!DIST){toast(L('Rayonu seçin','Выберите район'));$('#odist').focus();return}
+ const[m,no]=buildMsg();store.set('last',CART);const hist=store.get('orders',0)+1;store.set('orders',hist);MOD.onOrder&&MOD.onOrder();
+ window.open('https://wa.me/'+C.phone+'?text='+encodeURIComponent(m),'_blank');
+ $('#thxno').textContent='#'+no;openSheet('thx');CART=[];saveCart()}
+function again(){const l=store.get('last',[]);if(!l.length)return;CART=l.map(x=>({...x}));saveCart();openSheet('cart')}
+/* ---------- ics reminder ---------- */
+function ics(title,date,desc,rrule,alarm='-P3D'){const d=date.replace(/-/g,'');const u=Date.now()+'@'+C.slug;
+ const s=`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//${C.name}//AZ\r\nBEGIN:VEVENT\r\nUID:${u}\r\nDTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').slice(0,15)}Z\r\nDTSTART;VALUE=DATE:${d}\r\nSUMMARY:${title}\r\nDESCRIPTION:${desc}\r\n${rrule?'RRULE:'+rrule+'\r\n':''}BEGIN:VALARM\r\nTRIGGER:${alarm}\r\nACTION:DISPLAY\r\nDESCRIPTION:${title}\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR`;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));a.download='xatirlatma.ics';a.click();toast(L('Təqvimə əlavə edin ✓','Добавьте в календарь ✓'))}
+/* ---------- init ---------- */
+document.addEventListener('click',e=>{const q=e.target.closest('[data-qv]');if(q&&ITEMS[q.dataset.qv]){e.preventDefault();openQV(q.dataset.qv)}});
+function init(){
+ $('#cartbtn').onclick=()=>openSheet('cart');$('#cbar').onclick=()=>openSheet('cart');$('#shade').onclick=closeSheets;$$('.sheet .x').forEach(b=>b.onclick=closeSheets);
+ $$('#modeseg button').forEach(b=>b.onclick=()=>{MODE=b.dataset.m;renderCart()});
+ $('#odist').innerHTML=`<option value="">${L('Rayon seçin','Выберите район')}</option>`+Object.entries(C.fees).map(([k,v])=>`<option value="${k}">${k} — ${fmt(v)}</option>`).join('');
+ $('#odist').onchange=e=>{DIST=e.target.value;renderCart()};
+ $('#gift')&&($('#gift').onchange=e=>$('#giftw').style.display=e.target.checked?'':'none');
+ $('#checkout').onclick=checkout;$('#again')&&($('#again').onclick=again);
+ $('#wishshare')&&($('#wishshare').onclick=shareWish);
+ const h=location.hash;if(h.startsWith('#w=')){WISH=h.slice(3).split('.').filter(i=>ITEMS[i]);if(WISH.length){$('#wishbar').style.display='block';$('#wishbar').innerHTML=`💝 ${L('Sizinlə paylaşılan istək siyahısı','Список желаний, которым с вами поделились')} (${WISH.length}) · <a href="#katalog" onclick="WISH=null;renderGrid();this.parentNode.style.display='none'" style="color:inherit">${L('Hamısını göstər','Показать все')}</a>`;setTimeout(()=>$('#katalog').scrollIntoView(),400)}}
+ if(h.startsWith('#p=')&&ITEMS[h.slice(3)])setTimeout(()=>openQV(h.slice(3)),500);
+ $$('[data-rq]').forEach(b=>b.onclick=()=>{$('#remn').value=b.textContent.trim();$('#remd').focus()});
+ $('#remadd')&&($('#remadd').onclick=()=>{const n=$('#remn').value.trim(),d=$('#remd').value;if(!n||!d){toast(L('Ad və tarixi yazın','Укажите имя и дату'));return}ics($('#remadd').dataset.e+' '+n+' — '+C.name,d,L('Sifariş etməyi unutmayın: ','Не забудьте заказать: ')+location.href.split('#')[0],'FREQ=YEARLY','-P3D')});
+ bindCatalog();renderGrid();renderSeen();renderWish();
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});$$('.rv').forEach(e=>io.observe(e));
+ const td=$(`.hours [data-day="${DAYS[new Date().getDay()]}"]`);td&&td.classList.add('today');
+ MOD.init&&MOD.init();applyLang();setInterval(status,60000);
+ if(store.get('last',[]).length&&$('#againw'))$('#againw').style.display='';
+}
+document.addEventListener('DOMContentLoaded',init);
+</script></body></html>
