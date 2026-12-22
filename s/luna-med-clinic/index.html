@@ -85,7 +85,7 @@ h1,h2,h3,h4{font-family:var(--fd);font-weight:var(--fdw);line-height:1.1;margin:
 .drp{display:grid;gap:20px;align-items:center}@media(min-width:900px){.drp{grid-template-columns:.9fr 1.1fr}}
 .drp .im{border-radius:28px;overflow:hidden;aspect-ratio:4/4.4;background:var(--tint);display:grid;place-items:center;font:600 64px var(--fd);color:var(--pri)}.drp .im img{width:100%;height:100%;object-fit:cover}
 .drp .role{font-weight:700;color:var(--acc);margin:0}
-.hvc{position:relative;aspect-ratio:9/14;max-height:560px;width:100%;max-width:400px;margin:6px auto 0;border-radius:28px;overflow:hidden;background:#111;box-shadow:0 30px 60px -25px rgba(0,0,0,.45);cursor:pointer}
+.hvc{position:relative;aspect-ratio:9/14;max-height:560px;width:100%;max-width:400px;margin:6px auto 0;border-radius:28px;overflow:hidden;background:#e8e2dc;box-shadow:0 30px 60px -25px rgba(0,0,0,.45);cursor:pointer}
 .hvc video{width:100%;height:100%;object-fit:cover;display:block}.hvc::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82))}
 .hvc .pl{position:absolute;top:14px;right:14px;z-index:2;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.95);color:#111;display:grid;place-items:center;font-style:normal;padding-left:3px}
 .hvc .hvl{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;color:#fff}.hvc .hvl small{display:block;opacity:.8;font-size:12.5px;margin-bottom:3px}.hvc .hvl b{font-size:17px;line-height:1.25}
@@ -97,7 +97,7 @@ h1,h2,h3,h4{font-family:var(--fd);font-weight:var(--fdw);line-height:1.1;margin:
 .hero.vid h1 em{color:color-mix(in srgb,var(--acc) 45%,#fff)}.hero.vid .facts span{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(6px)}
 @media(min-width:900px){.hero.vid video.bg{object-position:center 30%}.hero.vid .wrap{padding-bottom:60px}}
 .reels{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}.reels::-webkit-scrollbar{display:none}
-.reel{flex:none;width:43%;max-width:210px;aspect-ratio:9/16;border-radius:20px;overflow:hidden;position:relative;scroll-snap-align:start;cursor:pointer;background:#111;border:0;padding:0;color:#fff;text-align:left}
+.reel{flex:none;width:43%;max-width:210px;aspect-ratio:9/16;border-radius:20px;overflow:hidden;position:relative;scroll-snap-align:start;cursor:pointer;background:#e8e2dc;border:0;padding:0;color:#fff;text-align:left}
 .reel img{width:100%;height:100%;object-fit:cover}.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.8))}
 .reel .pl{position:absolute;right:10px;top:10px;z-index:2;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);color:#111;display:grid;place-items:center;font-style:normal;font-size:14px;padding-left:2px}
 .reel b{position:absolute;left:11px;right:11px;bottom:11px;z-index:2;font-size:13.5px;line-height:1.25}
@@ -334,7 +334,7 @@ const BK={svc:'',dr:-1,day:0,slot:-1,teeth:'',
 /* services */
 let CAT='all',Q='';
 function price(s){if(s.free)return L('Pulsuz','Бесплатно');if(s.p)return (s.fr?L(s.p+' ₼-dan','от '+s.p+' ₼'):s.p+' ₼');return null}
-const TH=s=>s.v?`<span class="th" data-vi="${s.vi}"><img loading="lazy" src="${s.v}.jpg" alt=""><i>▶</i></span>`:`<span class="th ph">${esc(s.ic)}</span>`;
+const TH=s=>s.v?`<span class="th" data-vi="${s.vi}"><img src="${s.v}.jpg" alt=""><i>▶</i></span>`:`<span class="th ph">${esc(s.ic)}</span>`;
 function renderSv(){const q=Q.toLowerCase();const L1=C.services.slice().sort((a,b)=>C.cats.indexOf(a.c)-C.cats.indexOf(b.c)).filter(s=>(CAT==='all'||s.c===CAT)&&(!q||(s.n+' '+s.c+' '+s.d).toLowerCase().includes(q)));
  let last='';$('#svg').innerHTML=L1.map(s=>{const p=price(s);let h='';if(CAT==='all'&&!q&&s.c!==last){last=s.c;h=`<h4 class="sg">${esc(s.c)}</h4>`}
  return h+`<article class="si"><div class="tx"><b>${esc(s.n)}</b>${s.d?`<p>${esc(s.d)}</p>`:''}<span class="pr${p?'':' q'}">${p||L('Qiymət müayinədən sonra','Цена после осмотра')}</span>${s.v?`<button class="vb" data-vi="${s.vi}">▶ ${L('Həkim bu barədə danışır','Врач рассказывает')}</button>`:''}</div>
