@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang="az"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dent-Inn: onlayn qəbul, xidmətlər, həkimlər</title>
+<meta name="description" content="Dent-Inn: xidmətlər, həkimlər, qiymətlər və onlayn qəbula yazılma. Sorğu WhatsApp-a gedir."><meta name="robots" content="noindex"><meta name="theme-color" content="#1a9aa0">
+<meta property="og:title" content="Dent-Inn: onlayn qəbul"><meta property="og:description" content="Xidməti və həkimi seçin, rahat vaxta onlayn yazılın."><meta property="og:image" content="https://mahir1540.github.io/demo/s/dent-inn/og.jpg"><meta property="og:url" content="https://mahir1540.github.io/demo/s/dent-inn/"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--pri:#1a9aa0;--acc:#1d5fa8;--onp:#ffffff;--ona:#ffffff;--bg:#f5fafb;--surf:#ffffff;--ink:#0f1d24;--tint:#e8f5f6;--muted:color-mix(in srgb,#0f1d24 62%,transparent);--line:color-mix(in srgb,#0f1d24 12%,transparent);--fd:"Plus Jakarta Sans",serif;--fb:"Inter",sans-serif;--fdw:800;--heroBg:#1a9aa0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fb),system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}button{font:inherit}
+h1,h2,h3,h4{font-family:var(--fd);font-weight:var(--fdw);line-height:1.1;margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.demo{background:#111;color:#eee;font-size:13px;line-height:1.4;padding:9px 20px;text-align:center}.demo b{color:#fff}.demo a{color:#ffd166;font-weight:700}
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:10px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:1;min-width:0}
+.logo .mono{width:42px;height:42px;border-radius:12px;overflow:hidden;flex:none;background:var(--pri);color:var(--onp);display:grid;place-items:center;font-weight:800}
+.logo .mono img{width:100%;height:100%;object-fit:cover}
+.logo .nm{display:block;font-family:var(--fd);font-weight:var(--fdw);font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo .st{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;display:inline-block}.dot.off{background:#ef4444}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.lang button{border:0;background:none;padding:6px 10px;font-size:12px;font-weight:800;cursor:pointer;color:var(--muted)}.lang button.on{background:var(--pri);color:var(--onp)}
+.bk{flex:none;border:0;background:var(--acc);color:var(--ona);border-radius:999px;padding:9px 14px;font-weight:800;font-size:13px;cursor:pointer;text-decoration:none}
+@media(max-width:420px){.top .bk{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 22px;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--pri);color:var(--onp)}.btn.a{background:var(--acc);color:var(--ona)}.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}
+.btn.w{background:#fff;color:#111}.btn.wa{background:#1fae54;color:#fff}.btn.sm{padding:9px 14px;font-size:13.5px}.btn.full{width:100%}
+.hero{position:relative;overflow:hidden}
+.hero .g{display:grid;gap:26px;padding:26px 0 40px}
+@media(min-width:900px){.hero .g{grid-template-columns:1.05fr 1fr;align-items:center;padding:60px 0 70px}}
+.hero.lux{background:var(--heroBg);color:#f6efe2}
+.hero.lux .sub,.hero.lux .eyb{color:#d6cbb4}
+.hero .eyb{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--pri)}
+.hero.lux .eyb{color:var(--acc)}
+.hero h1{font-size:clamp(38px,10.5vw,68px);margin:14px 0 14px;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--acc)}
+.hero .sub{font-size:17px;color:var(--muted);max-width:520px;margin:0 0 22px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero.lux .btn.o{color:#f6efe2}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.facts span{background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:13.5px;font-weight:700}
+.hero.lux .facts span{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#f1e9d8}
+.hph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.6;background:var(--tint)}
+.hph img{width:100%;height:100%;object-fit:cover}
+.hph .bdg{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.94);color:#111;border-radius:18px;padding:12px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.hph .bdg b{display:block;font-size:15px}.hph .bdg small{color:#555;font-size:12.5px}
+.hph .bdg i{font-style:normal;font-size:26px}
+.hcard{background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);display:grid;gap:14px}
+.hc-h{display:flex;gap:12px;align-items:center}.hc-h .mono{width:46px;height:46px;border-radius:14px;background:var(--pri);color:var(--onp);display:grid;place-items:center;font-weight:800;overflow:hidden}.hc-h .mono img{width:100%;height:100%;object-fit:cover}
+.hc-h b{display:block;font-size:17px}.hc-h small{color:var(--muted)}
+.hc-l{display:grid;gap:8px}.hc-l a{display:flex;align-items:center;gap:10px;text-decoration:none;background:var(--tint);border-radius:14px;padding:11px 12px;font-weight:700;font-size:14.5px}
+.hc-l a i{font-style:normal;font-size:20px}.hc-l a span{flex:1}.hc-l a em{font-style:normal;color:var(--acc);font-size:20px}
+.hc-s small{color:var(--muted);font-weight:700;font-size:12.5px}#hcs{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}#hcs span{border:1.5px solid var(--line);border-radius:10px;padding:7px 10px;font-weight:800;font-size:13.5px}
+.sec{padding:60px 0}.sec.tint{background:var(--tint)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--pri)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--acc)}
+.sh{margin-bottom:24px}.sh h2{font-size:clamp(30px,7.6vw,46px);margin:10px 0 10px}.sh p{color:var(--muted);margin:0;max-width:640px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:24px;padding:20px;box-shadow:0 10px 30px -18px rgba(0,0,0,.25)}
+.promo{background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 70%,var(--acc)));color:var(--onp);border-radius:26px;padding:22px;display:grid;gap:14px}
+.promo h3{font-size:26px}.promo ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}.promo li{display:flex;gap:10px;font-size:15px;line-height:1.45}.promo li::before{content:"🎁"}
+.cd{display:flex;gap:8px}.cd div{background:rgba(255,255,255,.14);border-radius:14px;padding:8px 10px;min-width:58px;text-align:center}.cd b{display:block;font:800 24px var(--fb)}.cd small{font-size:11px;opacity:.85}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--surf);color:var(--ink);border-radius:999px;padding:9px 14px;font-weight:700;font-size:14px;cursor:pointer}
+.chip{flex:none;white-space:nowrap}.chip.on{background:var(--pri);border-color:var(--pri);color:var(--onp)}
+.hs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.hs::-webkit-scrollbar{display:none}
+/* tooth chart */
+.teeth{background:var(--surf);border:1px solid var(--line);border-radius:26px;padding:14px}
+.teeth svg{width:100%;height:auto;display:block}
+.teeth .t{cursor:pointer}.teeth .t path{fill:#fff;stroke:color-mix(in srgb,var(--ink) 35%,transparent);stroke-width:1.4;transition:.2s}
+.teeth svg{color:var(--ink)}.teeth .t text{font-size:10px;fill:var(--muted);text-anchor:middle;font-weight:700;pointer-events:none}
+.teeth .t.on path{stroke-width:2.2}
+.tlg{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tlg button{display:flex;align-items:center;gap:7px;border:1.5px solid var(--line);background:var(--surf);border-radius:999px;padding:8px 12px;font-weight:700;font-size:13.5px;cursor:pointer;color:var(--ink)}
+.tlg button i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.tlg button.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.rec{display:grid;gap:10px;margin-top:14px}
+.ri{display:flex;gap:12px;align-items:center;background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:10px}
+.ri .im{width:64px;height:64px;border-radius:14px;overflow:hidden;flex:none;background:var(--tint);display:grid;place-items:center;font-size:28px}
+.ri .im img{width:100%;height:100%;object-fit:cover}
+.ri b{display:block;font-size:15px;line-height:1.3}.ri small{color:var(--muted);font-size:13px}
+.ri .btn{margin-left:auto;flex:none}
+.bodyw{max-width:230px;margin:0 auto}.bodysvg{width:100%;height:auto;display:block}.fig>*{fill:var(--tint);stroke:color-mix(in srgb,var(--ink) 25%,transparent);stroke-width:1.5}.fig .spine{fill:none;stroke-dasharray:3 5}
+.hsp{cursor:pointer}.hsp circle{fill:color-mix(in srgb,var(--acc) 30%,transparent);stroke:var(--acc);stroke-width:2;transition:.25s}.hsp.on circle{fill:var(--acc);animation:pl 1.4s infinite}
+@keyframes pl{0%{stroke-width:2}50%{stroke-width:9;stroke-opacity:.35}100%{stroke-width:2}}
+.drp{display:grid;gap:20px;align-items:center}@media(min-width:900px){.drp{grid-template-columns:.9fr 1.1fr}}
+.drp .im{border-radius:28px;overflow:hidden;aspect-ratio:4/4.4;background:var(--tint);display:grid;place-items:center;font:600 64px var(--fd);color:var(--pri)}.drp .im img{width:100%;height:100%;object-fit:cover}
+.drp .role{font-weight:700;color:var(--acc);margin:0}
+.hero.vid{min-height:min(86svh,780px);color:#fff;display:flex;align-items:flex-end;background:#000}
+.hero.vid video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,.86) 100%)}
+.hero.vid .wrap{position:relative;z-index:2;padding-bottom:30px;width:100%}.hero.vid .eyb{color:#fff;opacity:.92}.hero.vid .sub{color:#eee}.hero.vid .btn.o{color:#fff}
+.hero.vid h1 em{color:color-mix(in srgb,var(--acc) 45%,#fff)}.hero.vid .facts span{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(6px)}
+@media(min-width:900px){.hero.vid video.bg{object-position:center 30%}.hero.vid .wrap{padding-bottom:60px}}
+.reels{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}.reels::-webkit-scrollbar{display:none}
+.reel{flex:none;width:43%;max-width:210px;aspect-ratio:9/16;border-radius:20px;overflow:hidden;position:relative;scroll-snap-align:start;cursor:pointer;background:#111;border:0;padding:0;color:#fff;text-align:left}
+.reel img{width:100%;height:100%;object-fit:cover}.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.8))}
+.reel .pl{position:absolute;right:10px;top:10px;z-index:2;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);color:#111;display:grid;place-items:center;font-style:normal;font-size:14px;padding-left:2px}
+.reel b{position:absolute;left:11px;right:11px;bottom:11px;z-index:2;font-size:13.5px;line-height:1.25}
+.reel .tg{position:absolute;left:10px;top:10px;z-index:2;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);font-size:11px;font-weight:800;border-radius:999px;padding:5px 9px}
+.reel.big{width:62%;max-width:300px}.gal .reel{flex:none}
+.promo .reels{margin:4px 0}
+.vp{position:fixed;inset:0;background:#000;z-index:100;display:none;flex-direction:column}.vp.on{display:flex}
+.vp video{flex:1;min-height:0;width:100%;object-fit:contain;background:#000}
+.vp .tb{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px;z-index:3;background:linear-gradient(rgba(0,0,0,.6),transparent)}
+.vp .tg{color:#fff;font-weight:800;font-size:13px}.vp .x{border:0;background:rgba(255,255,255,.18);color:#fff;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer}
+.vp .nv{position:absolute;top:45%;z-index:3;border:0;background:rgba(255,255,255,.16);color:#fff;width:42px;height:56px;font-size:30px;cursor:pointer}.vp .pv{left:0;border-radius:0 14px 14px 0}.vp .nx{right:0;border-radius:14px 0 0 14px}
+.vp .vf{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 16px 24px;color:#fff}.vp .vf b{font-size:15px;line-height:1.3}
+.sl{display:grid;gap:10px}
+#svg.sv{display:grid;gap:10px;grid-template-columns:1fr}@media(min-width:900px){#svg.sv{grid-template-columns:1fr 1fr;gap:12px}}
+.sv>*{min-width:0}.si .tx{overflow-wrap:anywhere}.sg{grid-column:1/-1;font:800 12px var(--fb);letter-spacing:.16em;text-transform:uppercase;color:var(--pri);margin:14px 0 2px;display:flex;align-items:center;gap:10px}.sg::after{content:"";flex:1;height:1px;background:var(--line)}
+.si{display:flex;gap:12px;align-items:flex-start;background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:14px}
+.si .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}.si b{font-size:15.5px;line-height:1.3}.si p{margin:0;font-size:13.5px;color:var(--muted)}
+.si .pr{font-weight:800;font-size:14.5px;color:var(--pri)}.si .pr.q{font-weight:600;font-size:12.5px;color:var(--muted)}
+.si .vb{align-self:flex-start;margin-top:4px;border:0;background:var(--tint);color:var(--pri);border-radius:999px;padding:7px 12px;font-weight:800;font-size:12.5px;cursor:pointer}
+.si .ac{display:flex;flex-direction:column;gap:6px;flex:none}.si .ac button{border:0;border-radius:12px;padding:9px 12px;font-weight:800;font-size:12.5px;cursor:pointer}
+.si .ac .y{background:var(--pri);color:var(--onp)}.si .ac .s{background:var(--tint);color:var(--ink)}
+.th{width:64px;height:64px;border-radius:14px;overflow:hidden;flex:none;position:relative;display:grid;place-items:center;cursor:pointer;background:#111}.th img{width:100%;height:100%;object-fit:cover}
+.th i{position:absolute;inset:auto;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.92);color:#111;display:grid;place-items:center;font-style:normal;font-size:11px}
+.th.ph{background:var(--tint);color:var(--pri);font:600 26px var(--fd);cursor:default}
+.ri .th{width:64px;height:64px}
+.dc .im,.drp .im{position:relative}.dvb{position:absolute;left:10px;bottom:10px;border:0;background:rgba(255,255,255,.94);color:#111;border-radius:999px;padding:8px 12px;font-weight:800;font-size:12.5px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.map{width:100%;height:230px;border:0;border-radius:16px;margin-top:14px;background:var(--tint)}
+.split2{display:grid;gap:18px}@media(min-width:900px){.split2{grid-template-columns:1.1fr 1fr;align-items:start}}
+.split2>*{min-width:0}
+/* booking */
+.bkf h4{font:800 12px var(--fb);letter-spacing:.16em;text-transform:uppercase;color:var(--pri);margin:18px 0 9px}.bkf h4:first-child{margin-top:0}
+.sel{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;background:var(--bg);color:var(--ink);font-size:16px}
+.days{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.days::-webkit-scrollbar{display:none}
+.days button{flex:none;width:62px;border:1.5px solid var(--line);background:var(--surf);border-radius:16px;padding:8px 0;cursor:pointer;color:var(--ink);text-align:center}
+.days button small{display:block;font-size:11px;color:var(--muted);font-weight:700}.days button b{font:800 20px var(--fb)}
+.days button.on{background:var(--pri);border-color:var(--pri);color:var(--onp)}.days button.on small{color:inherit;opacity:.8}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.slots button{border:1.5px solid var(--line);background:var(--surf);border-radius:12px;padding:10px 0;font-weight:800;font-size:14px;cursor:pointer;color:var(--ink)}
+.slots button.busy{opacity:.35;text-decoration:line-through;cursor:not-allowed}.slots button.on{background:var(--acc);border-color:var(--acc);color:var(--ona)}
+.fld{display:block;margin-top:12px}.fld span{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px}
+.fld input,.fld textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;background:var(--bg);color:var(--ink);font-size:16px;font-family:inherit}
+.chk{display:flex;gap:10px;align-items:center;margin-top:12px;font-weight:700;font-size:14.5px}.chk input{width:20px;height:20px;accent-color:var(--pri)}
+.sum{margin-top:14px;padding:13px 15px;border-radius:14px;background:var(--tint);font-size:14.5px;line-height:1.5}
+.note{font-size:12.5px;color:var(--muted);margin-top:8px}
+.drs{display:flex;gap:8px;flex-wrap:wrap}
+.drs button{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--surf);border-radius:999px;padding:5px 12px 5px 5px;cursor:pointer;font-weight:700;font-size:13.5px;color:var(--ink)}
+.drs button i{width:30px;height:30px;border-radius:50%;overflow:hidden;background:var(--tint);display:grid;place-items:center;font-style:normal}
+.drs button i img{width:100%;height:100%;object-fit:cover}.drs button.on{border-color:var(--pri);box-shadow:0 0 0 1px var(--pri)}
+/* services */
+.tools{display:flex;gap:10px;margin-bottom:12px}
+.search{flex:1;display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:999px;padding:0 14px;background:var(--surf)}
+.search input{border:0;outline:0;background:none;padding:12px 0;font-size:16px;width:100%;color:var(--ink)}
+.sv{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(min-width:900px){.sv{grid-template-columns:repeat(4,1fr)}}
+.sc{background:var(--surf);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.sc .im{aspect-ratio:1/1;background:linear-gradient(145deg,var(--tint),color-mix(in srgb,var(--tint) 60%,var(--acc)));display:grid;place-items:center;font-size:44px;overflow:hidden}
+.sc .im img{width:100%;height:100%;object-fit:cover}
+.sc .bd{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.sc .ct{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.sc b{font-size:15px;line-height:1.3}
+.sc p{margin:0;font-size:12.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sc .pr{font-weight:800;font-size:14.5px;color:var(--pri);margin-top:auto}.sc .pr.q{font-weight:700;font-size:12.5px;color:var(--muted)}
+.sc .ac{display:flex;gap:6px}.sc .ac button{flex:1;border:0;border-radius:12px;padding:9px 4px;font-weight:800;font-size:12.5px;cursor:pointer}
+.sc .ac .y{background:var(--pri);color:var(--onp)}.sc .ac .s{background:var(--tint);color:var(--ink)}
+/* doctors */
+.dg{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(min-width:900px){.dg{grid-template-columns:repeat(4,1fr)}}
+.dc{background:var(--surf);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.dc .im{aspect-ratio:4/5;background:linear-gradient(160deg,var(--tint),color-mix(in srgb,var(--pri) 25%,var(--tint)));display:grid;place-items:center;font:600 46px var(--fd);color:var(--pri);overflow:hidden}
+.dc .im img{width:100%;height:100%;object-fit:cover}
+.dc .bd{padding:12px}.dc b{display:block;font-size:15.5px;line-height:1.25}.dc small{display:block;color:var(--muted);font-size:13px;margin:4px 0 10px}
+/* kredit */
+.kc .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px}
+.kc input[type=range]{width:100%;accent-color:var(--pri)}
+.kc .big{font:800 40px var(--fb);color:var(--pri)}
+/* gallery */
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.gal::-webkit-scrollbar{display:none}
+.gal img{flex:none;width:76%;max-width:380px;aspect-ratio:4/5;object-fit:cover;border-radius:22px;scroll-snap-align:start;cursor:zoom-in}
+.trust{display:grid;gap:12px;margin-top:20px}@media(min-width:900px){.trust{grid-template-columns:repeat(3,1fr)}}
+.trust .card b{display:block;font-size:16px;margin-bottom:4px}.trust .card p{margin:0;color:var(--muted);font-size:14.5px}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.brands span{border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-weight:800;font-size:13px;background:var(--surf)}
+/* info */
+.info{display:grid;gap:16px}@media(min-width:900px){.info{grid-template-columns:1fr 1fr}}
+.hrs{display:grid;gap:6px;margin-top:14px}.hrs div{display:flex;justify-content:space-between;font-size:14.5px;padding:7px 0;border-bottom:1px dashed var(--line)}.hrs div.td{font-weight:800;color:var(--pri)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}.faq summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}.faq summary::after{content:"+";font-size:20px;color:var(--acc)}
+.faq details[open] summary::after{content:"–"}.faq p{margin:10px 0 0;color:var(--muted)}
+.ft{background:var(--pri);color:var(--onp);padding:40px 0 110px}.ft .nm{font:var(--fdw) 28px var(--fd)}.ft p{opacity:.85}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;gap:8px;transition:transform .3s}
+.bar .btn{flex:1;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);padding:15px}.bar .btn.wa{flex:none;width:54px;padding:0}
+@media(min-width:900px){.bar{left:auto;width:360px}}
+.toast{position:fixed;left:50%;top:84px;transform:translateX(-50%) translateY(-20px);background:#111;color:#fff;padding:11px 16px;border-radius:12px;font-weight:700;font-size:14px;opacity:0;transition:.3s;z-index:90;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.sheet{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}.sheet .pad{background:var(--surf);border-radius:26px 26px 0 0;padding:26px 22px 30px;width:100%;max-width:520px;text-align:center}
+.sheet .big{font-size:52px}.sheet h3{font-size:28px;margin:6px 0}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:95;display:none;align-items:center;justify-content:center;padding:20px}.lb.on{display:flex}.lb img{max-height:88vh;border-radius:14px}
+.rv{opacity:0;transform:translateY(16px);transition:.6s}.rv.in{opacity:1;transform:none}
+/* owner */
+.owner{background:#0f0f12;color:#f3f0ea;padding:70px 0 120px;font-size:16px}
+.owner .lead{font-size:18px;color:#d8d3ca;max-width:720px}
+.owner h2{font-family:var(--fd);font-size:clamp(32px,8vw,52px);color:#fff}
+.owner h3{font-family:var(--fd);font-size:24px;color:#fff;margin:44px 0 14px}
+.owner .pill{display:inline-block;background:#ffd166;color:#111;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.steps{display:grid;gap:12px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{background:#1b1b21;border-radius:20px;padding:18px}
+.steps b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ffd166;color:#111;margin-bottom:10px}
+.steps h4{margin:0 0 6px;font-size:17px;color:#fff}
+.steps p{margin:0;color:#b9b3a8;font-size:14.5px}
+.og{display:grid;gap:24px;align-items:center;margin-top:20px}
+@media(min-width:860px){.og{grid-template-columns:330px 1fr}}
+.phone{width:300px;max-width:100%;margin:0 auto;background:#0b141a;border-radius:34px;padding:12px;border:3px solid #2c2c33;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone .hd{display:flex;align-items:center;gap:10px;background:#1f2c33;border-radius:22px 22px 0 0;padding:12px;color:#e9edef;font-size:14px}
+.phone .hd i{width:34px;height:34px;border-radius:50%;background:var(--pri);display:grid;place-items:center;color:var(--onpri);font-style:normal;font-weight:800}
+.phone .bd{background:#0b141a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='1.2' fill='%23ffffff10'/%3E%3C/svg%3E");padding:14px 10px 18px;border-radius:0 0 22px 22px;min-height:300px}
+.phone .msg{background:#005c4b;color:#e9edef;border-radius:12px 0 12px 12px;padding:9px 11px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;margin-left:24px}
+.phone .msg small{display:block;text-align:right;color:#9fc5bb;font-size:10.5px;margin-top:4px}
+.ben{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ben li{display:flex;gap:12px;align-items:flex-start;color:#d8d3ca}
+.ben li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#1fae54;color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;margin-top:1px}
+.ben b{color:#fff}
+.feats{display:flex;flex-wrap:wrap;gap:8px}
+.feats span{background:#1b1b21;border:1px solid #2c2c33;border-radius:999px;padding:8px 13px;font-size:14px;color:#e9e4da}
+.tiers{display:grid;gap:14px}
+@media(min-width:760px){.tiers{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.tiers{grid-template-columns:repeat(4,1fr)}}
+.tier{background:#1b1b21;border:1.5px solid #2c2c33;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:6px;position:relative}
+.tier.hl{border-color:#ffd166;background:linear-gradient(180deg,#24211a,#1b1b21)}
+.tier .rib{position:absolute;top:-12px;left:20px;background:#ffd166;color:#111;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+.tier .tn{font-family:var(--fd);font-size:24px;color:#fff}
+.tier .td{color:#b9b3a8;font-size:14px}
+.tier .tp{font-family:var(--fd);font-size:40px;color:#ffd166;margin:6px 0}
+.tier ul{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px;color:#d8d3ca}
+.tier li::before{content:"• ";color:#ffd166}
+.tier .btn{margin-top:auto}
+.qrbox{display:flex;gap:18px;align-items:center;background:#1b1b21;border-radius:20px;padding:18px;flex-wrap:wrap}
+.qrbox img{width:120px;height:120px;border-radius:12px;background:#fff;padding:6px}
+</style></head><body>
+<div class="demo"><span data-ru="Уважаемое руководство &lt;b&gt;Dent-Inn&lt;/b&gt;, это &lt;b&gt;демо-сайт&lt;/b&gt;, подготовленный для вас.">Hörmətli <b>Dent-Inn</b> rəhbərliyi, bu sizin üçün hazırladığımız <b>nümunə saytdır</b>.</span> <a href="#sahib"><span data-ru="Подробнее ↓">Ətraflı ↓</span></a></div>
+<header class="top"><div class="wrap in"><a class="logo" href="#"><span class="mono"><img src="../../dent-inn/img/logo.png" alt=""></span><span style="min-width:0"><span class="nm">Dent-Inn</span><span class="st" id="stat"></span></span></a>
+<div class="lang"><button data-l="az" class="on">AZ</button><button data-l="ru">RU</button></div><a class="bk" href="#qebul"><span data-ru="Запись">Yazıl</span></a></div></header>
+<section class="hero vid"><video class="bg" src="../../dent-inn/vid/DhNB3VPDKce.mp4" poster="../../dent-inn/vid/DhNB3VPDKce.jpg" autoplay muted loop playsinline preload="auto"></video><div class="wrap"><span class="eyb">Dent-Inn · <span data-ru="Баку">Bakı</span></span><h1><span data-ru="Ваши зубы в &lt;em&gt;надёжных&lt;/em&gt; руках">Dişləriniz <em>etibarlı</em> əllərdə</span></h1><p class="sub"><span data-ru="Выберите услугу и врача, запишитесь онлайн — заявка уйдёт в WhatsApp клиники.">Xidməti və həkimi seçin, rahat vaxta onlayn yazılın. Sorğunuz birbaşa klinikanın WhatsApp-ına gedir.</span></p>
+<div class="cta"><a class="btn a" href="#qebul">📅 <span data-ru="Записаться">Qəbula yazıl</span></a><button class="btn o" data-vi="1">▶ <span data-ru="Смотреть со звуком">Səslə izlə</span></button></div>
+<div class="facts"><span>✚ 12 xidmət</span></div></div></section><section class="sec" id="dis"><div class="wrap"><div class="sh rv"><span class="kicker"><span data-ru="Карта зубов">Diş xəritəsi</span></span><h2><span data-ru="Что беспокоит? Покажите">Harası narahat edir? Göstərin</span></h2><p><span data-ru="Выберите проблему и нажмите на зуб — увидите подходящие услуги, карта прикрепится к заявке.">Problemi seçin və dişə toxunun. Sizə uyğun xidmətlər dərhal çıxacaq, xəritə qəbul sorğusuna əlavə olunacaq: həkim nə ilə gələcəyinizi əvvəlcədən biləcək.</span></p></div>
+<div class="split2"><div class="teeth rv"><svg viewBox="0 6 400 330" id="tsvg"></svg><div class="tlg" id="tlg"></div></div>
+<div class="rv"><div class="card"><b id="tcnt" style="font-size:18px"></b><div class="rec" id="trec"></div><button class="btn p full" id="tgo" style="margin-top:14px">🦷 <span data-ru="Записаться с этой картой">Bu xəritə ilə qəbula yazıl</span></button><p class="note"><span data-ru="Нумерация по системе FDI. Диагноз ставит только врач.">Nömrələmə beynəlxalq FDI sistemi ilədir. Diaqnozu yalnız həkim müayinədə qoyur.</span></p></div></div></div></div></section><section class="sec" id="videolar"><div class="wrap"><div class="sh rv"><span class="kicker"><span data-ru="Видео">Videolar</span></span><h2><span data-ru="Наши видео">Videolarımız</span></h2><p><span data-ru="Посмотрите врачей и клинику до визита. Нажмите на видео — откроется со звуком.">Həkimləri, klinikanı və müalicəni qəbuldan əvvəl görün. Videoya toxunun, səslə açılır. Mövzu xoşunuza gəlsə, elə oradan yazıla bilərsiniz.</span></p></div>
+<div class="hs chips" style="flex-wrap:nowrap;margin-bottom:14px"><button class="chip on" data-vt="all"><span data-ru="Все">Hamısı</span></button><button class="chip" data-vt="Məsləhət"><span data-ru="💡 Совет">💡 Məsləhət</span></button><button class="chip" data-vt="Klinika"><span data-ru="🏥 Клиника">🏥 Klinika</span></button></div><div class="reels" id="vrl"><button class="reel" data-tag="Məsləhət" data-vi="0"><img loading="lazy" src="../../dent-inn/vid/DgkkXvqqXDY.jpg" alt=""><span class="tg">💡 Məsləhət</span><i class="pl">▶</i><b>Rentgen diaqnostika</b></button><button class="reel" data-tag="Klinika" data-vi="1"><img loading="lazy" src="../../dent-inn/vid/DhNB3VPDKce.jpg" alt=""><span class="tg">🏥 Klinika</span><i class="pl">▶</i><b>Klinikamız</b></button><button class="reel" data-tag="Klinika" data-vi="2"><img loading="lazy" src="../../dent-inn/vid/Dd0rXiEN19h.jpg" alt=""><span class="tg">🏥 Klinika</span><i class="pl">▶</i><b>Klinikamız</b></button><button class="reel" data-tag="Klinika" data-vi="3"><img loading="lazy" src="../../dent-inn/vid/Dg7BbhzNR0d.jpg" alt=""><span class="tg">🏥 Klinika</span><i class="pl">▶</i><b>Klinikamız</b></button><button class="reel" data-tag="Klinika" data-vi="4"><img loading="lazy" src="../../dent-inn/vid/DZpLOtRjgMB.jpg" alt=""><span class="tg">🏥 Klinika</span><i class="pl">▶</i><b>Klinikamız</b></button></div></div></section><section class="sec tint" id="qebul"><div class="wrap"><div class="sh rv"><span class="kicker"><span data-ru="Онлайн-запись">Onlayn qəbul</span></span><h2><span data-ru="Запись за 1 минуту">Qəbula 1 dəqiqəyə yazılın</span></h2><p><span data-ru="Выберите услугу, врача, день и время — заявка уйдёт в WhatsApp клиники.">Xidməti, həkimi, günü və saatı seçin. Sorğu klinikanın WhatsApp-ına hazır mesaj kimi gedir, administrator təsdiqləyir.</span></p></div>
+<div class="split2"><div class="card bkf rv"><h4><span data-ru="Услуга">Xidmət</span></h4><select class="sel" id="bsvc"></select><h4><span data-ru="Врач">Həkim</span></h4><div class="drs" id="bdr"></div>
+<h4><span data-ru="День">Gün</span></h4><div class="days" id="bdays"></div><h4><span data-ru="Время">Saat</span> <small style="text-transform:none;letter-spacing:0;color:var(--muted);font-weight:600">(<span data-ru="занятые часы — пример">dolu saatlar nümunədir</span>)</small></h4><div class="slots" id="bslots"></div></div>
+<div class="card bkf rv"><h4><span data-ru="Ваши данные">Məlumatlarınız</span></h4><label class="fld"><span><span data-ru="Имя">Adınız</span></span><input id="bname" maxlength="30" placeholder="Məs: Aysel" data-ruph="Напр.: Айсель"></label>
+<label class="fld"><span><span data-ru="Телефон">Telefon</span></span><input id="bphone" type="tel" placeholder="+994"></label>
+<label class="chk"><input type="checkbox" id="bfirst"> <span data-ru="Впервые в клинике">İlk dəfə gəlirəm</span></label>
+<label class="fld"><span><span data-ru="Жалоба или комментарий">Şikayət və ya qeyd</span></span><textarea id="bnote" rows="2" placeholder="Məs: sol tərəfdə ağrı var" data-ruph="Напр.: болит слева"></textarea></label>
+<div class="sum" id="bsum"></div><button class="btn wa full" id="bgo" style="margin-top:14px;padding:16px"><svg viewBox="0 0 32 32" width="24" height="24" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg> <span data-ru="Записаться">Qəbula yazıl</span></button><p class="note" style="text-align:center"><span data-ru="Заявка откроется в WhatsApp — просто отправьте">Sorğu WhatsApp-da hazır mesaj kimi açılır, sadəcə göndərin</span></p></div></div></div></section><section class="sec" id="xidmetler"><div class="wrap"><div class="sh rv"><span class="kicker"><span data-ru="Услуги">Xidmətlər</span></span><h2><span data-ru="Чем мы можем помочь">Nə ilə kömək edə bilərik</span></h2><p><span data-ru="«Записаться» — переход к форме, «Спросить» — вопрос о цене в WhatsApp.">Xidmətə toxunun: “Yazıl” qəbul formasına keçir, “Soruş” isə qiyməti WhatsApp-da soruşur.</span></p></div>
+<div class="tools"><label class="search">🔍<input id="q" placeholder="Axtar: implant, breket, zirkon..." data-ruph="Поиск: имплант, брекеты..."></label></div><div class="hs chips" id="svt" style="flex-wrap:nowrap;margin-bottom:16px"><button class="chip on" data-k="all"><span data-ru="Все">Hamısı</span></button><button class="chip" data-k="İmplantologiya">İmplantologiya</button><button class="chip" data-k="Cərrahiyyə">Cərrahiyyə</button><button class="chip" data-k="Ortopediya">Ortopediya</button><button class="chip" data-k="Ortodontiya">Ortodontiya</button><button class="chip" data-k="Estetika">Estetika</button><button class="chip" data-k="Terapiya">Terapiya</button><button class="chip" data-k="Uşaq">Uşaq</button><button class="chip" data-k="Diaqnostika">Diaqnostika</button></div><div class="sv" id="svg"></div></div></section><section class="sec" id="hekimler" style="padding-top:0"><div class="wrap"><div class="sh rv"><span class="kicker"><span data-ru="Наша команда">Komandamız</span></span><h2><span data-ru="Наши врачи">Həkimlərimiz</span></h2></div><div class="dg"><div class="dc rv"><div class="im"><img loading="lazy" src="../../dent-inn/img/DZuSxXHjqIR.jpg" alt=""></div><div class="bd"><b>Hüseyn Hüseynzadə</b><small>ağız və üz-çənə cərrahı, tibb üzrə fəlsəfə doktoru</small><button class="btn p sm full" data-dr="0"><span data-ru="Записаться">Bu həkimə yazıl</span></button></div></div></div></div></section><section class="sec" id="klinika"><div class="wrap"><div class="sh rv"><span class="kicker"><span data-ru="Наша клиника">Klinikamız</span></span><h2><span data-ru="Познакомьтесь до визита">Gəlməzdən əvvəl tanış olun</span></h2></div>
+<div class="gal rv"><button class="reel big" data-vi="1"><img loading="lazy" src="../../dent-inn/vid/DhNB3VPDKce.jpg" alt=""><i class="pl">▶</i></button><button class="reel big" data-vi="2"><img loading="lazy" src="../../dent-inn/vid/Dd0rXiEN19h.jpg" alt=""><i class="pl">▶</i></button><img loading="lazy" src="../../dent-inn/img/DbLFgb2AK77.jpg" alt=""><button class="reel big" data-vi="3"><img loading="lazy" src="../../dent-inn/vid/Dg7BbhzNR0d.jpg" alt=""><i class="pl">▶</i></button><button class="reel big" data-vi="4"><img loading="lazy" src="../../dent-inn/vid/DZpLOtRjgMB.jpg" alt=""><i class="pl">▶</i></button></div><div class="trust"><div class="card rv"><b><span data-ru="О нас">Haqqımızda</span></b><p>5 ildir pasiyentlərimizə xidmət edirik. Müasir avadanlıqla işləyirik, sterilizasiyaya xüsusi diqqət ayırırıq.</p></div><div class="card rv"><b><span data-ru="Стерилизация">Sterilizasiya</span></b><p><span data-ru="Инструменты проходят многоэтапную стерилизацию.">Alətlər çoxmərhələli dezinfeksiya və sterilizasiyadan keçir.</span></p></div></div></div></section><section class="sec tint" id="elaqe"><div class="wrap"><div class="sh rv"><span class="kicker"><span data-ru="Контакты">Əlaqə</span></span><h2><span data-ru="Адрес и часы работы">Ünvan və iş saatları</span></h2></div><div class="info">
+<div class="card rv"><h3 style="font-size:22px">📍 Sabit Rəhman küçəsi 225B, Nəsimi rayonu, Bakı</h3><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><a class="btn p sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dent-Inn%20Sabit%20R%C9%99hman%20k%C3%BC%C3%A7%C9%99si%20225B%2C%20N%C9%99simi%20rayonu%2C%20Bak%C4%B1">Google Maps</a><a class="btn o sm" target="_blank" rel="noopener" href="https://waze.com/ul?q=Sabit%20R%C9%99hman%20k%C3%BC%C3%A7%C9%99si%20225B%2C%20N%C9%99simi%20rayonu%2C%20Bak%C4%B1">Waze</a><a class="btn o sm" href="tel:+994513222233">📞 +994 51 322 22 33</a></div><iframe class="map" loading="lazy" title="map" src="https://maps.google.com/maps?q=Dent-Inn%20Sabit%20R%C9%99hman%20k%C3%BC%C3%A7%C9%99si%20225B%2C%20N%C9%99simi%20rayonu%2C%20Bak%C4%B1&z=15&output=embed"></iframe><div class="hrs"><p class="note"><span data-ru="Часы работы уточните в WhatsApp. Онлайн-заявку можно отправить в любое время.">İş saatlarını WhatsApp-da dəqiqləşdirə bilərsiniz. Onlayn sorğunu istənilən vaxt göndərmək olar.</span></p></div></div>
+<div class="card faq rv"><h3 style="font-size:22px"><span data-ru="Частые вопросы">Tez-tez verilən suallar</span></h3><details><summary><span data-ru="Как записаться?">Qəbula necə yazılım?</span></summary><p><span data-ru="Выберите услугу, день и время в разделе записи — заявка уйдёт в WhatsApp.">“Qəbula yazıl” bölməsində xidməti, günü və saatı seçin. Sorğu WhatsApp-a gedir, administrator saatı təsdiqləyir.</span></p></details><details><summary><span data-ru="Сколько стоит?">Qiymətlər nə qədərdir?</span></summary><p><span data-ru="Точная цена — после осмотра. Нажмите «Спросить» у услуги.">Dəqiq qiymət müayinədən sonra, müalicə planına görə müəyyən olunur. Xidmətin yanındakı “Soruş” düyməsi ilə WhatsApp-da soruşa bilərsiniz.</span></p></details><details><summary><span data-ru="Где вы находитесь?">Harada yerləşirsiniz?</span></summary><p><span data-ru="Sabit Rəhman küçəsi 225B, Nəsimi rayonu, Bakı">Sabit Rəhman küçəsi 225B, Nəsimi rayonu, Bakı</span></p></details><details><summary><span data-ru="Зачем карта зубов?">Diş xəritəsi nə üçündür?</span></summary><p><span data-ru="Карта прикрепляется к заявке, врач заранее знает проблему.">Problemli dişləri qeyd edirsiniz, xəritə qəbul sorğusuna əlavə olunur. Həkim nə ilə gələcəyinizi əvvəlcədən bilir.</span></p></details></div></div></div></section><footer class="ft"><div class="wrap"><div class="nm">Dent-Inn</div><p>📍 Sabit Rəhman küçəsi 225B, Nəsimi rayonu, Bakı<br>📞 <a href="tel:+994513222233">+994 51 322 22 33</a></p><p style="opacity:.6;font-size:13px">© 2026 Dent-Inn</p></div></footer><section class="owner" id="sahib"><div class="wrap">
+<span class="pill">Dent-Inn rəhbərliyi üçün izah</span>
+<h2>Bu sayt nədir?</h2>
+<p class="lead">Bu, <b style="color:#fff">Dent-Inn üçün xüsusi hazırladığımız nümunə saytdır.</b> İçində sizin videolarınız, xidmətləriniz, həkimləriniz və klinikanızın şəkilləri var, rənglər də sizin üslubunuza uyğun seçilib. Sayt hələ heç yerdə yayımlanmayıb, onu yalnız siz görürsünüz.</p>
+<p class="lead">Bəyənsəniz, sayt <b style="color:#fff">öz domeninizdə (məsələn, dentinn.az)</b> açılacaq. Pasiyentlər Instagram-dakı linkdən, klinikadakı QR koddan və ya Google-dan girib birbaşa qəbula yazılacaq.</p>
+<h3>Necə işləyir?</h3>
+<div class="steps"><div><b>1</b><h4>Pasiyent saytı açır</h4><p>Instagram-dakı linkdən, QR koddan və ya Google-da “Dent-Inn” yazaraq.</p></div>
+<div><b>2</b><h4>Dişini göstərir, vaxtını seçir</h4><p>Diş xəritəsində problemi qeyd edir, xidməti, həkimi, günü və saatı seçir.</p></div>
+<div><b>3</b><h4>Sorğu sizə gəlir</h4><p>“Qəbula yazıl” düyməsini basır, sorğu WhatsApp-ınıza hazır mesaj kimi düşür. Siz sadəcə saatı təsdiqləyirsiniz.</p></div></div>
+<div class="og"><div class="phone"><div class="hd"><i>DI</i><div>Yeni pasiyent<br><small style="color:#8696a0">WhatsApp</small></div></div><div class="bd"><div class="msg">🩺 Qəbul sorğusu — Dent-Inn
+━━━━━━━━━━
+Xidmət: Diş implantı
+Həkim: Hüseyn Hüseynzadə
+📅 24 dek, 11:00
+👤 Aysel · 📞 +994 50 xxx xx xx
+İlk dəfə gəlirəm
+🦷 Diş xəritəsi: ağrıyır: 36<small>21:14 ✓✓</small></div></div></div>
+<div><h3 style="margin-top:0">Qəbul sorğusu WhatsApp-ınıza belə gələcək</h3><p class="lead" style="font-size:16px">Solda nümunədir: pasiyentin seçdiyi xidmət, həkim, gün və saat bir mesajda, nömrəsi ilə gəlir. Telefonda uzun-uzun soruşmağa ehtiyac qalmır.</p>
+<h3 style="font-size:20px">Klinika üçün faydası</h3><ul class="ben"><li><span><b>Administratorun vaxtı qalır:</b> pasiyent xidməti, həkimi, günü və saatı özü seçir, sorğu hazır mesaj kimi gəlir.</span></li><li><span><b>Eyni suallara az cavab:</b> xidmətlər, qiymətlər, ünvan və iş saatları saytda hər an görünür.</span></li><li><span><b>Google-da tapılırsınız:</b> “Bakıda stomatologiya klinikası” axtaranlar sizin saytınıza düşə bilər.</span></li><li><span><b>Gecə də yazılırlar:</b> klinika bağlı olanda belə pasiyent sorğusunu göndərir, səhər təsdiqləyirsiniz.</span></li><li><span><b>Güvən yaradır:</b> həkimlər, klinikanın şəkilləri və avadanlıq bir yerdə: pasiyent gəlməzdən əvvəl sizi tanıyır.</span></li></ul></div></div>
+<h3>Bu saytda pasiyent üçün nələr var?</h3><div class="feats"><span>🎬 Öz videolarınız: hər video öz xidmətinə bağlı</span><span>🦷 Interaktiv diş xəritəsi</span><span>🩺 Xəritəyə görə xidmət tövsiyəsi</span><span>📅 Onlayn qəbula yazılma</span><span>👩‍⚕️ Həkim seçimi</span><span>🗓 Təqvimə əlavə et (xatırlatma)</span><span>🔎 Xidmət axtarışı</span><span>💬 “Qiyməti soruş” düyməsi</span><span>🌐 AZ / RU</span><span>📍 Xəritə, Waze, zəng</span><span>📱 Telefona uyğun dizayn</span></div>
+<h3>Hədiyyə: qəbul masası üçün QR kod</h3><div class="qrbox"><img src="qr.png" alt="QR"><div style="flex:1;min-width:200px"><p style="margin:0 0 12px;color:#d8d3ca">Çap edib qəbul masasına, qapıya və ya vizit kartına qoyursunuz. Pasiyent telefonla skan edir, saytınız açılır.</p><a class="btn w sm" href="qr.png" download="dent-inn-qr.png">QR kodu yüklə</a></div></div>
+<h3>Bu sayt sizin olsun: tariflər</h3>
+<p class="lead" style="font-size:16px">Bütün tariflərdə: <b style="color:#fff">1 il domen və hostinq</b>, telefona uyğun dizayn, xidmətlər və qiymətlər sizinlə birlikdə yoxlanılır. Sayt <b style="color:#fff">2 həftədən başlayan müddətdə</b> tam hazır təhvil verilir. Dizayn və funksiyalar istəyinizə uyğun dəyişdirilə bilər.</p>
+<div class="tiers"><div class="tier "><b class="tn">Başlanğıc</b><span class="td">Sadə vizit kartı sayt</span><span class="tp">150 ₼</span><ul><li>1 səhifəlik sayt</li><li>Xidmətlər və həkimlər</li><li>WhatsApp və zəng düyməsi</li><li>Ünvan xəritədə, iş saatları</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Dent-Inn%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Ba%C5%9Flan%C4%9F%C4%B1c%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier "><b class="tn">Standart</b><span class="td">Onlayn qəbul qəbul edən sayt</span><span class="tp">300 ₼</span><ul><li>Başlanğıcdakı hər şey</li><li>Xidmətlər kataloqu, axtarış</li><li>Onlayn qəbula yazılma: sorğu WhatsApp-a gəlir</li><li>“Açıqdır / Bağlıdır” statusu</li><li>Google üçün SEO, QR kod</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Dent-Inn%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Standart%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier hl"><span class=rib>Bu demo bu tarifdir</span><b class="tn">Premium</b><span class="td">Bu demodakı sayt</span><span class="tp">600 ₼</span><ul><li>Standartdakı hər şey</li><li>🎬 Öz videolarınız: hər video öz xidmətinə bağlı</li><li>🦷 Interaktiv diş xəritəsi</li><li>🩺 Xəritəyə görə xidmət tövsiyəsi</li><li>Həkim, gün və saat seçimi</li><li>2 dil: Azərbaycan və rus</li><li>Aksiyalar və geri sayım</li></ul><a class="btn a full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Dent-Inn%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Premium%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div><div class="tier "><b class="tn">Biznes</b><span class="td">Tam idarə olunan sayt</span><span class="tp">900 ₼</span><ul><li>Premiumdakı hər şey</li><li>Xidmət, qiymət və həkimləri özünüz dəyişirsiniz (idarə paneli)</li><li>Google Xəritələrdə biznes profili</li><li>3 ay texniki dəstək və dəyişikliklər</li></ul><a class="btn w full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Dent-Inn%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20Biznes%20tarifi%20il%C9%99%20maraqlan%C4%B1ram.">Bu tarifi seçirəm</a></div></div>
+<p style="color:#b9b3a8;margin-top:18px">Düymələr WhatsApp-ı açır. Hansı tarifin sizə uyğun olduğunu bilmirsinizsə, yazın, birlikdə seçək.</p>
+</div></section>
+<div class="bar" id="bar"><a class="btn a" href="#qebul">📅 <span data-ru="Записаться">Qəbula yazıl</span></a><a class="btn wa" href="https://wa.me/994513222233" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" width="24" height="24" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a></div>
+<div class="toast" id="toast"></div>
+<div class="sheet" id="ok"><div class="pad"><div class="big">✅</div><h3><span data-ru="Заявка готова">Sorğunuz hazırdır</span></h3><p><span data-ru="Отправьте в WhatsApp, администратор подтвердит время:">WhatsApp-da göndərin, administrator saatı təsdiqləyəcək:</span> <b id="okw"></b></p><button class="btn p full" id="ics">🗓 <span data-ru="Добавить в календарь">Təqvimə əlavə et</span></button><button class="btn o full x" style="margin-top:10px"><span data-ru="Закрыть">Bağla</span></button></div></div>
+<div class="lb" id="lb"><img id="lbi" alt=""></div>
+<div class="vp" id="vp"><div class="tb"><span class="tg" id="vpt"></span><button class="x" id="vpx" aria-label="close">✕</button></div><video id="vpv" playsinline controls></video>
+<button class="nv pv" id="vpp" aria-label="prev">‹</button><button class="nv nx" id="vpn" aria-label="next">›</button><div class="vf"><b id="vpc"></b><button class="btn a sm" id="vpb"></button></div></div>
+<script>const C={"slug": "dent-inn", "name": "Dent-Inn", "phone": "994513222233", "addr": "Sabit Rəhman küçəsi 225B, Nəsimi rayonu, Bakı", "hours": null, "services": [{"id": "s0", "n": "Diş implantı", "p": null, "fr": false, "free": false, "c": "İmplantologiya", "d": "İtirilmiş dişlərin bərpası üçün uzunmüddətli həll.", "i": null, "ic": "İ", "v": null, "vi": null}, {"id": "s1", "n": "Cərrahi müdaxilələr", "p": null, "fr": false, "free": false, "c": "Cərrahiyyə", "d": "İmplantologiya və cərrahi müdaxilələr.", "i": null, "ic": "C", "v": null, "vi": null}, {"id": "s2", "n": "Ağız və üz-çənə cərrahiyyəsi", "p": null, "fr": false, "free": false, "c": "Cərrahiyyə", "d": "PhD dərəcəli cərrah tərəfindən.", "i": null, "ic": "C", "v": null, "vi": null}, {"id": "s3", "n": "Estetik və rekonstruktiv əməliyyatlar", "p": null, "fr": false, "free": false, "c": "Cərrahiyyə", "d": "", "i": null, "ic": "C", "v": null, "vi": null}, {"id": "s4", "n": "Protez", "p": null, "fr": false, "free": false, "c": "Ortopediya", "d": "", "i": null, "ic": "O", "v": null, "vi": null}, {"id": "s5", "n": "Zirkon diş", "p": null, "fr": false, "free": false, "c": "Ortopediya", "d": "", "i": null, "ic": "O", "v": null, "vi": null}, {"id": "s6", "n": "Breket", "p": null, "fr": false, "free": false, "c": "Ortodontiya", "d": "", "i": null, "ic": "O", "v": null, "vi": null}, {"id": "s7", "n": "Dişlərin kimyəvi ağardılması", "p": null, "fr": false, "free": false, "c": "Estetika", "d": "Dişləri bir neçə ton açan prosedur.", "i": null, "ic": "E", "v": null, "vi": null}, {"id": "s8", "n": "Estetik stomatologiya", "p": null, "fr": false, "free": false, "c": "Estetika", "d": "Daha harmonik və təbii gülüş üçün prosedurlar.", "i": null, "ic": "E", "v": null, "vi": null}, {"id": "s9", "n": "Diş əti müalicəsi", "p": null, "fr": false, "free": false, "c": "Terapiya", "d": "Diş əti qanaması və iltihabının müalicəsi.", "i": null, "ic": "T", "v": null, "vi": null}, {"id": "s10", "n": "Uşaq stomatologiyası", "p": null, "fr": false, "free": false, "c": "Uşaq", "d": "", "i": null, "ic": "U", "v": null, "vi": null}, {"id": "s11", "n": "Rentgen diaqnostika", "p": null, "fr": false, "free": false, "c": "Diaqnostika", "d": "Periapikal rentgen, aşağı şüalanma dozası.", "i": null, "ic": "D", "v": "../../dent-inn/vid/DgkkXvqqXDY", "vi": 0}], "cats": ["İmplantologiya", "Cərrahiyyə", "Ortopediya", "Ortodontiya", "Estetika", "Terapiya", "Uşaq", "Diaqnostika"], "doctors": [{"n": "Hüseyn Hüseynzadə", "r": "ağız və üz-çənə cərrahı, tibb üzrə fəlsəfə doktoru", "i": "../../dent-inn/img/DZuSxXHjqIR.jpg", "bk": true}], "solo": false, "videos": [{"v": "../../dent-inn/vid/DgkkXvqqXDY", "t": "Rentgen diaqnostika", "tag": "Məsləhət", "sid": "s11", "dr": null}, {"v": "../../dent-inn/vid/DhNB3VPDKce", "t": "Klinikamız", "tag": "Klinika", "sid": null, "dr": null}, {"v": "../../dent-inn/vid/Dd0rXiEN19h", "t": "Klinikamız", "tag": "Klinika", "sid": null, "dr": null}, {"v": "../../dent-inn/vid/Dg7BbhzNR0d", "t": "Klinikamız", "tag": "Klinika", "sid": null, "dr": null}, {"v": "../../dent-inn/vid/DZpLOtRjgMB", "t": "Klinikamız", "tag": "Klinika", "sid": null, "dr": null}], "tooth": [["pain", "Ağrıyır", "Болит", "#e4572e", "terapiya|müalicə|kanal|müayinə|diaqnos|rentgen"], ["broken", "Qırılıb / çürük", "Сломан / кариес", "#f3a712", "zirkon|keramika|plomb|bərpa|terapiya"], ["missing", "Yoxdur", "Отсутствует", "#6c63ff", "implant|protez|bügel"], ["crooked", "Əyridir", "Кривой", "#29a19c", "breket|ortodont|plastinka"], ["color", "Rəngi xoşuma gəlmir", "Цвет", "#c9a45c", "ağard|estetik|vinir|zirkon"]], "concerns": null, "promoEnd": null};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let LANG=localStorage.getItem('lang-'+C.slug)||'az';const L=(a,r)=>LANG==='ru'&&r?r:a;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200)}
+function setLang(l){LANG=l;localStorage.setItem('lang-'+C.slug,l);$$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+ $$('[data-ru]').forEach(e=>{if(e.dataset.az===undefined)e.dataset.az=e.innerHTML;e.innerHTML=l==='ru'?e.dataset.ru:e.dataset.az});
+ $$('[data-ruph]').forEach(e=>{if(e.dataset.azph===undefined)e.dataset.azph=e.placeholder;e.placeholder=l==='ru'?e.dataset.ruph:e.dataset.azph});
+ status();BK.days();renderSv();if(window.TC)TC.legend()}
+const wa=(t,ph)=>'https://wa.me/'+(ph||C.phone)+'?text='+encodeURIComponent(t);
+const DN=['B.','B.e','Ç.a','Ç.','C.a','C.','Ş.'],DNR=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'],MN=['yan','fev','mar','apr','may','iyn','iyl','avq','sen','okt','noy','dek'];
+const hm=s=>{const[a,b]=s.split(':');return +a*60+ +b},pad=n=>String(n).padStart(2,'0'),tm=m=>pad(m/60|0)+':'+pad(m%60);
+function openDay(d){return C.hours?C.hours.days.includes(d.getDay()):true}
+function status(){const el=$('#stat');if(!C.hours){el.innerHTML=`<i class="dot"></i>${L('Onlayn qəbula yazılış açıqdır','Онлайн-запись открыта')}`;return}
+ const d=new Date(),n=d.getHours()*60+d.getMinutes(),o=hm(C.hours.o),c=hm(C.hours.c);
+ if(openDay(d)&&n>=o&&n<c){el.innerHTML=`<i class="dot"></i>${L('Açıqdır · '+C.hours.c+'-dək','Открыто до '+C.hours.c)}`;return}
+ el.innerHTML=`<i class="dot off"></i>${L('Bağlıdır · onlayn yazılmaq olar','Закрыто · запись онлайн')}`}
+/* booking */
+const BK={svc:'',dr:-1,day:0,slot:-1,teeth:'',
+ init(){const s=$('#bsvc');s.innerHTML=`<option value="">${L('Müayinə / konsultasiya','Осмотр / консультация')}</option>`+C.cats.map(c=>`<optgroup label="${esc(c)}">`+C.services.filter(x=>x.c===c).map(x=>`<option value="${x.id}">${esc(x.n)}</option>`).join('')+'</optgroup>').join('');
+  if(C.solo)this.dr=0;s.onchange=()=>{this.svc=s.value;this.sum()};this.drs();this.days();['#bname','#bphone','#bnote'].forEach(q=>$(q).oninput=()=>this.sum());$('#bfirst').onchange=()=>this.sum();$('#bgo').onclick=()=>this.send();this.sum()},
+ drs(){const w=$('#bdr');if(!w)return;const D=C.doctors;w.innerHTML=`<button data-i="-1" class="${this.dr<0?'on':''}"><i>✚</i>${L('Fərq etməz','Неважно')}</button>`+D.map((d,i)=>!d.bk?'':`<button data-i="${i}" class="${i===this.dr?'on':''}"><i>${d.i?`<img src="${d.i}" alt="">`:esc(d.n[0])}</i>${esc(d.n.split(' ').slice(0,2).join(' '))}</button>`).join('');
+  $$('#bdr button').forEach(b=>b.onclick=()=>{this.dr=+b.dataset.i;this.drs();this.sum()})},
+ list(){const r=[];let d=new Date();const h=C.hours||{o:'10:00',c:'18:00'},now=new Date();const k0=(now.getHours()*60+now.getMinutes()+30>hm(h.c)-60)?1:0;d.setHours(12,0,0,0);for(let k=k0;r.length<12&&k<20;k++){const x=new Date(d.getTime()+k*864e5);if(openDay(x))r.push(x)}return r},
+ days(){this.D=this.list();$('#bdays').innerHTML=this.D.map((x,i)=>`<button data-i="${i}" class="${i===this.day?'on':''}"><small>${i===0&&x.toDateString()===new Date().toDateString()?L('Bu gün','Сегодня'):(LANG==='ru'?DNR:DN)[x.getDay()]}</small><b>${x.getDate()}</b><small>${MN[x.getMonth()]}</small></button>`).join('');
+  $$('#bdays button').forEach(b=>b.onclick=()=>{this.day=+b.dataset.i;this.slot=-1;this.days()});this.slots();this.sum()},
+ slots(){const h=C.hours||{o:'10:00',c:'18:00'};const o=hm(h.o),c=hm(h.c);const x=this.D[this.day];const now=new Date();let S=[];
+  for(let m=Math.ceil(o/60)*60;m<=c-60;m+=60){if(x.toDateString()===now.toDateString()&&m<=now.getHours()*60+now.getMinutes()+30)continue;S.push(m)}
+  if(S.length>16)S=S.filter((m,i)=>i%2===0);this.S=S;
+  const busy=m=>{let s=x.toDateString()+m,hh=0;for(const ch of s)hh=(hh*31+ch.charCodeAt(0))%101;return hh%4===0};
+  $('#bslots').innerHTML=S.length?S.map((m,i)=>`<button data-i="${i}" class="${busy(m)?'busy':''}${i===this.slot?' on':''}">${tm(m)}</button>`).join(''):`<p class="note" style="grid-column:1/-1">${L('Bu gün üçün boş saat qalmayıb, başqa gün seçin.','На сегодня нет свободного времени.')}</p>`;
+  $$('#bslots button').forEach(b=>b.onclick=()=>{if(b.classList.contains('busy')){toast(L('Bu saat doludur (nümunə)','Время занято (пример)'));return}this.slot=+b.dataset.i;this.slots();this.sum()})},
+ pick(id,dr){if(id!=null&&id!==undefined){this.svc=id;$('#bsvc').value=id}if(dr!=null){this.dr=dr;this.drs()}this.sum();$('#qebul').scrollIntoView({behavior:'smooth'})},
+ sname(){const s=C.services.find(x=>x.id===this.svc);return s?s.n:L('Müayinə / konsultasiya','Осмотр / консультация')},
+ when(){const x=this.D[this.day];return x?`${x.getDate()} ${MN[x.getMonth()]}${this.slot>=0?', '+tm(this.S[this.slot]):''}`:''},
+ sum(){const dr=this.dr>=0&&C.doctors[this.dr]?C.doctors[this.dr].n:L('fərq etməz','неважно');$('#bsum').innerHTML=`🩺 <b>${esc(this.sname())}</b><br>👩‍⚕️ ${esc(dr)}<br>📅 ${this.when()}${this.slot<0?' · <span style="color:#d9480f">'+L('saatı seçin','выберите время')+'</span>':''}${this.teeth?'<br>🦷 '+esc(this.teeth):''}${this.concern?'<br>✨ '+esc(this.concern):''}`},
+ msg(){const n=$('#bname').value.trim(),p=$('#bphone').value.trim(),note=$('#bnote').value.trim();
+  return `🩺 Qəbul sorğusu — ${C.name}\n━━━━━━━━━━\nXidmət: ${this.sname()}\n${C.solo?'':'Həkim: '+(this.dr>=0?C.doctors[this.dr].n:'fərq etməz')+'\n'}📅 ${this.when()}\n👤 ${n||'—'}${p?' · 📞 '+p:''}${$('#bfirst').checked?'\nİlk dəfə gəlirəm':''}${this.teeth?'\n🦷 Diş xəritəsi: '+this.teeth:''}${this.concern?'\n✨ Narahatlıq: '+this.concern:''}${note?'\nQeyd: '+note:''}`},
+ send(){if(this.slot<0){toast(L('Gün və saatı seçin','Выберите день и время'));$('#bslots').scrollIntoView({behavior:'smooth',block:'center'});return}
+  if(!$('#bname').value.trim()){toast(L('Adınızı yazın','Укажите имя'));$('#bname').focus();return}
+  window.open(wa(this.msg()),'_blank');$('#okw').textContent=this.when();$('#ok').classList.add('on')},
+ ics(){const x=this.D[this.day],m=this.S[this.slot];if(!x||m==null)return;const d=new Date(x);d.setHours(m/60|0,m%60,0,0);const f=t=>t.getFullYear()+pad(t.getMonth()+1)+pad(t.getDate())+'T'+pad(t.getHours())+pad(t.getMinutes())+'00';
+  const e=new Date(d.getTime()+36e5);const s=`BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nSUMMARY:${C.name}: ${this.sname()}\nDTSTART:${f(d)}\nDTEND:${f(e)}\nLOCATION:${C.addr}\nBEGIN:VALARM\nTRIGGER:-PT2H\nACTION:DISPLAY\nEND:VALARM\nEND:VEVENT\nEND:VCALENDAR`;
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));a.download='qebul.ics';a.click()}};
+/* services */
+let CAT='all',Q='';
+function price(s){if(s.free)return L('Pulsuz','Бесплатно');if(s.p)return (s.fr?L(s.p+' ₼-dan','от '+s.p+' ₼'):s.p+' ₼');return null}
+const TH=s=>s.v?`<span class="th" data-vi="${s.vi}"><img loading="lazy" src="${s.v}.jpg" alt=""><i>▶</i></span>`:`<span class="th ph">${esc(s.ic)}</span>`;
+function renderSv(){const q=Q.toLowerCase();const L1=C.services.slice().sort((a,b)=>C.cats.indexOf(a.c)-C.cats.indexOf(b.c)).filter(s=>(CAT==='all'||s.c===CAT)&&(!q||(s.n+' '+s.c+' '+s.d).toLowerCase().includes(q)));
+ let last='';$('#svg').innerHTML=L1.map(s=>{const p=price(s);let h='';if(CAT==='all'&&!q&&s.c!==last){last=s.c;h=`<h4 class="sg">${esc(s.c)}</h4>`}
+ return h+`<article class="si"><div class="tx"><b>${esc(s.n)}</b>${s.d?`<p>${esc(s.d)}</p>`:''}<span class="pr${p?'':' q'}">${p||L('Qiymət müayinədən sonra','Цена после осмотра')}</span>${s.v?`<button class="vb" data-vi="${s.vi}">▶ ${L('Həkim bu barədə danışır','Врач рассказывает')}</button>`:''}</div>
+ <div class="ac"><button class="y" data-b="${s.id}">${L('Yazıl','Записаться')}</button><button class="s" data-a="${s.id}">${L('Soruş','Спросить')}</button></div></article>`}).join('')||`<p class="note">${L('Heç nə tapılmadı','Ничего не найдено')}</p>`;
+ bindV();
+ $$('[data-b]').forEach(b=>b.onclick=()=>BK.pick(b.dataset.b));$$('[data-a]').forEach(b=>b.onclick=()=>{const s=C.services.find(x=>x.id===b.dataset.a);window.open(wa(`Salam! "${s.n}" xidməti ilə maraqlanıram. Qiyməti və müddəti barədə məlumat verə bilərsiniz?`),'_blank')})}
+/* tooth chart */
+const TC=C.tooth?{sel:{},cur:0,
+ init(){const svg=$('#tsvg');let h='';const W=[22,20,22,22,23,28,28,26],tot=W.reduce((a,b)=>a+b,0);
+  const tooth=(n,x,y,rot,w,hh)=>`<g class="t" data-n="${n}"><path transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)})" d="M${-w/2} ${-hh/2+7} Q${-w/2} ${-hh/2} ${-w/2+7} ${-hh/2} L${w/2-7} ${-hh/2} Q${w/2} ${-hh/2} ${w/2} ${-hh/2+7} L${w/2-2} ${hh/2-6} Q${w/2-3} ${hh/2} ${w/2-9} ${hh/2} L${-w/2+9} ${hh/2} Q${-w/2+3} ${hh/2} ${-w/2+2} ${hh/2-6} Z"/><text x="${x.toFixed(1)}" y="${(y+3.5).toFixed(1)}">${n}</text></g>`;
+  const arch=up=>{const cx=200,cy=up?158:182,rx=168,ry=128;for(const side of [-1,1]){let acc=0;for(let k=0;k<8;k++){const mid=(acc+W[k]/2)/tot*(Math.PI/2)*.97;acc+=W[k];
+   const t=up?1.5*Math.PI+side*mid:.5*Math.PI-side*mid;const x=cx+rx*Math.cos(t),y=cy+ry*Math.sin(t);
+   const q=up?(side<0?1:2):(side<0?4:3);h+=tooth(q*10+k+1,x,y,t*180/Math.PI+90,W[k]-2,k<3?30:k<5?27:28)}}};
+  arch(true);arch(false);svg.innerHTML=`<text x="200" y="128" text-anchor="middle" font-size="12" fill="currentColor" opacity=".55" font-weight="800" letter-spacing="2">${L('ÜST ÇƏNƏ','ВЕРХНЯЯ')}</text><text x="200" y="222" text-anchor="middle" font-size="12" fill="currentColor" opacity=".55" font-weight="800" letter-spacing="2">${L('ALT ÇƏNƏ','НИЖНЯЯ')}</text><text x="18" y="175" font-size="11" fill="currentColor" opacity=".45" font-weight="700">${L('Sağ','Пр.')}</text><text x="382" y="175" text-anchor="end" font-size="11" fill="currentColor" opacity=".45" font-weight="700">${L('Sol','Лев.')}</text>`+h;
+  $$('#tsvg .t').forEach(g=>{g.onclick=()=>{const n=g.dataset.n;if(this.sel[n]===this.cur)delete this.sel[n];else this.sel[n]=this.cur;this.paint()}});
+  this.legend();this.paint();$('#tgo').onclick=()=>{if(!Object.keys(this.sel).length){toast(L('Əvvəlcə dişə toxunun','Сначала нажмите на зуб'));return}BK.teeth=this.txt();BK.pick(this.best())}},
+ legend(){$('#tlg').innerHTML=C.tooth.map((t,i)=>`<button data-i="${i}" class="${i===this.cur?'on':''}"><i style="background:${t[3]}"></i>${L(t[1],t[2])}</button>`).join('');$$('#tlg button').forEach(b=>b.onclick=()=>{this.cur=+b.dataset.i;this.legend()})},
+ txt(){const g={};Object.entries(this.sel).forEach(([n,k])=>(g[k]=g[k]||[]).push(n));return Object.entries(g).map(([k,ns])=>C.tooth[k][1].toLowerCase()+': '+ns.join(', ')).join('; ')},
+ best(){const r=this.recs();return r[0]?r[0].id:null},
+ recs(){const ks=[...new Set(Object.values(this.sel))].sort((a,b)=>a-b);const M=ks.map(k=>{const rx=new RegExp(C.tooth[k][4],'i');return C.services.filter(s=>rx.test(s.n+' '+s.c))});let out=[];for(let r=0;r<3;r++)M.forEach(m=>{const s=m.filter(x=>!out.includes(x))[0];if(s&&out.length<3&&(r===0||out.length<3))out.push(s)});return out.slice(0,3)},
+ paint(){$$('#tsvg .t').forEach(g=>{const k=this.sel[g.dataset.n];g.classList.toggle('on',k!==undefined);g.querySelector('path').style.fill=k!==undefined?C.tooth[k][3]:'#fff'});
+  const n=Object.keys(this.sel).length,r=this.recs();$('#tcnt').textContent=n?L(`${n} diş seçilib`,`Выбрано зубов: ${n}`):L('Problemli dişə toxunun','Нажмите на проблемный зуб');
+  $('#trec').innerHTML=r.map(s=>`<div class="ri">${TH(s)}<div><b>${esc(s.n)}</b><small>${price(s)||L('Qiymət müayinədən sonra','Цена после осмотра')}</small></div><button class="btn p sm" data-tb="${s.id}">${L('Yazıl','Запись')}</button></div>`).join('');
+  $$('[data-tb]').forEach(b=>b.onclick=()=>{BK.teeth=this.txt();BK.pick(b.dataset.tb)});bindV()}}:null;
+/* concern finder */
+const CF=C.concerns?{cur:0,
+ init(){$('#cfc').innerHTML=C.concerns.map((c,i)=>`<button class="chip${i===0?' on':''}" data-i="${i}">${c[2]} ${L(c[0],c[1])}</button>`).join('');$$('#cfc .chip').forEach(b=>b.onclick=()=>{this.cur=+b.dataset.i;$$('#cfc .chip').forEach(x=>x.classList.toggle('on',x===b));this.run()});$$('.hsp').forEach(g=>g.onclick=()=>{const i=C.concerns.findIndex(c=>c[0]===g.dataset.c);if(i>=0)$$('#cfc .chip')[i].click()});this.run()},
+ run(){const c=C.concerns[this.cur],rx=new RegExp(c[3],'i');$$('.hsp').forEach(g=>g.classList.toggle('on',g.dataset.c===c[0]));const r=C.services.filter(s=>rx.test(s.n+' '+s.c+' '+s.d)).slice(0,3);
+  $('#cfr').innerHTML=r.map((s,k)=>`<div class="ri">${TH(s)}<div><small style="color:var(--acc);font-weight:800">${k===0?L('Ən uyğun','Лучше всего'):L('Alternativ','Альтернатива')}</small><b>${esc(s.n)}</b><small>${price(s)||L('Qiymət müayinədən sonra','Цена после осмотра')}</small></div><button class="btn p sm" data-cb="${s.id}">${L('Yazıl','Запись')}</button></div>`).join('');
+  $$('[data-cb]').forEach(b=>b.onclick=()=>{BK.concern=C.concerns[this.cur][0];BK.pick(b.dataset.cb)});bindV()}}:null;
+/* video player */
+const VP={i:0,open(i){this.i=i;const x=C.videos[i];if(!x)return;const v=$('#vpv');v.src=x.v+'.mp4';v.poster=x.v+'.jpg';v.muted=false;v.play().catch(()=>{v.muted=true;v.play()});
+ $('#vpc').textContent=x.t;$('#vpt').textContent={'Aksiya':L('🎁 Aksiya','🎁 Акция'),'Həkim':L('👩‍⚕️ Həkim','👩‍⚕️ Врач'),'Məsləhət':L('💡 Məsləhət','💡 Совет'),'Klinika':L('🏥 Klinika','🏥 Клиника')}[x.tag]||'';
+ $('#vpb').textContent=x.sid?L('Bu xidmətə yazıl','Записаться на услугу'):(x.dr!=null?L('Bu həkimə yazıl','Записаться к врачу'):L('Qəbula yazıl','Записаться'));$('#vp').classList.add('on');document.body.style.overflow='hidden'},
+ close(){const v=$('#vpv');v.pause();v.removeAttribute('src');v.load();$('#vp').classList.remove('on');document.body.style.overflow=''},
+ step(d){this.open((this.i+d+C.videos.length)%C.videos.length)}};
+function bindV(){$$('[data-vi]').forEach(b=>{if(b._v)return;b._v=1;b.addEventListener('click',ev=>{ev.stopPropagation();VP.open(+b.dataset.vi)})})}
+/* kredit */
+function kredit(){const a=+$('#ka').value,m=+$$('#km .chip').find(x=>x.classList.contains('on')).dataset.m;$('#kav').textContent=a+' ₼';$('#kmv').textContent=Math.ceil(a/m)+' ₼'}
+/* countdown */
+function cd(){if(!C.promoEnd||!$('#cd'))return;const t=new Date(C.promoEnd+'T23:59:59+04:00')-new Date();if(t<0){$('#cdw').style.display='none';return}
+ const d=t/864e5|0,h=t/36e5%24|0,m=t/6e4%60|0,s=t/1e3%60|0;$('#cd').innerHTML=[[d,L('gün','дн')],[h,L('saat','ч')],[m,L('dəq','мин')],[s,L('san','с')]].map(([v,l])=>`<div><b>${pad(v)}</b><small>${l}</small></div>`).join('')}
+document.addEventListener('DOMContentLoaded',()=>{
+ bindV();$('#vpx').onclick=()=>VP.close();$('#vpp').onclick=()=>VP.step(-1);$('#vpn').onclick=()=>VP.step(1);$('#vpv').onended=()=>VP.step(1);
+ $('#vpb').onclick=()=>{const x=C.videos[VP.i];VP.close();if(x.sid)BK.pick(x.sid);else if(x.dr!=null&&C.doctors[x.dr].bk)BK.pick(null,x.dr);else BK.pick()};
+ let sx=0,sy=0;$('#vp').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});$('#vp').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy))VP.step(dx<0?1:-1);else if(dy>110)VP.close()});
+ $$('[data-vt]').forEach(b=>b.onclick=()=>{$$('[data-vt]').forEach(x=>x.classList.toggle('on',x===b));$$('#vrl .reel').forEach(r=>r.style.display=(b.dataset.vt==='all'||r.dataset.tag===b.dataset.vt)?'':'none')});
+ C.services.forEach(s=>s.ic=s.ic||'✚');BK.init();renderSv();if(TC)TC.init();if(CF)CF.init();
+ $('#q').oninput=e=>{Q=e.target.value;renderSv()};$$('#svt .chip').forEach(b=>b.onclick=()=>{CAT=b.dataset.k;$$('#svt .chip').forEach(x=>x.classList.toggle('on',x===b));renderSv()});
+ $$('[data-dr]').forEach(b=>b.onclick=()=>BK.pick(null,+b.dataset.dr));
+ if($('#ka')){$('#ka').oninput=kredit;$$('#km .chip').forEach(b=>b.onclick=()=>{$$('#km .chip').forEach(x=>x.classList.toggle('on',x===b));kredit()});kredit();$('#kgo').onclick=()=>window.open(wa(`Salam! Müalicəni kreditlə etmək istəyirəm: təxminən ${$('#ka').value} ₼, ${$$('#km .chip').find(x=>x.classList.contains('on')).dataset.m} ay. Şərtləri deyə bilərsiniz?`),'_blank')}
+ $$('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));$$('.sheet').forEach(s=>s.onclick=e=>{if(e.target===s||e.target.classList.contains('x'))s.classList.remove('on')});
+ $('#ics').onclick=()=>BK.ics();$$('.gal img').forEach(i=>i.onclick=()=>{$('#lbi').src=i.src;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});$$('.rv').forEach(x=>io.observe(x));
+ if($('#hcs')){const x=BK.D[0];$('#hcs').innerHTML=BK.S.slice(0,4).map(m=>`<span>${x.getDate()} ${MN[x.getMonth()]}, ${tm(m)}</span>`).join('')}status();setInterval(status,60000);cd();setInterval(cd,1000);if(LANG==='ru')setLang('ru')});
+</script></body></html>
