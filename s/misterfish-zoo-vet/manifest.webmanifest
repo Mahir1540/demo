@@ -1,0 +1,1 @@
+{"name": "MisterFish Zoo Vet", "short_name": "MisterFish Z", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#7f5539", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
