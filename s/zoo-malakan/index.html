@@ -1,0 +1,635 @@
+<!DOCTYPE html><html lang="az"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zoo Malakan — ev heyvanları üçün mağaza</title><meta name="description" content="Zoo Malakan: pişik və it yemləri, aksesuarlar, oyuncaqlar. Yem kalkulyatoru, sifariş WhatsApp ilə."><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#e76f51">
+<meta property="og:title" content="Zoo Malakan — ev heyvanları üçün hər şey"><meta property="og:description" content="Heyvanınızı seçin: yem norması, uyğun məhsullar və xatırlatma bir yerdə."><meta property="og:image" content="https://mahir1540.github.io/demo/s/zoo-malakan/og.jpg"><meta property="og:url" content="https://mahir1540.github.io/demo/s/zoo-malakan/"><meta property="og:type" content="website"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#fff8f3;--bg2:#fffcfa;--surf:#ffffff;--ink:#281915;--muted:#766560;--line:#e6dad1;--line2:#efe7e1;--tint:#ffeee1;--pri:#e76f51;--onpri:#ffffff;--acc:#36c9b7;--onacc:#151515;--deep:#291814;--deepink:#f3efe8;--deepmuted:#bdb6ab;--hbg:color-mix(in srgb,#fff8f3 86%,transparent);--hink:#281915;--hmuted:#766560;--imgbg:#f2efed;--herobg:#fff8f3;--pricec:#e76f51;--shade:rgba(0,0,0,.78);--fd:'Fredoka';--fb:'Nunito';--fdw:600;--fdls:0;--r:24px;--rh:32px;--rb:999px;--rm:14px;--radd:50%;--rcat:28%;--sh:0 10px 30px -18px rgba(0,0,0,.35);--gap:12px;--ar:1/1;--motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110'%3E%3Cg fill='%23e76f51' fill-opacity='.45' transform='rotate(-20 55 55)'%3E%3Cellipse cx='40' cy='50' rx='9' ry='8'/%3E%3Ccircle cx='29' cy='37' r='4'/%3E%3Ccircle cx='37' cy='31' r='4'/%3E%3Ccircle cx='46' cy='31' r='4'/%3E%3Ccircle cx='53' cy='38' r='4'/%3E%3C/g%3E%3C/svg%3E");--motifsz:110px;--motifop:0.3;--eybbg:color-mix(in srgb,#e76f51 12%,transparent);--eybink:#e76f51;--factbg:#ffeee1}*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--fb),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,.disp{font-family:var(--fd);font-weight:var(--fdw);letter-spacing:var(--fdls);line-height:1.08;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sec{padding:64px 0;position:relative}
+.sec.tint{background:var(--tint)}
+.sec.dark{background:var(--deep);color:var(--deepink)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(28px,7vw,46px)}
+.sec-h p{margin:8px 0 0;color:var(--muted);max-width:560px}
+.dark .sec-h p{color:var(--deepmuted)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.kicker::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:var(--rb);padding:15px 22px;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--pri);color:var(--onpri);box-shadow:0 10px 24px -10px var(--pri)}
+.btn.a{background:var(--acc);color:var(--onacc)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.w{background:#fff;color:#111}
+.btn.wa{background:#1fae54;color:#fff}
+.btn.sm{padding:10px 16px;font-size:14px}
+.btn.full{width:100%}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:var(--surf);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--ink)}
+.chip.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.hs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 20px 6px;margin:0 -20px;scroll-snap-type:x proximity}
+.hs::-webkit-scrollbar{display:none}
+.hs>*{scroll-snap-align:start;flex:none}
+.card-s{background:var(--surf);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--line2)}
+.muted{color:var(--muted)}
+.tiny{font-size:12px}
+.note-s{font-size:12px;color:var(--muted);font-style:italic}
+/* demo strip */
+.demo{background:#111;color:#eee;font-size:13px;line-height:1.4;padding:9px 20px;text-align:center}
+.demo b{color:#fff}.demo a{color:#ffd166;font-weight:700}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--hbg);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line2);color:var(--hink)}
+header.top .in{display:flex;align-items:center;gap:10px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;flex:1}
+.mono{width:40px;height:40px;border-radius:var(--rm);display:grid;place-items:center;background:var(--pri);color:var(--onpri);font:var(--fdw) 17px/1 var(--fd);flex:none;letter-spacing:0;overflow:hidden}
+.mono img{width:100%;height:100%;object-fit:cover}
+.logo .nm{font:var(--fdw) 20px/1.05 var(--fd);letter-spacing:var(--fdls);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo .st{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--hmuted);margin-top:3px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#1fae54;box-shadow:0 0 0 3px rgba(31,174,84,.2)}
+.dot.off{background:#d9534f;box-shadow:0 0 0 3px rgba(217,83,79,.2)}
+.lang{display:flex;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);overflow:hidden;flex:none}
+.lang button{border:0;background:transparent;padding:7px 10px;font-size:12px;font-weight:800;cursor:pointer;color:var(--hmuted)}
+.lang button.on{background:var(--pri);color:var(--onpri)}
+.cartb{position:relative;width:44px;height:44px;border-radius:50%;border:0;background:var(--pri);color:var(--onpri);display:grid;place-items:center;cursor:pointer;flex:none}
+.cartb svg{width:22px;height:22px}
+.cartb i{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;border-radius:10px;background:var(--acc);color:var(--onacc);font:800 11px/20px var(--fb);font-style:normal;text-align:center;padding:0 5px;border:2px solid var(--bg)}
+.bump{animation:bump .45s}
+@keyframes bump{30%{transform:scale(1.25)}60%{transform:scale(.9)}}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero h1{font-size:clamp(40px,11vw,84px)}
+.hero .sub{font-size:clamp(16px,4.3vw,19px);margin:16px 0 26px;max-width:560px;opacity:.9}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .eyb{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;padding:7px 12px;border-radius:999px;background:var(--eybbg);color:var(--eybink)}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.facts>span{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--factbg)}
+/* hero: full */
+.hero.full{min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff}
+.hero.full .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.30) 30%,rgba(0,0,0,.66) 55%,rgba(0,0,0,.86) 100%)}
+.hero.full .wrap{position:relative;z-index:2;padding-bottom:44px;padding-top:120px;width:100%}
+.hero.full{--eybbg:rgba(255,255,255,.16);--eybink:#fff;--factbg:rgba(255,255,255,.14)}
+/* hero: split */
+.hero.split{padding:28px 0 52px;background:var(--herobg)}
+.hero.split .g{display:grid;gap:28px;align-items:center}
+.hero.split .ph{position:relative;aspect-ratio:1/1.02;border-radius:var(--rh);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.hero.split .ph img{width:100%;height:100%;object-fit:cover}
+.hero.split .ph .tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:#111;border-radius:16px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:75%}
+.hero.split .ph .tag b{display:block;font-size:17px;font-family:var(--fd)}
+@media(min-width:860px){.hero.split .g{grid-template-columns:1.05fr 1fr}.hero.split{padding:56px 0 72px}}
+/* hero: collage */
+.hero.collage{padding:26px 0 50px;background:var(--herobg)}
+.hero.collage .mos{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:clamp(300px,82vw,520px);margin-bottom:26px}
+.hero.collage .mos div{border-radius:var(--rh);overflow:hidden;position:relative;background:var(--tint)}
+.hero.collage .mos div:first-child{grid-row:span 2}
+.hero.collage .mos img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero.collage .mos div:hover img{transform:scale(1.05)}
+.hero.collage .mos .pr{position:absolute;right:8px;bottom:8px;background:var(--surf);color:var(--ink);font-weight:800;font-size:13px;border-radius:999px;padding:5px 10px}
+@media(min-width:860px){.hero.collage .g{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}.hero.collage .mos{order:2;margin:0}}
+/* hero: stack (big type + product rail) */
+.hero.stack{padding:36px 0 36px;background:var(--herobg)}
+.hero.stack h1{font-size:clamp(46px,13.5vw,110px);line-height:.95}
+.hero.stack .rail{margin-top:30px}
+.hero.stack .rail .it{width:150px;border-radius:var(--r);overflow:hidden;background:var(--surf);box-shadow:var(--sh);text-decoration:none;color:var(--ink)}
+.hero.stack .rail .it img{aspect-ratio:1;object-fit:cover;width:100%}
+.hero.stack .rail .it span{display:block;padding:8px 10px 10px;font-size:13px;font-weight:600;line-height:1.3}
+.hero.stack .rail .it b{display:block;color:var(--pri);font-family:var(--fd)}
+/* category chips w/ images */
+.cats{padding:22px 0 6px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:8px;width:84px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:600;text-align:center;line-height:1.25}
+.cat img{width:72px;height:72px;border-radius:var(--rcat);object-fit:cover;box-shadow:0 6px 16px -8px rgba(0,0,0,.4);border:3px solid var(--surf)}
+/* catalog */
+.tools{display:flex;gap:10px;margin-bottom:12px}
+.search{flex:1;display:flex;align-items:center;gap:8px;background:var(--surf);border:1.5px solid var(--line);border-radius:var(--rb);padding:0 14px;min-width:0}
+.search input{border:0;background:transparent;outline:0;padding:13px 0;width:100%;font-size:15px}
+.sort{border:1.5px solid var(--line);background:var(--surf);border-radius:var(--rb);padding:0 12px;font-size:14px;font-weight:600;max-width:42%}
+.tabs{position:sticky;top:64px;z-index:20;background:var(--bg);padding:10px 20px;margin:0 -20px 14px;border-bottom:1px solid var(--line2)}
+.dark .tabs{background:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1060px){.grid{grid-template-columns:repeat(4,1fr)}}
+.cgh{grid-column:1/-1;font:var(--fdw) 24px/1.1 var(--fd);margin:22px 0 2px;letter-spacing:var(--fdls);scroll-margin-top:140px}
+.cgh small{font:600 13px var(--fb);color:var(--muted);margin-left:6px;letter-spacing:0}
+.pc{position:relative;display:flex;flex-direction:column;background:var(--surf);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line2);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.pc:active{transform:scale(.985)}
+.pc .im{position:relative;aspect-ratio:var(--ar);overflow:hidden;background:var(--imgbg)}
+.pc .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pc:hover .im img{transform:scale(1.05)}
+.pc .bd{padding:11px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pc .nm{font-size:14px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ds{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ft{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px}
+.pc .pr{font:var(--fdw) 18px/1 var(--fd);color:var(--pricec)}
+.pc .ad{width:38px;height:38px;border-radius:var(--radd);border:0;background:var(--pri);color:var(--onpri);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;flex:none}
+.pc .fav{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;cursor:pointer;font-size:16px;color:#c0392b;z-index:2}
+.pc .badge{position:absolute;top:8px;left:8px;background:var(--acc);color:var(--onacc);font-size:11px;font-weight:800;padding:4px 8px;border-radius:999px;z-index:2}
+.pc .qn{position:absolute;bottom:8px;left:8px;background:var(--pri);color:var(--onpri);font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;display:none}
+.pc.inc .qn{display:block}
+/* card variants */
+.cv-overlay .pc .im{aspect-ratio:3/4}
+.cv-overlay .pc .bd{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff;padding-top:40px}
+.cv-overlay .pc .ds{color:rgba(255,255,255,.75)}
+.cv-overlay .pc .pr{color:#fff}
+.cv-row .grid{grid-template-columns:1fr}
+@media(min-width:760px){.cv-row .grid{grid-template-columns:1fr 1fr}}
+.cv-row .pc{flex-direction:row;align-items:stretch}
+.cv-row .pc .im{width:118px;aspect-ratio:auto;flex:none}
+.cv-row .pc .ds{-webkit-line-clamp:2}
+.cv-flat .pc{box-shadow:none;border:1.5px solid var(--line)}
+.cv-flat .pc .im{background:#fff;margin:8px;border-radius:calc(var(--r) - 6px)}
+.cv-flat .pc .im img{object-fit:contain;padding:8px}
+.cv-tall .pc{box-shadow:none;border:0;background:transparent;border-radius:0}
+.cv-tall .pc .im{aspect-ratio:3/4;border-radius:var(--r)}
+.cv-tall .pc .bd{padding:10px 2px 0}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+/* sheet / drawer */
+.shade{position:fixed;inset:0;background:rgba(10,10,12,.5);z-index:80;opacity:0;pointer-events:none;transition:.25s}
+.shade.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--surf);color:var(--ink);border-radius:26px 26px 0 0;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 -20px 60px rgba(0,0,0,.25);overscroll-behavior:contain}
+.sheet.on{transform:none}
+@media(min-width:760px){.sheet{left:50%;width:560px;margin-left:-280px;bottom:20px;border-radius:26px;max-height:88vh}}
+.sheet .grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:10px auto 0}
+.sheet .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--tint);cursor:pointer;font-size:18px;z-index:3;color:var(--ink)}
+.sheet .pad{padding:16px 20px 24px}
+.qv .im{aspect-ratio:1.15;overflow:hidden;background:var(--imgbg)}
+.qv .im img{width:100%;height:100%;object-fit:cover}
+.qv h3{font-size:24px;margin:4px 0 6px}
+.qv .pr{font:var(--fdw) 26px var(--fd);color:var(--pricec)}
+.qrow{display:flex;align-items:center;gap:12px;margin-top:16px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.qty button{width:42px;height:44px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--ink)}
+.qty b{min-width:26px;text-align:center}
+.opt{margin-top:14px}
+.opt label{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
+.opt .chips{display:flex;flex-wrap:wrap;gap:8px}
+.fld{display:block;margin-top:12px}
+
+.fld input,.fld select,.fld textarea{width:100%;border:1.5px solid var(--line);background:var(--bg2);border-radius:14px;padding:12px 14px;font-size:16px;outline:0}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--pri)}
+.seg{display:flex;background:var(--tint);border-radius:999px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:999px;padding:10px;font-weight:700;cursor:pointer;color:var(--ink)}
+.seg button.on{background:var(--surf);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+/* cart */
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line2)}
+.ci img{width:62px;height:62px;border-radius:14px;object-fit:cover;flex:none;background:var(--imgbg)}
+.ci .t{flex:1;min-width:0;font-size:14px;line-height:1.3}
+.ci .t b{display:block;font-weight:600}
+.ci .t small{color:var(--muted);display:block;margin-top:2px}
+.ci .qty button{width:34px;height:36px}
+.prog{background:var(--tint);border-radius:14px;padding:12px 14px;font-size:13.5px;font-weight:600;margin:12px 0}
+.prog .bar{height:7px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:8px}
+.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));border-radius:4px;transition:width .5s}
+.tot{display:flex;justify-content:space-between;font-size:15px;padding:4px 0}
+.tot.big{font:var(--fdw) 22px var(--fd);padding-top:10px}
+.ups .it{width:120px;background:var(--bg2);border-radius:14px;overflow:hidden;font-size:12px}
+.ups .it img{aspect-ratio:1;object-fit:cover;width:100%}
+.ups .it div{padding:6px 8px 8px;line-height:1.25}
+.ups .it button{margin-top:6px;width:100%;border:0;border-radius:999px;background:var(--pri);color:var(--onpri);font-weight:800;padding:6px;cursor:pointer}
+.days{display:flex;gap:8px}
+.days button{border:1.5px solid var(--line);background:var(--bg2);border-radius:14px;padding:8px 10px;min-width:64px;cursor:pointer;line-height:1.2;color:var(--ink)}
+.days button b{display:block;font-size:15px}
+.days button small{font-size:11px;color:var(--muted)}
+.days button.on{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+.days button.on small{color:var(--onpri);opacity:.8}
+/* floating cart bar */
+.cbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--pri);color:var(--onpri);border-radius:999px;padding:8px 8px 8px 20px;display:flex;align-items:center;gap:12px;box-shadow:0 16px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1);cursor:pointer;max-width:560px;margin:0 auto}
+.cbar.on{transform:none}
+.cbar .t{flex:1;font-weight:700;font-size:15px;line-height:1.2}
+.cbar .t small{display:block;font-weight:600;font-size:12px;opacity:.8}
+.cbar b{background:var(--onpri);color:var(--pri);border-radius:999px;padding:11px 16px;font-size:15px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:55;width:56px;height:56px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(31,174,84,.7);transition:bottom .35s}
+.fab svg{width:30px;height:30px;fill:#fff}
+body.hascart .fab{bottom:86px}
+.toast{position:fixed;left:50%;top:76px;transform:translate(-50%,-20px);background:#111;color:#fff;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:120;opacity:0;pointer-events:none;transition:.3s;max-width:90%;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* info */
+.info{display:grid;gap:14px}
+@media(min-width:860px){.info{grid-template-columns:1fr 1fr}}
+.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.hours div.today{font-weight:800;color:var(--pri)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--pri)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--muted)}
+footer.ft{padding:40px 0 120px;background:var(--deep);color:var(--deepink);font-size:14px}
+footer.ft .nm{font:var(--fdw) 28px var(--fd)}
+footer.ft a{color:var(--deepink)}
+/* recently viewed / shared wishlist */
+.recent .it{width:96px;text-decoration:none;color:var(--ink);font-size:12px;line-height:1.25;cursor:pointer}
+.recent .it img{width:96px;height:96px;border-radius:16px;object-fit:cover;margin-bottom:6px}
+.wishbar{background:var(--acc);color:var(--onacc);padding:12px 20px;font-weight:700;text-align:center;display:none}
+/* motif */
+.motif{position:absolute;inset:0;pointer-events:none;opacity:var(--motifop);background-image:var(--motif);background-size:var(--motifsz)}
+/* thanks */
+.thx{text-align:center}
+.thx .big{font-size:56px}
+/* owner */
+.owner{background:#0f0f12;color:#f3f0ea;padding:70px 0 120px;font-size:16px}
+.owner .lead{font-size:18px;color:#d8d3ca;max-width:720px}
+.owner h2{font-family:var(--fd);font-size:clamp(32px,8vw,52px);color:#fff}
+.owner h3{font-family:var(--fd);font-size:24px;color:#fff;margin:44px 0 14px}
+.owner .pill{display:inline-block;background:#ffd166;color:#111;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.steps{display:grid;gap:12px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{background:#1b1b21;border-radius:20px;padding:18px}
+.steps b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ffd166;color:#111;margin-bottom:10px}
+.steps h4{margin:0 0 6px;font-size:17px;color:#fff}
+.steps p{margin:0;color:#b9b3a8;font-size:14.5px}
+.og{display:grid;gap:24px;align-items:center;margin-top:20px}
+@media(min-width:860px){.og{grid-template-columns:330px 1fr}}
+.phone{width:300px;max-width:100%;margin:0 auto;background:#0b141a;border-radius:34px;padding:12px;border:3px solid #2c2c33;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone .hd{display:flex;align-items:center;gap:10px;background:#1f2c33;border-radius:22px 22px 0 0;padding:12px;color:#e9edef;font-size:14px}
+.phone .hd i{width:34px;height:34px;border-radius:50%;background:var(--pri);display:grid;place-items:center;color:var(--onpri);font-style:normal;font-weight:800}
+.phone .bd{background:#0b141a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='1.2' fill='%23ffffff10'/%3E%3C/svg%3E");padding:14px 10px 18px;border-radius:0 0 22px 22px;min-height:300px}
+.phone .msg{background:#005c4b;color:#e9edef;border-radius:12px 0 12px 12px;padding:9px 11px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;margin-left:24px}
+.phone .msg small{display:block;text-align:right;color:#9fc5bb;font-size:10.5px;margin-top:4px}
+.ben{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ben li{display:flex;gap:12px;align-items:flex-start;color:#d8d3ca}
+.ben li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#1fae54;color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;margin-top:1px}
+.ben b{color:#fff}
+.feats{display:flex;flex-wrap:wrap;gap:8px}
+.feats span{background:#1b1b21;border:1px solid #2c2c33;border-radius:999px;padding:8px 13px;font-size:14px;color:#e9e4da}
+.tiers{display:grid;gap:14px}
+@media(min-width:760px){.tiers{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.tiers{grid-template-columns:repeat(4,1fr)}}
+.tier{background:#1b1b21;border:1.5px solid #2c2c33;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:6px;position:relative}
+.tier.hl{border-color:#ffd166;background:linear-gradient(180deg,#24211a,#1b1b21)}
+.tier .rib{position:absolute;top:-12px;left:20px;background:#ffd166;color:#111;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+.tier .tn{font-family:var(--fd);font-size:24px;color:#fff}
+.tier .td{color:#b9b3a8;font-size:14px}
+.tier .tp{font-family:var(--fd);font-size:40px;color:#ffd166;margin:6px 0}
+.tier ul{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px;color:#d8d3ca}
+.tier li::before{content:"• ";color:#ffd166}
+.tier .btn{margin-top:auto}
+.qrbox{display:flex;gap:18px;align-items:center;background:#1b1b21;border-radius:20px;padding:18px;flex-wrap:wrap}
+.qrbox img{width:120px;height:120px;border-radius:12px;background:#fff;padding:6px}
+.g>*,.cb>*,.finder>*,.box>*,.cardd>*,.info>*,.og>*,.split2>*{min-width:0}
+.fld>span{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px}
+.fld span{display:inline}
+
+.mono.wide{width:auto;height:42px;aspect-ratio:auto;padding:0;background:none}.mono.wide img{width:auto;height:42px;max-width:150px;object-fit:contain;border-radius:var(--rm)}
+.logo.lgw .nm{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero.full h1 em{color:color-mix(in srgb,var(--acc) 50%,#fff)!important}
+.t-zoo{--fs:inherit}
+/*mw*/.ani>*,.hc>*,.pp>*,.prec>*{min-width:0}
+.t-zoo .hero h1 em{font-style:normal;color:var(--acc)}
+.pp{display:grid;gap:18px}
+@media(min-width:900px){.pp{grid-template-columns:1fr 1.1fr;align-items:start}}
+.pform{background:var(--surf);border-radius:var(--rh);padding:20px;box-shadow:var(--sh)}
+.pform h4{margin:16px 0 10px;font-size:15px}.pform h4:first-child{margin-top:0}
+.ani{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.ani button{border:2px solid var(--line);background:var(--bg);border-radius:18px;padding:10px 4px 8px;font-size:28px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--ink);transition:.2s}
+.ani button span{font-size:11.5px;font-weight:700}
+.ani button.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,var(--surf));transform:translateY(-3px)}
+.wt{display:flex;align-items:center;gap:12px}.wt input{flex:1;accent-color:var(--pri)}.wt b{min-width:62px;text-align:right;font:var(--fdw) 20px var(--fd)}
+.idc{position:relative;border-radius:22px;padding:20px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 55%,var(--acc)));color:var(--onpri);overflow:hidden;box-shadow:0 24px 50px -24px color-mix(in srgb,var(--pri) 80%,#000)}
+.idc::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.12)}
+.idc .top{display:flex;gap:14px;align-items:center;position:relative;z-index:1}
+.idc .av{width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;font-size:42px;flex:none;animation:wig 2.4s ease-in-out infinite}
+@keyframes wig{0%,100%{transform:rotate(0)}50%{transform:rotate(-8deg)}}
+.idc h3{margin:0;font:var(--fdw) 28px/1.05 var(--fd)}
+.idc small{opacity:.85;font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.idc .st3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px;position:relative;z-index:1}
+.idc .st3 div{background:rgba(255,255,255,.16);border-radius:14px;padding:10px;text-align:center}
+.idc .st3 b{display:block;font:var(--fdw) 22px var(--fd)}
+.idc .st3 span{font-size:11px;opacity:.9}
+.bowl{display:flex;align-items:flex-end;gap:12px;margin-top:14px;position:relative;z-index:1;font-size:13px}
+.bowl i{display:block;width:70px;height:34px;border-radius:0 0 40px 40px;background:rgba(255,255,255,.9);position:relative;overflow:hidden;flex:none}
+.bowl i::before{content:"";position:absolute;left:8%;right:8%;bottom:0;height:var(--fill,50%);background:#c98a4b;border-radius:0 0 30px 30px;transition:height .5s}
+.prec{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+.prec .pi{background:var(--surf);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
+.prec .pi img{width:100%;aspect-ratio:1;object-fit:contain;background:var(--imgbg);padding:6px;cursor:pointer}
+.prec .pi>div{padding:8px 10px 10px;font-size:12.5px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prec .pi b{line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prec .pi .rw{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.prec .pi .rw button{border:0;background:var(--pri);color:var(--onpri);border-radius:10px;padding:6px 10px;font-weight:800;cursor:pointer}
+.prec .pi .dy{font-size:11px;color:var(--pri);font-weight:800}
+.afl{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 16px}
+.hc{display:grid;gap:12px}
+@media(min-width:760px){.hc{grid-template-columns:repeat(3,1fr)}}
+.hc button{border:0;text-align:left;background:var(--surf);border-radius:var(--rh);padding:18px;box-shadow:var(--sh);cursor:pointer;color:var(--ink);display:flex;gap:14px;align-items:center}
+.hc button i{font-style:normal;font-size:30px;width:56px;height:56px;border-radius:16px;background:var(--tint);display:grid;place-items:center;flex:none}
+.hc button b{display:block;font-size:15px}.hc button span{font-size:12.5px;color:var(--muted)}
+.xts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.xt{all:unset;cursor:pointer;background:var(--card,#fff);border-radius:var(--rm,14px);padding:14px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:4px;min-height:118px}.xt i{font-style:normal;font-size:26px}.xt b{font-size:15px;line-height:1.2}.xt small{font-size:12.5px;opacity:.7;line-height:1.3}
+@media(min-width:760px){.xts{grid-template-columns:repeat(4,1fr)}}
+.xhol{background:var(--pri);color:var(--onpri,#fff);padding:12px 0}.xhol .wrap{display:flex;gap:10px;align-items:center}.xhol b{font-size:15px}.xhol span{flex:1;font-size:14px;line-height:1.35}.xhol .n{font-size:26px;font-weight:800;line-height:1;text-align:center;min-width:54px}.xhol .n small{display:block;font-size:11px;font-weight:600;opacity:.8}.xhol a{background:#fff;color:#111;border-radius:999px;padding:8px 12px;font-weight:700;font-size:13px;white-space:nowrap;text-decoration:none}
+.xrow{display:flex;gap:12px;align-items:center;margin:10px 0}.xres{display:grid;gap:10px}.xres .ri,.xct .ci{display:flex;gap:12px;align-items:center;background:rgba(127,127,127,.08);border-radius:12px;padding:8px}.xres img{width:64px;height:64px;border-radius:10px;object-fit:cover}.xres .ri div{flex:1;min-width:0}.xres .ri b{display:block;font-size:14px}
+.xct{display:grid;grid-template-columns:repeat(var(--n,1),1fr);gap:8px}.xct .ci{flex-direction:column;align-items:stretch;text-align:center;font-size:13px}.xct img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}.xct .ci .rm{all:unset;cursor:pointer;font-size:12px;opacity:.6}
+.xchks{display:flex;flex-wrap:wrap;gap:8px}.xchk{display:flex;gap:6px;align-items:center;background:rgba(127,127,127,.1);border-radius:999px;padding:8px 12px;font-size:14px}
+.xnote{background:rgba(127,127,127,.1);border-radius:12px;padding:12px;font-size:14px;line-height:1.5;margin-top:10px}.xbig{font-size:22px;font-weight:800;margin:12px 0;line-height:1.35}
+.xlist{display:grid;gap:10px;margin-top:8px}.xlist>div{display:flex;gap:12px;align-items:flex-start}.xlist i{font-style:normal;font-size:24px}.xlist b{display:block}.xlist small{opacity:.75}
+.xzoom{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:200;display:none;overflow:auto;touch-action:pinch-zoom}.xzoom.on{display:grid;place-items:center}.xzoom img{max-width:100%;max-height:100%}.xzoom button{position:fixed;top:14px;right:14px;all:unset;color:#fff;font-size:28px;cursor:pointer;position:fixed}
+.xcmpb{position:fixed;left:14px;bottom:86px;z-index:60;background:#111;color:#fff;border:0;border-radius:999px;padding:10px 14px;font-weight:700;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
+.search .xmic{all:unset;cursor:pointer;font-size:18px;padding:0 4px}.logo .nm em{font-style:normal;color:var(--acc)}</style></head>
+<body class="t-zoo lt"><div class="demo"><span data-ru="Уважаемое руководство &lt;b&gt;Zoo Malakan&lt;/b&gt;, это &lt;b&gt;демо-сайт&lt;/b&gt;, подготовленный для вас.">Hörmətli <b>Zoo Malakan</b> rəhbərliyi, bu sizin üçün hazırladığımız <b>nümunə saytdır</b>.</span> <a href="#sahib"><span data-ru="Подробнее ↓">Ətraflı ↓</span></a></div>
+<div class="wishbar" id="wishbar"></div>
+<header class="top"><div class="wrap in"><a class="logo" href="#"><span class="mono"><img src="../../zoo-malakan/img/logo.png" alt=""></span><span style="min-width:0"><span class="nm">Zoo <em>Malakan</em></span><span class="st" id="stat"></span></span></a>
+<div class="lang"><button data-l="az" class="on">AZ</button><button data-l="ru">RU</button></div><button class="cartb" id="cartbtn" aria-label="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><i id="ccount" style="display:none">0</i></button></div></header>
+<div class="xhol" id="xhol" style="display:none"></div><section class="hero split"><div class="motif"></div><div class="wrap g"><div class="ph rv"><img src="../../zoo-malakan/img/65f8632ff9887ae49342d634.jpg" alt=""><div class="tag"><span data-ru="Наш выбор">Seçimimiz</span><b>Dreamies With Tasty Chicken 60qr</b>16.5 ₼</div></div><div><div class="eyb"><span lang="en">Zoo Malakan</span> · <span data-ru="Баку">Bakı</span></div><h1><span data-ru="Напомним &lt;em&gt;до того&lt;/em&gt;, как корм закончится">Yem bitməzdən <em>əvvəl</em> xəbər verək</span></h1><p class="sub"><span data-ru="Корм, игрушки, аксессуары — фильтр по питомцу, заказ в WhatsApp.">Yem, oyuncaq, aksesuar: heyvanınıza görə süzün, sifariş WhatsApp-a gəlsin.</span></p><div class="cta"><a class="btn a" href="#profil"><span data-ru="Создать профиль">Profil yarat</span></a><a class="btn o" href="#katalog"><span data-ru="Каталог">Kataloq</span></a></div><div class="facts"><span>🕘 10:00–24:00</span><span><span data-ru="🚚 Доставка до двери">🚚 Qapıya çatdırılma</span></span><span>✨ 85+ <span data-ru="товаров">məhsul</span></span></div></div></div></section><div id="againw" style="display:none" class="wrap"><div class="card-s" style="padding:14px 16px;margin:18px 0 0;display:flex;align-items:center;gap:12px"><span style="font-size:26px">↻</span><div style="flex:1;font-weight:700"><span data-ru="Повторите прошлый заказ">Əvvəlki sifarişinizi təkrarlayın</span></div><button class="btn p sm" id="again"><span data-ru="Повторить">Təkrarla</span></button></div></div>
+<section class="cats"><div class="wrap"><div class="hs"><a class="cat" href="#cg0" data-cat="0"><img loading="lazy" src="../../zoo-malakan/img/p_DeXFnoto0yv_1.jpg" alt="">Yeni məhsullar</a><a class="cat" href="#cg1" data-cat="1"><img loading="lazy" src="../../zoo-malakan/img/65f8632ff9887ae49342d5e5.jpg" alt="">Mükafat yemi</a><a class="cat" href="#cg2" data-cat="2"><img loading="lazy" src="../../zoo-malakan/img/65f8632ff9887ae49342d5ef.jpg" alt="">Quru yem çəki ilə ( су</a><a class="cat" href="#cg3" data-cat="3"><img loading="lazy" src="../../zoo-malakan/img/65f8632ff9887ae49342d60e.jpg" alt="">Nəm yem</a><a class="cat" href="#cg4" data-cat="4"><img loading="lazy" src="../../zoo-malakan/img/66aa6eb83bb2f93e38182304.jpg" alt="">Aksessuar</a><a class="cat" href="#cg5" data-cat="5"><img loading="lazy" src="../../zoo-malakan/img/6776efd6dcd9c358db981437.jpg" alt="">Miska</a><a class="cat" href="#cg6" data-cat="6"><img loading="lazy" src="../../zoo-malakan/img/65f8632ff9887ae49342d638.jpg" alt="">Quş və gəmirici yemlər</a><a class="cat" href="#cg7" data-cat="7"><img loading="lazy" src="../../zoo-malakan/img/66a94bcebcc4ca0e4427ba1e.jpg" alt="">Shampun</a><a class="cat" href="#cg8" data-cat="8"><img loading="lazy" src="../../zoo-malakan/img/d899a01e33a722df2abb6001.jpg" alt="">Qum-наполнители</a></div></div></section>
+<section class="sec" id="profil"><div class="motif"></div><div class="wrap">
+<div class="sec-h rv "><div><span class="kicker"><span data-ru="Профиль питомца">Ev heyvanı profili</span></span><h2><span data-ru="Сколько корма нужно вашему другу?">Dostunuza nə qədər yem lazımdır?</span></h2><p><span data-ru="Выберите питомца, возраст и вес — покажем норму, на сколько хватит пачки и подходящие товары.">Heyvanınızı, yaşını və çəkisini seçin: gündəlik normanı, paketin neçə gün çatacağını və ona uyğun məhsulları dərhal göstərəcəyik.</span></p></div></div>
+<div class="pp"><div class="pform rv"><h4><span data-ru="Кто?">Kim?</span></h4><div class="ani" id="ani"></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px"><label class="fld"><span><span data-ru="Кличка">Adı</span></span><input id="pn" maxlength="16" placeholder="Məs: Mırmır" data-ruph="Напр.: Мурзик"></label>
+<div><h4 style="margin:12px 0 6px;font-size:13.5px"><span data-ru="Возраст">Yaşı</span></h4><div id="page" style="display:flex;gap:6px;flex-wrap:wrap"><button class="chip" data-g="0"><span data-ru="Малыш">Bala</span></button><button class="chip on" data-g="1"><span data-ru="Взрослый">Yetkin</span></button><button class="chip" data-g="2"><span data-ru="Пожилой">Yaşlı</span></button></div></div></div>
+<h4><span data-ru="Вес">Çəkisi</span></h4><div class="wt"><input type="range" id="pw" min="1" max="12" step="0.5" value="4"><b id="pwv"></b></div></div>
+<div class="rv"><div class="idc"><div class="top"><span class="av" id="idav"></span><div><small id="idt"></small><h3 id="idn"></h3></div></div>
+<div class="st3"><div><b id="idg"></b><span><span data-ru="корма в день">gündə yem</span></span></div><div><b id="idw"></b><span><span data-ru="вес">çəki</span></span></div><div><b id="idd"></b><span><span data-ru="хватит пачки">paket çatır</span></span></div></div>
+<div class="bowl"><i></i><span id="bowlt"></span></div></div>
+<p class="note-s" style="margin:8px 0 0"><span data-ru="Норма ориентировочная, смотрите упаковку и советы ветеринара.">Norma təxminidir, paketdəki təlimata və həkim tövsiyəsinə baxın.</span></p>
+<div class="prec" id="prec"></div><button class="btn o full" id="prem" style="margin-top:12px">🔔 <span data-ru="Напомнить, когда корм закончится">Yem bitməzdən əvvəl xatırlat</span></button></div></div></div></section><section class="sec tint" id="saglamliq"><div class="wrap"><div class="sec-h rv "><div><span class="kicker"><span data-ru="Календарь здоровья">Sağlamlıq təqvimi</span></span><h2><span data-ru="Не забывайте о прививках и уходе">Peyvənd və baxımı unutmayın</span></h2><p><span data-ru="Одно касание — и телефон напомнит вовремя.">Bir toxunuşla telefonunuzun təqviminə düşür və vaxtı gələndə xatırladır.</span></p></div></div>
+<div class="hc rv"><button data-hc="0"><i>💉</i><span><b><span data-ru="Ежегодная прививка">İllik peyvənd</span></b><span><span data-ru="напоминание раз в год">hər il xatırlatma</span></span></span></button>
+<button data-hc="1"><i>🛡</i><span><b><span data-ru="От паразитов">Parazit dərmanı</span></b><span><span data-ru="каждые 3 месяца">hər 3 aydan bir</span></span></span></button>
+<button data-hc="2"><i>✂️</i><span><b><span data-ru="Уход за шерстью и когтями">Tük və dırnaq baxımı</span></b><span><span data-ru="каждый месяц">hər ay</span></span></span></button></div></div></section><section class="sec cv-soft" id="katalog"><div class="wrap">
+<div class="sec-h rv"><div><span class="kicker"><span data-ru="Каталог">Kataloq</span></span><h2><span data-ru="Все товары">Bütün məhsullar</span></h2><p><span data-ru="Фильтр по питомцу, поиск и избранное.">Heyvana görə süzün, axtarın, sevdiklərinizi ♥ ilə yadda saxlayın.</span></p></div><button class="btn o sm" id="wishshare" style="display:none">♥ <span data-ru="Поделиться избранным">İstək siyahısını paylaş</span></button></div>
+<div class="tools"><label class="search">🔍<input id="q" placeholder="Axtar: royal canin, qum, oyuncaq..." data-ruph="Поиск: royal canin, наполнитель..."></label><select class="sort" id="sort"><option value="rec" data-ru="Рекомендуем">Tövsiyə</option><option value="lo" data-ru="↑ Дешевле">↑ Ucuzdan</option><option value="hi" data-ru="↓ Дороже">↓ Bahadan</option></select></div>
+<div class="tabs"><div class="hs" id="tabs"><button class="chip on" data-k="all"><span data-ru="Все">Hamısı</span></button><button class="chip" data-k="fav">♥ <span data-ru="Избранное">Seçilmişlər</span></button><button class="chip" data-k="0">Yeni məhsullar</button><button class="chip" data-k="1">Mükafat yemi</button><button class="chip" data-k="2">Quru yem çəki ilə ( сухой </button><button class="chip" data-k="3">Nəm yem</button><button class="chip" data-k="4">Aksessuar</button><button class="chip" data-k="5">Miska</button><button class="chip" data-k="6">Quş və gəmirici yemləri</button><button class="chip" data-k="7">Shampun</button><button class="chip" data-k="8">Qum-наполнители</button></div></div><div class="afl" id="afl"></div>
+<div class="grid" id="grid"></div></div></section><section class="sec" id="seenw" style="display:none;padding-top:0"><div class="wrap"><h3 style="font-size:22px;margin-bottom:12px"><span data-ru="Вы недавно смотрели">Son baxdıqlarınız</span></h3><div class="hs recent" id="seen"></div></div></section><section class="sec" id="xtools"><div class="wrap"><div class="sec-h rv"><div><span class="kicker"><span data-ru="Только на нашем сайте">Yalnız bizim saytda</span></span><h2><span data-ru="Для вашего удобства">Rahatlıq üçün</span></h2></div></div><div class="xts"><button class="xt" data-xs="surp"><i>🎲</i><b><span data-ru="Подбор по бюджету">Büdcəyə görə seçim</span></b><small><span data-ru="Укажите сумму — покажем 3 варианта">Məbləği seçin, sizə uyğun 3 variant göstərək</span></small></button><button class="xt" data-xs="cmp"><i>⚖️</i><b><span data-ru="Сравнение">Müqayisə</span></b><small><span data-ru="Сравните товары рядом">Bəyəndiyiniz məhsulları yan-yana tutuşdurun</span></small></button><button class="xt" data-xs="nf"><i>🔎</i><b><span data-ru="Не нашли нужное?">Axtardığınızı tapmadınız?</span></b><small><span data-ru="Напишите или пришлите фото — найдём">Yazın və ya şəklini göndərin, sizin üçün tapaq</span></small></button><button class="xt" data-xs="news"><i>🔔</i><b><span data-ru="Узнавайте о новинках">Yeniliklərdən xəbər alın</span></b><small><span data-ru="Напишем о новинках и акциях">Yeni məhsul və aksiyalar olanda sizə yazaq</span></small></button><button class="xt" data-xs="app"><i>📲</i><b><span data-ru="Установить как приложение">Telefona tətbiq kimi əlavə et</span></b><small><span data-ru="Открывается в одно касание с главного экрана">Bir toxunuşla açılsın, ana ekranda dursun</span></small></button></div></div></section><section class="sec" id="haqqimizda"><div class="wrap"><div class="sec-h rv"><div><span class="kicker"><span data-ru="О нас">Haqqımızda</span></span><h2>Zoo Malakan</h2></div></div><p class="rv" style="font-size:17px;line-height:1.6;max-width:680px;margin:0 0 18px">Zoo mağaza: yem, oyuncaq, aksesuar və gigiyena məhsulları. Baytarlıq və qruminq xidməti də var.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px"><div class="card-s rv" style="padding:16px 18px;display:flex;gap:12px;align-items:flex-start"><span style="font-size:24px;line-height:1">🚚</span><div><b style="display:block;margin-bottom:4px">Çatdırılma</b><span class="muted">Pulsuz çatdırılma</span></div></div></div></div></section><section class="sec tint" id="elaqe"><div class="wrap"><div class="sec-h rv"><div><span class="kicker"><span data-ru="Как нас найти">Bizi tapın</span></span><h2><span data-ru="Адрес и часы работы">Ünvan və iş saatları</span></h2></div></div>
+<div class="info"><div class="card-s rv" style="padding:22px"><h3 style="font-size:22px">📍 Bülbül küçəsi 12, Bakı</h3><p class="muted" style="margin:6px 0 16px"><span data-ru="Можно приходить вместе с питомцем 🐾">Mağazaya heyvanınızla da gələ bilərsiniz 🐾</span></p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn p sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Zoo%20Malakan%20B%C3%BClb%C3%BCl%20k%C3%BC%C3%A7%C9%99si%2012%2C%20Bak%C4%B1%20Bak%C4%B1">Google Maps</a><a class="btn o sm" target="_blank" rel="noopener" href="https://waze.com/ul?q=B%C3%BClb%C3%BCl%20k%C3%BC%C3%A7%C9%99si%2012%2C%20Bak%C4%B1%20Bak%C4%B1">Waze</a><a class="btn o sm" href="tel:+994773372277">📞 <span data-ru="Позвонить">Zəng et</span></a></div>
+<div class="hours" style="margin-top:18px"><div data-day="monday"><span data-ru="Понедельник">Bazar ertəsi</span><b>10:00–24:00</b></div><div data-day="tuesday"><span data-ru="Вторник">Çərşənbə axşamı</span><b>10:00–24:00</b></div><div data-day="wednesday"><span data-ru="Среда">Çərşənbə</span><b>10:00–24:00</b></div><div data-day="thursday"><span data-ru="Четверг">Cümə axşamı</span><b>10:00–24:00</b></div><div data-day="friday"><span data-ru="Пятница">Cümə</span><b>10:00–24:00</b></div><div data-day="saturday"><span data-ru="Суббота">Şənbə</span><b>10:00–24:00</b></div><div data-day="sunday"><span data-ru="Воскресенье">Bazar</span><b>10:00–24:00</b></div></div></div>
+<div class="card-s faq rv" style="padding:8px 22px 18px"><h3 style="font-size:22px;margin-top:14px"><span data-ru="Частые вопросы">Tez-tez verilən suallar</span></h3><details><summary><span data-ru="Доставляете тяжёлые мешки?">Ağır yem kisələrini çatdırırsınız?</span></summary><p><span data-ru="Да, до двери.">Bəli, istənilən çəkidə yemi qapıya qədər çatdırırıq.</span></p></details><details><summary><span data-ru="Не знаю, какой корм выбрать">Hansı yemi seçəcəyimi bilmirəm</span></summary><p><span data-ru="Выберите питомца в профиле или спросите в WhatsApp.">Profil bölməsində heyvanınızı seçin, uyğun yemlər çıxacaq. WhatsApp-da da məsləhət veririk.</span></p></details><details><summary><span data-ru="Можно заказывать регулярно?">Müntəzəm sifariş etmək olar?</span></summary><p><span data-ru="Да, есть напоминание и повтор заказа в один клик.">Bəli. “Yem bitməzdən əvvəl xatırlat” düyməsi telefonunuza xatırlatma qoyur, sifarişi isə bir kliklə təkrarlayırsınız.</span></p></details><details><summary><span data-ru="Есть ветеринарные товары?">Baytar məhsulları varmı?</span></summary><p><span data-ru="Есть в каталоге, остальное — по запросу.">Mövcud olanlar kataloqdadır, qeyd hissəsinə yazın, əlavə məhsul tapaq.</span></p></details></div></div></div></section><footer class="ft"><div class="wrap"><div class="nm">Zoo Malakan</div><p style="opacity:.75;max-width:520px"><span data-ru="Корм, аксессуары и забота о питомцах.">Ev heyvanları üçün yem, aksesuar və qayğı.</span></p>
+<p>📍 Bülbül küçəsi 12, Bakı · 🕘 10:00–24:00<br>📞 <a href="tel:+994773372277">+994 77 337 22 77</a></p><p class="tiny" style="opacity:.5">© 2026 Zoo Malakan</p></div></footer><section class="owner" id="sahib"><div class="wrap">
+<span class="pill">Zoo Malakan rəhbərliyi üçün izah</span>
+<h2>Bu sayt nədir?</h2>
+<p class="lead">Bu, <b style="color:#fff">Zoo Malakan üçün xüsusi hazırladığımız nümunə saytdır.</b> Kataloqda sizin real məhsullarınız, şəkilləriniz və qiymətləriniz var. Dizayn və rənglər də sizin üslubunuza uyğun seçilib. Sayt hələ heç yerdə yayımlanmayıb, onu yalnız siz görürsünüz.</p>
+<p class="lead">Bəyənsəniz, sayt <b style="color:#fff">öz domeninizdə (məsələn, zoomalakan.az)</b> açılacaq. Müştəriləriniz Instagram-dakı linkdən, vitrindəki QR koddan və ya Google-dan girib birbaşa sizdən sifariş verəcək.</p>
+<h3>Necə işləyir?</h3>
+<div class="steps"><div><b>1</b><h4>Müştəri saytı açır</h4><p>Instagram-dakı linkdən, QR koddan və ya Google-da “Zoo Malakan” yazaraq.</p></div>
+<div><b>2</b><h4>Heyvanını tanıdır</h4><p>Pişiyini və ya itini, çəkisini seçir: gündəlik normanı, uyğun yemi görür, səbətə atır.</p></div>
+<div><b>3</b><h4>Sifariş sizə gəlir</h4><p>“Sifariş et” düyməsini basır, sifariş WhatsApp-ınıza hazır mesaj kimi düşür. Siz sadəcə təsdiqləyirsiniz.</p></div></div>
+<div class="og"><div class="phone"><div class="hd"><i>ZM</i><div>Yeni müştəri<br><small style="color:#8696a0">WhatsApp</small></div></div><div class="bd"><div class="msg">🛍 Yeni sifariş #A7K2
+Zoo Malakan saytından
+━━━━━━━━━━
+1) WANPY Dog Treats BEEF Stakes × 2 — 21 ₼
+━━━━━━━━━━
+Cəmi: 21 ₼
+
+🐾 🐱 Mırmır, 4 kq
+
+🚚 Çatdırılma (Yasamal)
+📅 Sabah, 10:00–12:00
+📍 Şərifzadə küç. 7<small>21:14 ✓✓</small></div></div></div>
+<div><h3 style="margin-top:0">Sifariş WhatsApp-ınıza belə gələcək</h3><p class="lead" style="font-size:16px">Solda real nümunədir: müştərinin seçdiyi hər şey bir mesajda, nömrəsi ilə gəlir. Telefonda uzun-uzun soruşmağa, səhv başa düşməyə ehtiyac qalmır.</p>
+<h3 style="font-size:20px">Sizin üçün faydası</h3><ul class="ben"><li><span><b>Komissiya yoxdur:</b> saytdan gələn sifarişə heç kim faiz kəsmir, bütün məbləğ sizə qalır.</span></li><li><span><b>Müştəri sizin olur:</b> nömrəsi sizdə qalır, bayramlarda və yeniliklərdə özünüz yaza bilərsiniz.</span></li><li><span><b>Google-da tapılırsınız:</b> “Bakıda zoomağaza” axtaranlar sizin saytınıza düşə bilər.</span></li><li><span><b>Gecə də sifariş qəbul olunur:</b> siz bağlı olanda belə müştəri sifarişini yazıb göndərir, səhər cavab verirsiniz.</span></li><li><span><b>Instagram üçün ideal:</b> profildəki tək link bütün kataloqu, qiymətləri və sifarişi bir yerdə göstərir.</span></li></ul></div></div>
+<h3>Bu saytda müştəri üçün nələr var?</h3><div class="feats"><span>🐾 Ev heyvanı profili və ID kartı</span><span>🥣 Çəkiyə görə gündəlik yem norması</span><span>📦 Paketin neçə gün çatacağı</span><span>🔔 Yem bitməzdən əvvəl xatırlatma</span><span>💉 Peyvənd və baxım təqvimi</span><span>🐱🐶 Heyvana görə kataloq filtri</span><span>🎉 Bayram geri sayımı və əvvəlcədən sifariş</span><span>🎲 Büdcəyə görə avtomatik seçim</span><span>⚖️ Məhsulları yan-yana müqayisə</span><span>🎤 Səsli axtarış</span><span>🔎 “Tapmadınız? Sizin üçün tapaq” sorğusu</span><span>🔔 Yeniliklərə WhatsApp abunəsi</span><span>📲 Telefona tətbiq kimi əlavə etmək</span><span>🔍 Şəkli böyüdüb baxmaq</span><span>🛒 Səbət və WhatsApp sifarişi</span><span>🚚 Rayona görə çatdırılma qiyməti</span><span>🕑 Gün və saat seçimi</span><span>🎁 Hədiyyə kimi göndərmək</span><span>♥ Seçilmişlər və istək siyahısı</span><span>↻ Sifarişi bir kliklə təkrarlamaq</span><span>🔍 Axtarış və qiymətə görə sıralama</span><span>🕘 “Açıqdır / Bağlıdır” statusu</span><span>📍 Google Maps və Waze</span><span>🌐 Azərbaycan və rus dili</span></div>
+<h3>Hədiyyə: vitrin və qablaşdırma üçün QR kod</h3><div class="qrbox"><img src="qr.png" alt="QR"><div style="flex:1;min-width:200px"><p style="margin:0 0 12px;color:#d8d3ca">Çap edib vitrinə, kassaya və ya qablaşdırmaya yapışdırırsınız. Müştəri telefonla skan edir, saytınız açılır.</p><a class="btn w sm" href="qr.png" download="zoo-malakan-qr.png">QR kodu yüklə</a></div></div>
+<h3>Bu sayt sizin olsun</h3>
+<p class="lead" style="font-size:16px">Sayt <b style="color:#fff">öz domeninizdə</b> açılır, domen və hostinq 1 il daxildir. Dizayn telefona uyğundur, kataloq və qiymətlər sizinlə birlikdə yoxlanılır. Sayt <b style="color:#fff">2 həftədən başlayan müddətdə</b> tam hazır təhvil verilir. Dizaynı və funksiyaları istəyinizə uyğun dəyişə, əlavə edə və ya çıxara bilərik.</p>
+<div class="tiers"><div class="tier hl"><b class="tn">Qiymət və şərtlər</b><span class="td">Qiymət seçdiyiniz funksiyalardan asılıdır: sadə vizit kartından tam onlayn sifariş saytına qədər. Yazın, ehtiyacınıza uyğun variantı birlikdə seçək.</span><a class="btn a full" target="_blank" rel="noopener" href="https://wa.me/994558507555?text=Salam%21%20Zoo%20Malakan%20%C3%BC%C3%A7%C3%BCn%20haz%C4%B1rlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20sayt%C4%B1%20g%C3%B6rd%C3%BCm%2C%20qiym%C9%99ti%20v%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20%C3%B6yr%C9%99nm%C9%99k%20ist%C9%99yir%C9%99m.">💬 Qiyməti öyrənin</a></div></div>
+<p style="color:#b9b3a8;margin-top:18px">Düymə WhatsApp-ı açır. Suallarınızı yazın, qısa zamanda cavab verək.</p>
+</div></section>
+<div class="shade" id="shade"></div><div class="sheet qv" id="qv"><button class="x">✕</button><div id="qvb"></div></div><div class="sheet" id="cart"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:28px"><span data-ru="Корзина">Səbət</span></h3>
+<div id="clist"></div><div id="cform">
+<div class="prog" id="prog"></div>
+<div id="upsw"><b style="font-size:14px"><span data-ru="Добавьте ещё">Bunu da əlavə edin</span></b><div class="hs ups" id="ups" style="margin-top:8px"></div></div>
+<div class="seg" id="modeseg" style="margin-top:16px"><button data-m="del">🚚 <span data-ru="Доставка">Çatdırılma</span></button><button data-m="pick">🏬 <span data-ru="Самовывоз">Gəlib götürürəm</span></button></div>
+<div id="addrw"><label class="fld"><span><span data-ru="Район">Rayon</span> <small class="muted">(<span data-ru="цены — пример">qiymətlər nümunədir</span>)</small></span><select id="odist"></select></label>
+<label class="fld"><span><span data-ru="Адрес">Ünvan</span></span><input id="oaddr" placeholder="Küçə, ev, mənzil" data-ruph="Улица, дом, квартира"></label></div>
+<div class="fld"><span><span data-ru="День">Gün</span></span><div class="hs days" id="days"></div></div>
+<label class="fld"><span><span data-ru="Время">Saat</span></span><select id="slot"></select></label>
+<label class="fld"><span><span data-ru="Ваше имя">Adınız</span></span><input id="oname" placeholder="Məs: Rəşad" data-ruph="Напр.: Рашад"></label>
+
+<label style="display:flex;gap:10px;align-items:center;margin-top:14px;font-weight:700"><input type="checkbox" id="gift" style="width:20px;height:20px"> 🎁 <span data-ru="Отправить как подарок">Hədiyyə kimi göndərilsin</span></label>
+<div id="giftw" style="display:none"><label class="fld"><span><span data-ru="Кому (имя)">Kimə (ad)</span></span><input id="gto" placeholder="Məs: Leyla" data-ruph="Напр.: Лейла"></label><label class="fld"><span><span data-ru="Номер получателя">Alanın nömrəsi</span></span><input id="gph" type="tel" placeholder="+994"></label>
+<label class="fld"><span><span data-ru="Текст открытки">Açıqcaya yazı</span></span><textarea id="gmsg" rows="2" placeholder="Məs: Ad günün mübarək!" data-ruph="Напр.: С днём рождения!"></textarea></label>
+<label style="display:flex;gap:10px;align-items:center;margin-top:10px"><input type="checkbox" id="ganon" style="width:18px;height:18px"> <span data-ru="Не называть отправителя (сюрприз)">Adımı demədən çatdırın (sürpriz)</span></label></div>
+<label class="fld"><span><span data-ru="Комментарий">Qeyd</span></span><textarea id="onote" rows="2" placeholder="Məs: heyvanın cinsi, qapı kodu" data-ruph="Напр.: порода, код двери"></textarea></label>
+<div style="margin-top:16px"><div class="tot"><span><span data-ru="Товары">Məhsullar</span></span><b id="subv"></b></div><div class="tot" id="feerow"><span><span data-ru="Доставка">Çatdırılma</span></span><b id="feev"></b></div><div class="tot big"><span><span data-ru="Итого">Cəmi</span></span><span id="totv"></span></div></div>
+<button class="btn wa full" id="checkout" style="margin-top:14px;padding:17px"><svg width=22 height=22 fill=#fff viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg> <span data-ru="Заказать в WhatsApp">WhatsApp ilə sifariş et</span></button>
+<p class="tiny muted" style="text-align:center;margin:10px 0 0"><span data-ru="Заказ откроется готовым сообщением в WhatsApp">Sifariş hazır mesaj kimi WhatsApp-da açılır, sadəcə göndərin</span></p></div></div></div><div class="sheet" id="thx"><div class="grab"></div><button class="x">✕</button><div class="pad thx"><div class="big">🎉</div><h3 style="font-size:28px"><span data-ru="Спасибо!">Təşəkkür edirik!</span></h3><p><span data-ru="Ваш заказ">Sifarişiniz</span> <b id="thxno"></b> <span data-ru="готов в WhatsApp. Отправьте, мы скоро ответим.">WhatsApp-da hazırdır. Göndərin, tezliklə cavab verəcəyik.</span></p><button class="btn p full" onclick="closeSheets()"><span data-ru="Закрыть">Bağla</span></button></div></div><div class="sheet" id="xs-surp"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:26px;margin-bottom:6px"><span data-ru="Подбор по бюджету">Büdcəyə görə seçim</span></h3><p class="muted"><span data-ru="Сколько хотите потратить?">Nə qədər xərcləmək istəyirsiniz?</span></p><div class="xrow"><input type="range" id="xsb" min="5" max="500" step="5" value="60" style="flex:1"><b id="xsbv" style="min-width:70px;text-align:right"></b></div><div id="xsr" class="xres"></div><button class="btn o full" id="xsag" style="margin-top:10px">🎲 <span data-ru="Другие варианты">Başqa variantlar</span></button></div></div><div class="sheet" id="xs-cmp"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:26px;margin-bottom:6px"><span data-ru="Сравнение">Müqayisə</span></h3><p class="muted" id="xce"><span data-ru="Откройте товар и нажмите «⚖️ Сравнить». До 3 товаров.">Məhsulu açın və “⚖️ Müqayisəyə əlavə et” düyməsini basın. 3 məhsula qədər.</span></p><div id="xct" class="xct"></div></div></div><div class="sheet" id="xs-nf"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:26px;margin-bottom:6px"><span data-ru="Не нашли нужное?">Axtardığınızı tapmadınız?</span></h3><p class="muted"><span data-ru="Опишите, что ищете. Если есть фото — отправьте его в WhatsApp.">Nə axtardığınızı yazın. Şəkliniz varsa, WhatsApp açılanda onu da göndərin.</span></p><label class="fld"><span><span data-ru="Что ищете?">Nə axtarırsınız?</span></span><textarea id="xnft" rows="3"></textarea></label><label class="fld"><span><span data-ru="Примерный бюджет">Təxmini büdcə</span></span><input id="xnfb" inputmode="numeric" placeholder="₼"></label><button class="btn wa full" id="xnfs" style="margin-top:12px"><span data-ru="Отправить в WhatsApp">WhatsApp-da göndər</span></button></div></div><div class="sheet" id="xs-news"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:26px;margin-bottom:6px"><span data-ru="Узнавайте о новинках">Yeniliklərdən xəbər alın</span></h3><p class="muted"><span data-ru="Что вам интересно? Напишем, когда появятся новинки и акции.">Nə ilə maraqlanırsınız? Yeni məhsul və aksiyalar olanda sizə yazaq.</span></p><div class="xchks" id="xnc"><label class="xchk"><input type="checkbox" value="Yeni məhsullar"> Yeni məhsullar</label><label class="xchk"><input type="checkbox" value="Mükafat yemi"> Mükafat yemi</label><label class="xchk"><input type="checkbox" value="Quru yem çəki ilə ( сухой корм на развес)"> Quru yem çəki ilə ( сухой корм на развес)</label><label class="xchk"><input type="checkbox" value="Nəm yem"> Nəm yem</label><label class="xchk"><input type="checkbox" value="Aksessuar"> Aksessuar</label><label class="xchk"><input type="checkbox" value="Miska"> Miska</label><label class="xchk"><input type="checkbox" value="Quş və gəmirici yemləri"> Quş və gəmirici yemləri</label><label class="xchk"><input type="checkbox" value="Shampun"> Shampun</label></div><button class="btn wa full" id="xnws" style="margin-top:12px"><span data-ru="Подписаться (WhatsApp)">Abunə ol (WhatsApp)</span></button></div></div><div class="sheet" id="xs-app"><div class="grab"></div><button class="x">✕</button><div class="pad"><h3 style="font-size:26px;margin-bottom:6px"><span data-ru="Установить как приложение">Telefona tətbiq kimi əlavə et</span></h3><p class="muted"><span data-ru="Сайт будет на главном экране как приложение. Ничего скачивать не нужно.">Sayt ana ekranınızda ikon kimi dursun, bir toxunuşla açılsın. Heç nə yükləmək lazım deyil.</span></p><button class="btn p full" id="xapi" style="display:none">📲 <span data-ru="Установить">Əlavə et</span></button><div id="xapios" class="xnote"><span data-ru="&lt;b&gt;iPhone:&lt;/b&gt; «Поделиться» → «На экран Домой».&lt;br&gt;&lt;b&gt;Android:&lt;/b&gt; меню (⋮) → «Добавить на главный экран»."><b>iPhone:</b> aşağıdakı “Paylaş” düyməsini basın → “Ana ekrana əlavə et”.<br><b>Android:</b> brauzer menyusu (⋮) → “Ana ekrana əlavə et”.</span></div></div></div><div class="xzoom" id="xzoom"><button>✕</button></div><button class="xcmpb" id="xcmpb" style="display:none"></button>
+<div class="cbar" id="cbar"><div class="t" id="cbt"></div><b id="cbs"></b></div>
+<a class="fab" href="https://wa.me/994773372277" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a><div class="toast" id="toast"></div>
+<script>const C={"slug": "zoo-malakan", "name": "Zoo Malakan", "phone": "994773372277", "type": "zoo", "addr": "Bülbül küçəsi 12, Bakı", "sched": [{"day": "monday", "t": "10:00–24:00"}, {"day": "tuesday", "t": "10:00–24:00"}, {"day": "wednesday", "t": "10:00–24:00"}, {"day": "thursday", "t": "10:00–24:00"}, {"day": "friday", "t": "10:00–24:00"}, {"day": "saturday", "t": "10:00–24:00"}, {"day": "sunday", "t": "10:00–24:00"}], "cats": [{"name": "Yeni məhsullar", "items": [{"id": "d49e2a58b0c5ff64acc1e727", "n": "Yumşaq kirpi oyuncağı", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_DeXFnoto0yv_1.jpg"}, {"id": "39c8ba9c5c8e04dbe8b739e2", "n": "İşıqqaytaran xaltalar, zınqırovlu", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_DeXFmFyoESl_1.jpg"}, {"id": "380866000789b1ba835802ba", "n": "Avtomatik qayış", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_DeXFjcsI41u_1.jpg"}, {"id": "297ab83afbdc8573d6669d93", "n": "Keramik yem qabları", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_Dbb1jhbIrFw_1.jpg"}, {"id": "790062cde04945e9abfbaef5", "n": "Qoşa yem qabı", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_Dbb1g41ILKI_1.jpg"}, {"id": "4617ed208a6ef02ec8d1e75d", "n": "Pişik üçün qoşa yem qabları", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_Dbb1cmViNuS_1.jpg"}, {"id": "a97f4350519c67fa1f7b6f54", "n": "Taxta altlıqlı keramik yem qabları", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_Dbb1RGwiFp4_1.jpg"}, {"id": "ed2fd612ae774370cc6a2c96", "n": "Qəfəsə bərkidilən metal yem qabları", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_Dbb1NXzoGoa_1.jpg"}, {"id": "550a363b9ed9e4b1dcf1f12d", "n": "Lələkli pişik çubuğu", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_Dbb1Ch1iJJQ_1.jpg"}, {"id": "ebe95c7ec427777970dfa568", "n": "Heyvan daşıma çantası", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_Dbb07bUIKN3_1.jpg"}, {"id": "b5d6c07d6a7a3b6e497cc868", "n": "Gigiyena paketləri", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_Dbb05LRIU4W_1.jpg"}, {"id": "9a8f74ae9c5e192c6a1f208c", "n": "Pişik çubuqları", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_DL3MO0Joyz6_1.jpg"}, {"id": "8b88652142164a6374d533d4", "n": "Silikon tualet xalçası", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_DLJPhuHoEtA_1.jpg"}, {"id": "1c60ef6be8b3c6d561b70bb9", "n": "Asılan pişik oyuncağı", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_DLJPb0aoP7I_1.jpg"}, {"id": "99ca0951f4ad206e0cacaf51", "n": "Pişik xaltaları, rəngli", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_DLJPZwiIZf4_1.jpg"}, {"id": "4291113498306c86a2902dcf", "n": "Metal zəncir xalta", "p": 0, "d": "", "i": "../../zoo-malakan/img/p_DLD1fPbIpXD_1.jpg"}]}, {"name": "Mükafat yemi", "items": [{"id": "65f8632ff9887ae49342d5e5", "n": "Wanpy Cat Tuna & Codfish 70qr", "p": 5.9, "d": "Tuna balığı", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5e5.jpg"}, {"id": "65f8632ff9887ae49342d5e6", "n": "Wanpy Cat Tuna 70qr", "p": 5.9, "d": "Tuna balığı", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5e6.jpg"}, {"id": "65f8632ff9887ae49342d5e7", "n": "Wanpy Cat Chicken 70qr", "p": 5.9, "d": "Toyuq", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5e7.jpg"}, {"id": "65f8632ff9887ae49342d5e8", "n": "Wanpy Cat Tuna & Salmon 70qr", "p": 5.9, "d": "Tuna və qızıl baliq", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5e8.jpg"}, {"id": "65f8632ff9887ae49342d5e9", "n": "Wanpy Cat Tuna & Shrip 70qr", "p": 5.9, "d": "Tuna və krivet", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5e9.jpg"}, {"id": "65f8632ff9887ae49342d5eb", "n": "Snacky Cat Crunch Anti-age 60qr", "p": 6.98, "d": "Qızıl baliq", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5eb.jpg"}, {"id": "65f8632ff9887ae49342d5ed", "n": "Wanpy Cat Chicken Jerky Bites 80qr", "p": 8.14, "d": "Toyuq", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5ed.jpg"}, {"id": "65f8632ff9887ae49342d5ee", "n": "Wanpy Duck Jerky Strips 80qr", "p": 8.14, "d": "Ördək", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5ee.jpg"}, {"id": "65f8632ff9887ae49342d634", "n": "Dreamies With Tasty Chicken 60qr", "p": 16.5, "d": "Toyuqlu", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d634.jpg"}, {"id": "be5a413aaec76ba5bc823d93", "n": "Wanpy Cat Chicken + Crab 70qr", "p": 5.9, "d": "Toyuq krab", "i": "../../zoo-malakan/img/be5a413aaec76ba5bc823d93.jpg"}, {"id": "b1cf9526437a4beaccb7b0cb", "n": "Wanpy Dog Creamy treat wiht Duck 70qr", "p": 5.82, "d": "Itlər üçün. Ördekli", "i": "../../zoo-malakan/img/b1cf9526437a4beaccb7b0cb.jpg"}, {"id": "65d86e6f903438bbc7a3a9b6", "n": "WANPY Dog Treats BEEF Stakes", "p": 10.5, "d": "İT ödül yemi dana ətli", "i": "../../zoo-malakan/img/65d86e6f903438bbc7a3a9b6.jpg"}]}, {"name": "Quru yem çəki ilə ( сухой корм на развес)", "items": [{"id": "65f8632ff9887ae49342d5ef", "n": "Royal Canin Mother & Babycat 500qr", "p": 12.9, "d": "Hami̇lə və 4 aydan ki̇çİk pi̇şİklər üçün QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5ef.jpg"}, {"id": "65f8632ff9887ae49342d5f0", "n": "Royal Canin Kitten 500qr", "p": 12.9, "d": "4 aydan 12 aya ki̇mi̇ bala pi̇şİklər üçün QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f0.jpg"}, {"id": "65f8632ff9887ae49342d5f1", "n": "Royal Canin Hair & Skin Care 500qr", "p": 12.9, "d": "Dəri̇ və tüklərə qulluq üçün QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f1.jpg"}, {"id": "65f8632ff9887ae49342d5f3", "n": "Royal Canin Light Weight Care 500qr", "p": 12.9, "d": "Yüngül çəki̇ni̇ stabi̇l saxlamaq üçün QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f3.jpg"}, {"id": "65f8632ff9887ae49342d5f4", "n": "Royal Canin Fit Regular 500qr", "p": 11.15, "d": "Pişik üçün quru yem, 1 yaşdan. Tam balanslaşdırılmış rasion. İdeal çəki̇ üçün QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f4.jpg"}, {"id": "65f8632ff9887ae49342d5f5", "n": "Royal Canin British Shorthair 500qr", "p": 13.5, "d": "Qısatüklü ingilis yetkin pişik üçün quru yem QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f5.jpg"}, {"id": "65f8632ff9887ae49342d5f6", "n": "Royal Canin Sc365d 500qr", "p": 10.6, "d": "1 yaşdan yuxarı, qısır pişiklər tam rasion QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f6.jpg"}, {"id": "65f8632ff9887ae49342d5f7", "n": "Royal Canin Sterilised 500qr", "p": 12.9, "d": "1 yaşdan yuxarı, qısır pişiklər tam rasion QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f7.jpg"}, {"id": "65f8632ff9887ae49342d5f8", "n": "Royal Canin Sensible 500gr", "p": 12.9, "d": "Həssas mədəli pişiklər üçun QURU YEM ÇƏKİ İLƏ Для взрослых кошек с чувствительным желудком сухой корм на развес", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f8.jpg"}, {"id": "65f8632ff9887ae49342d5f9", "n": "Royal Canin Urinary Care 500qr", "p": 12.9, "d": "Yeməyə qarşı həssas mədəli pişiklər üçün QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5f9.jpg"}, {"id": "65f8632ff9887ae49342d5fa", "n": "Royal Canin Urinary S/o 500qr", "p": 14.7, "d": "Pişik üçün sidik-ifrazat sistemi xəstəliklərində baytarlıq pəhrizi üçün QURU YEM ÇƏKİ İLƏ", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d5fa.jpg"}]}, {"name": "Nəm yem", "items": [{"id": "65f8632ff9887ae49342d60e", "n": "Royal Canin Veterinary Gastrointestinal 85qr", "p": 4.0, "d": "Nəm yem", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d60e.jpg"}, {"id": "65f8632ff9887ae49342d60f", "n": "Royal Canin Veterinary Gastrointestinal Moderate Calorie 85qr", "p": 4.0, "d": "Nəm yem", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d60f.jpg"}, {"id": "65f8632ff9887ae49342d610", "n": "Royal Canin Veterinary Renal With Beef 85qr", "p": 4.0, "d": "Nəm yem", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d610.jpg"}, {"id": "65f8632ff9887ae49342d612", "n": "Royal Canin Adult British Shorthair 85qr", "p": 4.0, "d": "Nəm yem", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d612.jpg"}, {"id": "65f8632ff9887ae49342d613", "n": "Royal Canin Adult Pomeranian 85qr", "p": 4.0, "d": "Nəm yem", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d613.jpg"}, {"id": "65f8632ff9887ae49342d615", "n": "Royal Canin Care Urinary 85qr", "p": 4.0, "d": "Nəm yem", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d615.jpg"}]}, {"name": "Aksessuar", "items": [{"id": "66aa6eb83bb2f93e38182304", "n": "Динозавр игрушка пищалка для собак TONGDE", "p": 11.99, "d": "", "i": "../../zoo-malakan/img/66aa6eb83bb2f93e38182304.jpg"}, {"id": "66aa7042f0f861b0a5b6176e", "n": "Двойная зеленная миска с бантиком для домашних животных из нержавеющей стали", "p": 15.59, "d": "", "i": "../../zoo-malakan/img/66aa7042f0f861b0a5b6176e.jpg"}, {"id": "66aa7342c13082bdf95295ee", "n": "NUNBELL РОЗОВАЯ ЛАПОМОЙКА ДЛЯ ДОМАШНИХ ЖИВОТНЫХ", "p": 10.79, "d": "", "i": "../../zoo-malakan/img/66aa7342c13082bdf95295ee.jpg"}, {"id": "6853f6bb7ee2b5b1e5f63d02", "n": "ДРАЗНИЛКА ДЛЯ МЫШКА СО ЗВУКОМ", "p": 8.0, "d": "Səsli pişik oyuncağı", "i": "../../zoo-malakan/img/6853f6bb7ee2b5b1e5f63d02.jpg"}, {"id": "b95743b1e36c7ce94ea96f58", "n": "NUNBELL PET HAIR REMOOVER", "p": 8.9, "d": "PALTARDAN TÜK TƏMİZLƏYƏN РУЛОН ДЛЯ ЧИСТКИ ОДЕЖДЫ ОТ ШЕРСТИ", "i": "../../zoo-malakan/img/b95743b1e36c7ce94ea96f58.jpg"}, {"id": "3a71104e32b1673f8ceb6980", "n": "NUNBELL PET HAIR REMOOVER", "p": 4.8, "d": "PALTARDAN TÜK TƏMİZLƏYƏN РУЛОН ДЛЯ ЧИСТКИ ОДЕЖДЫ ОТ ШЕРСТИ", "i": "../../zoo-malakan/img/3a71104e32b1673f8ceb6980.jpg"}, {"id": "3e31257c71ce27018317c8d6", "n": "NUNBELL PET HAIR REMOOVER", "p": 10.0, "d": "PALTARDAN TÜK TƏMİZLƏYƏN РУЛОН ДЛЯ ЧИСТКИ ОДЕЖДЫ ОТ ШЕРСТИ", "i": "../../zoo-malakan/img/3e31257c71ce27018317c8d6.jpg"}, {"id": "3d11b67a5b5adaa51b565e6d", "n": "Пиленки -Bez 90*60", "p": 0.7, "d": "", "i": "../../zoo-malakan/img/3d11b67a5b5adaa51b565e6d.jpg"}]}, {"name": "Miska", "items": [{"id": "6776efd6dcd9c358db981437", "n": "CERAMİC BOWL ON WOOD", "p": 48.0, "d": "IKILI KERAMIK QAB TAXTA ALTLIQ", "i": "../../zoo-malakan/img/6776efd6dcd9c358db981437.jpg"}]}, {"name": "Quş və gəmirici yemləri", "items": [{"id": "65f8632ff9887ae49342d638", "n": "Rio Budgies 500qr", "p": 8.2, "d": "Məhabbət quşu yemi̇", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d638.jpg"}, {"id": "65f8632ff9887ae49342d639", "n": "Little One Hamsters 500qr", "p": 8.2, "d": "Gəmi̇ri̇ci̇lər üçün yem", "i": "../../zoo-malakan/img/65f8632ff9887ae49342d639.jpg"}, {"id": "66be58ac7382b625ba8e678a", "n": "Little One Dwarf Hamsters 500qr", "p": 8.2, "d": "Gəmi̇ri̇ci̇lər üçün yem", "i": "../../zoo-malakan/img/66be58ac7382b625ba8e678a.jpg"}, {"id": "66be59cdc0cdc34967bbdb07", "n": "Rio Parakeets 500qr", "p": 8.2, "d": "Orta olculu popuqay yemi̇", "i": "../../zoo-malakan/img/66be59cdc0cdc34967bbdb07.jpg"}, {"id": "66be5aad7c414d68c31700cd", "n": "Rio Canaries 500qr", "p": 8.2, "d": "Kanareyka yemi̇", "i": "../../zoo-malakan/img/66be5aad7c414d68c31700cd.jpg"}, {"id": "66be5eea82c072dc4a6fd1df", "n": "Little One Rabbits 500qr", "p": 8.2, "d": "Dovşan üçün yem", "i": "../../zoo-malakan/img/66be5eea82c072dc4a6fd1df.jpg"}, {"id": "66be608b19470017c4e65e14", "n": "Little One Guena Pigs 500qr", "p": 8.2, "d": "qvineya donuzu üçün yem", "i": "../../zoo-malakan/img/66be608b19470017c4e65e14.jpg"}]}, {"name": "Shampun", "items": [{"id": "66a94bcebcc4ca0e4427ba1e", "n": "GOTTLIEB RED CAT SHAMPOO", "p": 11.99, "d": "", "i": "../../zoo-malakan/img/66a94bcebcc4ca0e4427ba1e.jpg"}, {"id": "66a94cb5a0c7da5a30bac305", "n": "GOTTLIEB HERBES DOG SHAMPOO", "p": 11.99, "d": "", "i": "../../zoo-malakan/img/66a94cb5a0c7da5a30bac305.jpg"}, {"id": "66a94cfb502a69db5ddade6d", "n": "GOTTLIEB PIN DOG SHAMPOO", "p": 11.99, "d": "", "i": "../../zoo-malakan/img/66a94cfb502a69db5ddade6d.jpg"}, {"id": "66a94dbb49ee771cc86d3873", "n": "GOTTLIEB DOG CREME SPOELING", "p": 11.99, "d": "", "i": "../../zoo-malakan/img/66a94dbb49ee771cc86d3873.jpg"}, {"id": "9ac4d21aeebe508aa4329d7d", "n": "GOTTLIEB PUPPY SHAMPOO", "p": 11.99, "d": "", "i": "../../zoo-malakan/img/9ac4d21aeebe508aa4329d7d.jpg"}, {"id": "66a95532205794a22aa8041a", "n": "WILDA SIBERICA OIL-PLEX PET CONDITIONER", "p": 21.58, "d": "", "i": "../../zoo-malakan/img/66a95532205794a22aa8041a.jpg"}, {"id": "66a9558a5858260ca220379b", "n": "WILDA SIBERICA ANTISTRESS PET SHAMPOO", "p": 21.58, "d": "", "i": "../../zoo-malakan/img/66a9558a5858260ca220379b.jpg"}, {"id": "66a955e10ba6372e6b0665e7", "n": "WILDA SIBERICA URBAN-DETOX PET CONDITIONER", "p": 21.58, "d": "", "i": "../../zoo-malakan/img/66a955e10ba6372e6b0665e7.jpg"}, {"id": "66a95646f6708e6b4ef84305", "n": "WILDA SIBERICA DETANGLING PET SHAMPOO", "p": 21.58, "d": "", "i": "../../zoo-malakan/img/66a95646f6708e6b4ef84305.jpg"}, {"id": "66a95ad29a2d39276d70572f", "n": "BEAPHAR ALOE VERA FOR LIGT TO DARK BROWN COATED DOGS", "p": 29.99, "d": "", "i": "../../zoo-malakan/img/66a95ad29a2d39276d70572f.jpg"}, {"id": "66a95bb8b05a23b9852eac0d", "n": "BEAPHAR SHAMPOO БЕЛАЯ ШЕРСТЬ", "p": 29.99, "d": "", "i": "../../zoo-malakan/img/66a95bb8b05a23b9852eac0d.jpg"}, {"id": "66a95740155f8bcd40381817", "n": "BEEZTEES CARE CONDITIONER WITH MACADAMIA OIL", "p": 14.39, "d": "", "i": "../../zoo-malakan/img/66a95740155f8bcd40381817.jpg"}]}, {"name": "Qum-наполнители", "items": [{"id": "d899a01e33a722df2abb6001", "n": "CAT'S WHITE 5L LAVANDA", "p": 9.5, "d": "BENTONIT", "i": "../../zoo-malakan/img/d899a01e33a722df2abb6001.jpg"}, {"id": "4e3631640b6146e450e24f73", "n": "CAT'S WHITE 5L UŞAQ PUDRALI", "p": 9.5, "d": "BENTONIT", "i": "../../zoo-malakan/img/4e3631640b6146e450e24f73.jpg"}, {"id": "1d493fce419ee488a18f2b09", "n": "CAT'S WHITE 5L MARSEL SOAP", "p": 9.5, "d": "BENTONIT", "i": "../../zoo-malakan/img/1d493fce419ee488a18f2b09.jpg"}, {"id": "5f904a3ae275e2463ad7c866", "n": "CATFUN LAVANDER 5L", "p": 7.5, "d": "LAVANDALI", "i": "../../zoo-malakan/img/5f904a3ae275e2463ad7c866.jpg"}, {"id": "fca5ca010bfc62645b22cf7a", "n": "CATFUN BABY PAWDER 5L", "p": 7.5, "d": "UŞAQ PUDRALİ", "i": "../../zoo-malakan/img/fca5ca010bfc62645b22cf7a.jpg"}, {"id": "8085313564ee3bddd12fa3b2", "n": "CATFUN CARBON 5L", "p": 7.5, "d": "KÖMÜRLÜ", "i": "../../zoo-malakan/img/8085313564ee3bddd12fa3b2.jpg"}, {"id": "7433083b0fbd88bc80dfd692", "n": "CATFUN MARSEİLLE SOAP 5L", "p": 7.5, "d": "MARSEL SABUNU", "i": "../../zoo-malakan/img/7433083b0fbd88bc80dfd692.jpg"}, {"id": "16c4f42bcb14b6e55c83b1e8", "n": "NORTHLAND CARBON 5L", "p": 8.0, "d": "KÖMÜRLÜ", "i": "../../zoo-malakan/img/16c4f42bcb14b6e55c83b1e8.jpg"}, {"id": "d2af15d98e3760f15befbd44", "n": "NORTHLAND BABY PAWDER 5L", "p": 8.0, "d": "UŞAQ PUDRALI", "i": "../../zoo-malakan/img/d2af15d98e3760f15befbd44.jpg"}, {"id": "d5519038c2d3b2983781c37b", "n": "NORTHLAND CARBON 10L", "p": 14.5, "d": "KÖMÜRLÜ", "i": "../../zoo-malakan/img/d5519038c2d3b2983781c37b.jpg"}, {"id": "407155064376b58f9e298e8a", "n": "NORTHLAND LAVANDA 10L", "p": 14.5, "d": "LAVANDA", "i": "../../zoo-malakan/img/407155064376b58f9e298e8a.jpg"}, {"id": "bc2323d67c5287cc315bbe3a", "n": "CAT'S WHITE 10l CARBON", "p": 18.0, "d": "BENTONIT KÖMÜRLÜ", "i": "../../zoo-malakan/img/bc2323d67c5287cc315bbe3a.jpg"}]}], "free": 60, "fees": {"Nəsimi": 3, "Yasamal": 3, "Nərimanov": 3, "Səbail": 3, "Xətai": 4, "Nizami": 4, "Binəqədi": 4, "Sabunçu": 5, "Suraxanı": 6, "Xəzər": 6, "Qaradağ": 7, "Abşeron": 6}, "upsMax": 8, "prep": 60, "slot": 120, "asap": false, "pickupFirst": false, "opts": null, "wishText": null, "logoimg": "../../zoo-malakan/img/65f8632ff9887ae49342d634.jpg"};
+window.MOD={
+ a:0,age:1,AF:-1,
+ AN:[['🐱','Pişik','Кошка','pişik|pisik|cat|kitten|whiskas|felix|gim cat|кош'],['🐶','İt','Собака','\\bit\\b|itlər|it üçün|dog|puppy|köpək|pedigree|собак'],['🐦','Quş','Птица','quş|bird|tutuquşu|kanareyka|птиц'],['🐹','Gəmirici','Грызун','gəmirici|xamyak|hamster|dovşan|rabbit|siçovul|грызун|хомяк'],['🐠','Balıq','Рыба','balıq|baliq|fish|akvarium|aquarium|рыб']],
+ AGE:[['Bala','Малыш','kitten|puppy|junior|bala|baby|pişik balası|it balası'],['Yetkin','Взрослый','adult|yetkin'],['Yaşlı','Пожилой','senior|yaşlı|7\\+|mature|ageing']],
+ init(){$('#ani').innerHTML=this.AN.map((a,i)=>`<button data-a="${i}" class="${i===this.a?'on':''}">${a[0]}<span>${L(a[1],a[2])}</span></button>`).join('');
+  $$('#ani button').forEach(b=>b.onclick=()=>{this.a=+b.dataset.a;$$('#ani button').forEach(x=>x.classList.toggle('on',x===b));const w=$('#pw');w.min=this.a<2?1:.05;w.max=this.a===1?60:this.a===0?12:3;w.step=this.a>1?.05:.5;w.value=this.a===1?12:this.a===0?4:.3;this.upd()});
+  $$('#page .chip').forEach(b=>b.onclick=()=>{this.age=+b.dataset.g;$$('#page .chip').forEach(x=>x.classList.toggle('on',x===b));this.upd()});
+  $('#pw').oninput=()=>this.upd();$('#pn').oninput=()=>this.upd();
+  $('#afl').innerHTML=`<button class="chip on" data-af="-1">${L('Hamısı','Все')}</button>`+this.AN.map((a,i)=>ALL.some(x=>new RegExp(a[3],'i').test(x.n+' '+x.c))?`<button class="chip" data-af="${i}">${a[0]} ${L(a[1],a[2])}</button>`:'').join('');
+  $$('#afl .chip').forEach(b=>b.onclick=()=>{this.AF=+b.dataset.af;$$('#afl .chip').forEach(x=>x.classList.toggle('on',x===b));renderGrid()});
+  $$('[data-hc]').forEach(b=>b.onclick=()=>{const k=+b.dataset.hc;const nm=$('#pn').value.trim()||L(this.AN[this.a][1],this.AN[this.a][2]);const d=new Date(Date.now()+[30,30,14][k]*864e5).toISOString().slice(0,10);
+   ics(['💉','🛡','✂️'][k]+' '+nm+': '+L(['Peyvənd','Parazit dərmanı','Baxım günü'][k],['Прививка','Обработка от паразитов','День ухода'][k]),d,C.name+' — '+location.href.split('#')[0],['FREQ=YEARLY','FREQ=MONTHLY;INTERVAL=3','FREQ=MONTHLY'][k],'-P1D')});
+  this.upd()},
+ filter(it){return this.AF<0||new RegExp(this.AN[this.AF][3],'i').test(it.n+' '+it.c)},
+ grams(){const w=+$('#pw').value;const m=[1.5,1,.85][this.age];if(this.a===0)return Math.round((w*13+8)*m);if(this.a===1)return Math.round(28*Math.pow(w,.75)*m);if(this.a===2)return Math.max(5,Math.round(w*80));if(this.a===3)return Math.max(8,Math.round(w*60));return 2},
+ bag(i){const m=i.n.match(/(\d+(?:[.,]\d+)?)\s*(kq|kg|кг|qr|gr|q|g|г)\b/i);if(!m)return 0;const v=parseFloat(m[1].replace(',','.'));return /k/i.test(m[2])?v*1000:v},
+ upd(){const a=this.AN[this.a],nm=$('#pn').value.trim()||L(a[1],a[2]);const w=+$('#pw').value;$('#pwv').textContent=(w<1?Math.round(w*1000)+' q':w+' kq');
+  const g=this.grams();$('#idav').textContent=a[0];$('#idn').textContent=nm;$('#idt').textContent=L(a[1],a[2])+' · '+L(this.AGE[this.age][0],this.AGE[this.age][1]);
+  $('#idg').textContent=g+' q';$('#idw').textContent=$('#pwv').textContent;
+  const rx=new RegExp(a[3],'i'),ag=new RegExp(this.AGE[this.age][2],'i'),other=this.age===1?/kitten|puppy|junior|bala|senior|yaşlı/i:null;
+  let food=ALL.filter(i=>rx.test(i.n+' '+i.c)&&/yem|food|kq|kg|qr|konserv|pauç|pouch|nəm|quru|корм/i.test(i.n+' '+i.c)&&!(other&&other.test(i.n)));
+  food.sort((x,y)=>(ag.test(y.n)?1:0)-(ag.test(x.n)?1:0)||(this.bag(y)>=500?1:0)-(this.bag(x)>=500?1:0));
+  let rest=ALL.filter(i=>rx.test(i.n+' '+i.c)&&!food.includes(i));let rec=[...food.slice(0,2),...rest.slice(0,2)];if(rec.length<4)rec=[...rec,...ALL.filter(i=>!rec.includes(i))].slice(0,4);
+  const big=food.find(i=>this.bag(i)>=300);const days=big?Math.floor(this.bag(big)/g):0;$('#idd').textContent=days?days+' '+L('gün','дн.'):'—';
+  $('.bowl i').style.setProperty('--fill',Math.min(95,20+g/4)+'%');
+  $('#bowlt').innerHTML=L(`Gündəlik norma: <b>${g} q</b> quru yem`,`Норма в день: <b>${g} г</b> сухого корма`)+(big?'<br>'+L(`“${esc(big.n.slice(0,30))}” ≈ <b>${days} gün</b> çatar`,`“${esc(big.n.slice(0,30))}” ≈ на <b>${days} дн.</b>`):'');
+  this.big=big;this.days=days;
+  $('#prec').innerHTML=rec.map(i=>{const bg=this.bag(i);const d=bg>=300?Math.floor(bg/g):0;return `<div class="pi"><img loading="lazy" src="${i.i}" alt="" data-id="${i.id}"><div><b>${esc(i.n)}</b>${d?`<span class="dy">≈ ${d} ${L('günlük','дней')}</span>`:''}<div class="rw"><span class="price">${fmtI(i.p)}</span><button data-pa="${i.id}">+ ${L('Səbət','В корзину')}</button></div></div></div>`}).join('');
+  $$('[data-pa]').forEach(b=>b.onclick=()=>addCart(ITEMS[b.dataset.pa],1,nm+' '+L('üçün','для')));
+  $('#prem').onclick=()=>{if(!this.days){toast(L('Quru yem seçilməyib','Нет сухого корма'));return}const d=new Date(Date.now()+Math.max(1,this.days-4)*864e5).toISOString().slice(0,10);ics('🐾 '+nm+': '+L('yem bitir','корм заканчивается')+' — '+C.name,d,L('Yeni yem sifariş edin: ','Закажите корм: ')+location.href.split('#')[0],'','-PT0M')}},
+ lang(){this.init()},
+ extraMsg(){const a=this.AN[this.a];const nm=$('#pn').value.trim();return nm?`\n🐾 ${a[0]} ${nm}, ${$('#pwv').textContent}\n`:''}
+};
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let LANG=localStorage.getItem('lang')||'az';
+const L=(az,ru)=>LANG==='ru'&&ru?ru:az;
+const fmt=p=>(Math.round(p*100)/100).toLocaleString('en-US',{minimumFractionDigits:p%1?2:0,maximumFractionDigits:2})+' ₼';const fmtI=p=>p?fmt(p):L('Qiyməti soruşun','Цена по запросу');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().replace(/[əä]/g,'e').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/ö/g,'o').replace(/ü/g,'u').replace(/i̇/g,'i');
+const KEY=k=>C.slug+':'+k;
+const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(KEY(k)))??d}catch(e){return d}},set:(k,v)=>localStorage.setItem(KEY(k),JSON.stringify(v))};
+const ITEMS={};C.cats.forEach((c,ci)=>c.items.forEach(it=>{it.c=c.name;it.ci=ci;ITEMS[it.id]=it}));
+const ALL=Object.values(ITEMS);
+let CART=store.get('cart',[]),FAV=store.get('fav',[]),SEEN=store.get('seen',[]);
+const MOD=window.MOD||{};
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)}
+/* ---------- i18n ---------- */
+function applyLang(){document.documentElement.lang=LANG;
+ $$('[data-ru]').forEach(e=>{if(e.dataset.az===undefined)e.dataset.az=e.innerHTML;e.innerHTML=LANG==='ru'?e.dataset.ru:e.dataset.az});
+ $$('[data-ruph]').forEach(e=>{if(e.dataset.azph===undefined)e.dataset.azph=e.placeholder;e.placeholder=LANG==='ru'?e.dataset.ruph:e.dataset.azph});
+ $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
+ status();renderCart();MOD.lang&&MOD.lang()}
+$$('.lang button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;localStorage.setItem('lang',LANG);applyLang()});
+/* ---------- hours / status ---------- */
+const DAYS=['sunday','monday','tuesday','wednesday','thursday','friday','saturday'];
+const hm=s=>{const m=String(s).match(/(\d\d):(\d\d)/);return m?+m[1]*60+ +m[2]:null};
+function today(d=new Date()){const s=C.sched.find(x=>x.day===DAYS[d.getDay()]);if(!s||!s.t)return null;const m=s.t.match(/(\d\d:\d\d)\D+(\d\d:\d\d)/);if(!m)return null;let o=hm(m[1]),c=hm(m[2]);if(c<=o)c+=1440;return{o,c,os:m[1],cs:m[2]==='00:00'?'24:00':m[2]}}
+function isOpen(){const d=new Date(),t=today(d),n=d.getHours()*60+d.getMinutes();if(!t)return[false,null];if(n>=t.o&&n<t.c)return[true,t];
+ const y=today(new Date(Date.now()-864e5));if(y&&y.c>1440&&n<y.c-1440)return[true,y];return[false,t]}
+const sfx=t=>{const h=+t.slice(0,2);const d=h%10;return (h===10||h===0||h===30)?'da':(d===6||d===9)?'da':'də'};
+function status(){const el=$('#stat');if(!el)return;if(!C.sched.some(x=>x.t)){el.innerHTML=`<i class="dot"></i>${L('Sifariş qəbul olunur','Принимаем заказы')}`;return}const [o,t]=isOpen();
+ if(o&&t.o===0&&t.c>=1440){el.innerHTML=`<i class="dot"></i>${L('24 saat açıqdır','Открыто 24 часа')}`;return}
+ if(o){el.innerHTML=`<i class="dot"></i>${L('Açıqdır · '+t.cs+'-dək','Открыто до '+t.cs)}`;return}
+ el.innerHTML=`<i class="dot off"></i>${t?L('Bağlıdır · '+t.os+'-'+sfx(t.os)+' açılır','Закрыто · откроется в '+t.os):L('Bu gün bağlıdır','Сегодня закрыто')}`}
+/* ---------- catalog ---------- */
+let Q='',SORT='rec',CAT=-1,ONLYFAV=false,WISH=null;
+const cardHTML=(it)=>{const inc=CART.filter(c=>c.id===it.id).reduce((a,b)=>a+b.q,0);
+ return `<article class="pc${inc?' inc':''}" data-id="${it.id}">${it.b?`<span class="badge">${esc(it.b)}</span>`:''}<button class="fav" data-f="${it.id}" aria-label="fav">${FAV.includes(it.id)?'♥':'♡'}</button>
+ <div class="im"><img loading="lazy" src="${it.i}" alt="${esc(it.n)}"><span class="qn">${inc} ${L('səbətdə','в корзине')}</span></div>
+ <div class="bd"><div class="nm">${esc(it.n)}</div>${it.d?`<div class="ds">${esc(it.d)}</div>`:''}<div class="ft"><span class="pr">${fmtI(it.p)}</span><button class="ad" data-a="${it.id}" aria-label="+">+</button></div></div></article>`};
+function renderGrid(){const g=$('#grid');if(!g)return;let html='';const q=norm(Q);
+ const f=it=>(!q||norm(it.n+' '+it.d+' '+it.c).includes(q))&&(!ONLYFAV||FAV.includes(it.id))&&(!WISH||WISH.includes(it.id))&&(!MOD.filter||MOD.filter(it));
+ if(SORT==='rec'&&!q&&!ONLYFAV&&!WISH){C.cats.forEach((c,ci)=>{if(CAT>=0&&CAT!==ci)return;const its=c.items.filter(f);if(!its.length)return;html+=`<h3 class="cgh" id="cg${ci}">${esc(c.name)}<small>${its.length}</small></h3>`+its.map(cardHTML).join('')})}
+ else{let its=ALL.filter(f);if(CAT>=0&&!q)its=its.filter(i=>i.ci===CAT);if(SORT==='lo')its.sort((a,b)=>a.p-b.p);if(SORT==='hi')its.sort((a,b)=>b.p-a.p);
+  html=its.length?its.map(cardHTML).join(''):`<p class="muted" style="grid-column:1/-1;padding:30px 0;text-align:center">${L('Heç nə tapılmadı','Ничего не найдено')}</p>`}
+ g.innerHTML=html}
+function bindCatalog(){const g=$('#grid');if(!g)return;
+ g.addEventListener('click',e=>{const a=e.target.closest('[data-a]'),f=e.target.closest('[data-f]'),c=e.target.closest('.pc');
+  if(f){e.stopPropagation();toggleFav(f.dataset.f);f.textContent=FAV.includes(f.dataset.f)?'♥':'♡';return}
+  if(a){e.stopPropagation();const it=ITEMS[a.dataset.a];if(C.opts&&C.opts.must)return openQV(it.id);addCart(it,1);return}
+  if(c)openQV(c.dataset.id)});
+ const s=$('#q');s&&s.addEventListener('input',()=>{Q=s.value;renderGrid()});
+ const so=$('#sort');so&&so.addEventListener('change',()=>{SORT=so.value;renderGrid()});
+ $$('#tabs .chip').forEach(b=>b.onclick=()=>{const k=b.dataset.k;$$('#tabs .chip').forEach(x=>x.classList.toggle('on',x===b));
+  ONLYFAV=k==='fav';if(k==='fav'||k==='all'){CAT=-1;renderGrid();return}CAT=-1;renderGrid();const el=$('#cg'+k);el&&window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})});
+ $$('[data-cat]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();CAT=-1;ONLYFAV=false;renderGrid();const el=$('#cg'+a.dataset.cat);el&&window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})}))}
+function toggleFav(id){FAV=FAV.includes(id)?FAV.filter(x=>x!==id):[...FAV,id];store.set('fav',FAV);toast(FAV.includes(id)?L('Seçilmişlərə əlavə olundu ♥','Добавлено в избранное ♥'):L('Seçilmişlərdən çıxarıldı','Удалено из избранного'));renderWish()}
+function renderWish(){const b=$('#wishshare');if(b)b.style.display=FAV.length?'':'none'}
+function shareWish(){const u=location.href.split('#')[0]+'#w='+FAV.join('.');const t=L(C.wishText||'Mənim istək siyahım','Мой список желаний');if(navigator.share)navigator.share({title:t,text:t,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast(L('Link kopyalandı','Ссылка скопирована'))}}
+/* ---------- quick view ---------- */
+let QV=null,QVQ=1,QVO={};
+function openQV(id){const it=ITEMS[id];if(!it)return;QV=it;QVQ=1;QVO={};SEEN=[id,...SEEN.filter(x=>x!==id)].slice(0,12);store.set('seen',SEEN);renderSeen();
+ const opts=(C.opts&&C.opts.list||[]).filter(o=>!o.when||new RegExp(o.when,'i').test(it.n+' '+it.c));
+ $('#qvb').innerHTML=`<div class="im"><img src="${it.i}" alt=""></div><div class="pad"><div class="tiny muted">${esc(it.c)}</div><h3>${esc(it.n)}</h3><div class="pr" id="qvp">${fmtI(it.p)}</div>${it.d?`<p class="muted" style="margin:10px 0 0">${esc(it.d)}</p>`:''}
+ ${opts.map((o,oi)=>`<div class="opt"><label>${L(o.az,o.ru)}</label><div class="chips">${o.v.map((v,vi)=>`<button class="chip${vi===(o.d0??-1)?' on':''}" data-o="${oi}" data-v="${vi}">${esc(L(v[0],v[2]||v[0]))}${v[1]?` <small>+${fmt(v[1])}</small>`:''}</button>`).join('')}</div></div>`).join('')}
+ ${C.opts&&C.opts.note?`<label class="fld"><span>${L(C.opts.note.az,C.opts.note.ru)}</span><input id="qvn" maxlength="80" placeholder="${esc(L(C.opts.note.ph,C.opts.note.phru))}"></label>`:''}
+ <div class="qrow"><div class="qty"><button data-d="-1">−</button><b id="qvq">1</b><button data-d="1">+</button></div><button class="btn p full" id="qva">${L('Səbətə at','В корзину')}</button></div>
+ <div style="display:flex;gap:8px;margin-top:10px"><button class="btn o sm" style="flex:1" id="qvf">${FAV.includes(id)?'♥':'♡'} ${L('Seçilmiş','Избранное')}</button><button class="btn o sm" style="flex:1" id="qvs">↗ ${L('Paylaş','Поделиться')}</button></div></div>`;
+ opts.forEach((o,oi)=>{if(o.d0!=null)QVO[oi]=o.d0});
+ const upd=()=>{let p=it.p;opts.forEach((o,oi)=>{if(QVO[oi]!=null)p+=o.v[QVO[oi]][1]||0});$('#qvp').textContent=fmtI(p*QVQ);$('#qvq').textContent=QVQ;return p};
+ $$('#qvb [data-o]').forEach(b=>b.onclick=()=>{const oi=+b.dataset.o;QVO[oi]=+b.dataset.v;$$(`#qvb [data-o="${oi}"]`).forEach(x=>x.classList.toggle('on',x===b));upd()});
+ $$('#qvb [data-d]').forEach(b=>b.onclick=()=>{QVQ=Math.max(1,QVQ+ +b.dataset.d);upd()});
+ $('#qva').onclick=()=>{const miss=opts.findIndex((o,oi)=>o.req&&QVO[oi]==null);if(miss>=0){toast(L('Zəhmət olmasa seçin: ','Пожалуйста, выберите: ')+L(opts[miss].az,opts[miss].ru));return}
+  const p=upd();const ot=opts.map((o,oi)=>QVO[oi]!=null?o.v[QVO[oi]][0]:null).filter(Boolean);const n=$('#qvn')&&$('#qvn').value.trim();if(n)ot.push('“'+n+'”');addCart(it,QVQ,ot.join(', '),p);closeSheets()};
+ $('#qvf').onclick=()=>{toggleFav(id);$('#qvf').innerHTML=(FAV.includes(id)?'♥':'♡')+' '+L('Seçilmiş','Избранное');renderGrid()};
+ $('#qvs').onclick=()=>{const u=location.href.split('#')[0]+'#p='+id;const t=it.n+' — '+fmtI(it.p);if(navigator.share)navigator.share({title:C.name,text:t,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast(L('Link kopyalandı','Ссылка скопирована'))}};
+ openSheet('qv')}
+function openSheet(id){$$('.sheet').forEach(s=>s.classList.toggle('on',s.id===id));$('#shade').classList.add('on');document.body.style.overflow='hidden'}
+function closeSheets(){$$('.sheet').forEach(s=>s.classList.remove('on'));$('#shade').classList.remove('on');document.body.style.overflow=''}
+/* ---------- recently seen ---------- */
+function renderSeen(){const b=$('#seen');if(!b)return;const its=SEEN.map(i=>ITEMS[i]).filter(Boolean);$('#seenw').style.display=its.length>1?'':'none';
+ b.innerHTML=its.map(it=>`<div class="it" data-id="${it.id}"><img src="${it.i}" alt="">${esc(it.n.slice(0,34))}</div>`).join('');$$('#seen .it').forEach(e=>e.onclick=()=>openQV(e.dataset.id))}
+/* ---------- cart ---------- */
+function addCart(it,q=1,opt='',price=null,extra={}){if(MOD.tag){const t=MOD.tag(it);if(t)opt=opt?opt+' · '+t:t}const p=price??it.p;const key=(it.id||'x')+'|'+opt;const ex=CART.find(c=>c.key===key);
+ if(ex)ex.q+=q;else CART.push({key,id:it.id,n:it.n,p,q,opt,i:it.i,...extra});saveCart();
+ toast('✓ '+L('Səbətə əlavə olundu','Добавлено в корзину'));const b=$('#cartbtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');renderGrid()}
+function saveCart(){store.set('cart',CART);renderCart()}
+const sub=()=>CART.reduce((a,c)=>a+c.p*c.q,0);
+let MODE=C.pickupFirst?'pick':'del',DIST='',DAY=0,SLOT='';
+function fee(){if(MODE!=='del'||!DIST)return 0;if(sub()>=C.free)return 0;return C.fees[DIST]||0}
+function renderCart(){const n=CART.reduce((a,c)=>a+c.q,0);$('#ccount').textContent=n;$('#ccount').style.display=n?'':'none';
+ const bar=$('#cbar');bar.classList.toggle('on',n>0);document.body.classList.toggle('hascart',n>0);
+ $('#cbt').innerHTML=`${n} ${L('məhsul','товар(ов)')}<small>${L('Səbətə bax','Открыть корзину')}</small>`;$('#cbs').textContent=fmt(sub()+fee());
+ const L1=$('#clist');if(!L1)return;
+ if(!n){L1.innerHTML=`<div style="text-align:center;padding:30px 0"><div style="font-size:48px">🛍</div><p class="muted">${L('Səbət hələ boşdur','Корзина пока пуста')}</p><button class="btn p" onclick="closeSheets();document.getElementById('katalog').scrollIntoView()">${L('Kataloqa keç','Перейти в каталог')}</button></div>`;$('#cform').style.display='none';return}
+ $('#cform').style.display='';
+ L1.innerHTML=CART.map((c,i)=>`<div class="ci"><img src="${c.i||C.logoimg||''}" alt=""><div class="t"><b>${esc(c.n)}</b>${c.opt?`<small>${esc(c.opt)}</small>`:''}<small>${fmtI(c.p)}</small></div><div class="qty"><button data-ci="${i}" data-d="-1">−</button><b>${c.q}</b><button data-ci="${i}" data-d="1">+</button></div></div>`).join('');
+ $$('#clist [data-ci]').forEach(b=>b.onclick=()=>{const c=CART[+b.dataset.ci];c.q+= +b.dataset.d;if(c.q<=0)CART.splice(+b.dataset.ci,1);saveCart()});
+ const s=sub(),left=C.free-s;$('#prog').innerHTML=MODE==='del'?(left>0?`🚚 ${L(`Pulsuz çatdırılmaya <b>${fmt(left)}</b> qalıb`,`До бесплатной доставки <b>${fmt(left)}</b>`)}<div class="bar"><i style="width:${Math.min(100,s/C.free*100)}%"></i></div>`:`🎉 ${L('Çatdırılma pulsuzdur!','Доставка бесплатно!')}<div class="bar"><i style="width:100%"></i></div>`):`🏬 ${L('Gəlib götürmə','Самовывоз')}: ${esc(C.addr||'Bakı')}`;
+ const ups=ALL.filter(it=>!CART.some(c=>c.id===it.id)&&it.p<=C.upsMax).sort((a,b)=>a.p-b.p).slice(0,8);
+ $('#upsw').style.display=ups.length?'':'none';$('#ups').innerHTML=ups.map(it=>`<div class="it"><img src="${it.i}" alt=""><div>${esc(it.n.slice(0,30))}<br><b>${fmtI(it.p)}</b><button data-u="${it.id}">+ ${L('Əlavə et','Добавить')}</button></div></div>`).join('');
+ $$('#ups [data-u]').forEach(b=>b.onclick=()=>addCart(ITEMS[b.dataset.u]));
+ $('#feerow').style.display=MODE==='del'?'':'none';$('#feev').textContent=DIST?(fee()?fmt(fee()):L('pulsuz','бесплатно')):L('rayon seçin','выберите район');
+ $('#subv').textContent=fmt(s);$('#totv').textContent=fmt(s+fee());$('#addrw').style.display=MODE==='del'?'':'none';
+ $$('#modeseg button').forEach(b=>b.classList.toggle('on',b.dataset.m===MODE));renderDays()}
+function renderDays(){const w=$('#days');if(!w)return;const now=new Date();let h='';
+ for(let i=0;i<7;i++){const d=new Date(now.getTime()+i*864e5);const nm=i===0?L('Bu gün','Сегодня'):i===1?L('Sabah','Завтра'):d.toLocaleDateString(LANG==='ru'?'ru-RU':'az-Latn-AZ',{weekday:'short'});
+  h+=`<button data-day="${i}" class="${i===DAY?'on':''}"><small>${nm}</small><b>${d.getDate()}.${String(d.getMonth()+1).padStart(2,'0')}</b></button>`}
+ w.innerHTML=h;$$('#days button').forEach(b=>b.onclick=()=>{DAY=+b.dataset.day;renderDays()});
+ const t=today(new Date(now.getTime()+DAY*864e5))||{o:600,c:1200};let o=t.o,c=Math.min(t.c,1440);if(DAY===0){const n=now.getHours()*60+now.getMinutes()+(C.prep||60);o=Math.max(o,Math.ceil(n/60)*60)}
+ const sl=[];if(C.asap&&DAY===0&&isOpen()[0])sl.push(L('Ən tez','Как можно скорее'));for(let m=Math.ceil(o/60)*60;m+60<=c;m+=C.slot||120)sl.push(`${String(m/60|0).padStart(2,'0')}:00–${String(Math.min(m+(C.slot||120),c)/60|0).padStart(2,'0')}:00`);
+ const sel=$('#slot');const cur=sel.value;sel.innerHTML=sl.length?sl.map(s=>`<option>${s}</option>`).join(''):`<option>${L('Bu gün üçün vaxt qalmayıb','На сегодня нет времени')}</option>`;if(sl.includes(cur))sel.value=cur}
+function orderNo(){return Math.random().toString(36).slice(2,6).toUpperCase()}
+function buildMsg(){const no=orderNo();const d=new Date(Date.now()+DAY*864e5);const ds=DAY===0?'Bu gün':DAY===1?'Sabah':d.toLocaleDateString('az-Latn-AZ',{day:'numeric',month:'long'});
+ let m=`🛍 *Yeni sifariş #${no}*\n${C.name} saytından\n━━━━━━━━━━\n`;
+ CART.forEach((c,i)=>{m+=`${i+1}) ${c.n} × ${c.q} — ${fmtI(c.p*c.q)}\n${c.opt?'   ↳ '+c.opt+'\n':''}`});
+ m+=`━━━━━━━━━━\nMəhsullar: ${fmt(sub())}\n`;
+ if(MODE==='del')m+=`Çatdırılma: ${fee()?fmt(fee()):'pulsuz'}${DIST?' ('+DIST+')':''}\n`;
+ m+=`*Cəmi: ${fmt(sub()+fee())}*${CART.some(c=>!c.p)?' + qiyməti dəqiqləşdiriləcək məhsullar':''}\n\n`;
+ m+=(MODE==='del'?'🚚 Çatdırılma':'🏬 Gəlib götürəcəm')+`\n📅 ${ds}, ${$('#slot').value}\n`;
+ const a=$('#oaddr').value.trim(),n=$('#oname').value.trim(),nt=$('#onote').value.trim();
+ if(MODE==='del'&&a)m+=`📍 ${a}\n`;if(n)m+=`👤 ${n}\n`;
+ if($('#gift')&&$('#gift').checked){m+=`\n🎁 *Hədiyyə kimi*\nKimə: ${$('#gto').value||'—'}${$('#gph').value?' ('+$('#gph').value+')':''}\n`;if($('#gmsg').value)m+=`Açıqca: “${$('#gmsg').value}”\n`;if($('#ganon').checked)m+='Adımı demədən çatdırın 🤫\n'}
+ if(MOD.extraMsg)m+=MOD.extraMsg();
+ if(nt)m+=`\n📝 ${nt}\n`;return[m,no]}
+function checkout(){if(MODE==='del'&&!DIST){toast(L('Rayonu seçin','Выберите район'));$('#odist').focus();return}
+ const[m,no]=buildMsg();store.set('last',CART);const hist=store.get('orders',0)+1;store.set('orders',hist);MOD.onOrder&&MOD.onOrder();
+ window.open('https://wa.me/'+C.phone+'?text='+encodeURIComponent(m),'_blank');
+ $('#thxno').textContent='#'+no;openSheet('thx');CART=[];saveCart()}
+function again(){const l=store.get('last',[]);if(!l.length)return;CART=l.map(x=>({...x}));saveCart();openSheet('cart')}
+/* ---------- ics reminder ---------- */
+function ics(title,date,desc,rrule,alarm='-P3D'){const d=date.replace(/-/g,'');const u=Date.now()+'@'+C.slug;
+ const s=`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//${C.name}//AZ\r\nBEGIN:VEVENT\r\nUID:${u}\r\nDTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').slice(0,15)}Z\r\nDTSTART;VALUE=DATE:${d}\r\nSUMMARY:${title}\r\nDESCRIPTION:${desc}\r\n${rrule?'RRULE:'+rrule+'\r\n':''}BEGIN:VALARM\r\nTRIGGER:${alarm}\r\nACTION:DISPLAY\r\nDESCRIPTION:${title}\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR`;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));a.download='xatirlatma.ics';a.click();toast(L('Təqvimə əlavə edin ✓','Добавьте в календарь ✓'))}
+/* ---------- init ---------- */
+document.addEventListener('click',e=>{const q=e.target.closest('[data-qv]');if(q&&ITEMS[q.dataset.qv]){e.preventDefault();openQV(q.dataset.qv)}});
+function init(){
+ $('#cartbtn').onclick=()=>openSheet('cart');$('#cbar').onclick=()=>openSheet('cart');$('#shade').onclick=closeSheets;$$('.sheet .x').forEach(b=>b.onclick=closeSheets);
+ $$('#modeseg button').forEach(b=>b.onclick=()=>{MODE=b.dataset.m;renderCart()});
+ $('#odist').innerHTML=`<option value="">${L('Rayon seçin','Выберите район')}</option>`+Object.entries(C.fees).map(([k,v])=>`<option value="${k}">${k} — ${fmt(v)}</option>`).join('');
+ $('#odist').onchange=e=>{DIST=e.target.value;renderCart()};
+ $('#gift')&&($('#gift').onchange=e=>$('#giftw').style.display=e.target.checked?'':'none');
+ $('#checkout').onclick=checkout;$('#again')&&($('#again').onclick=again);
+ $('#wishshare')&&($('#wishshare').onclick=shareWish);
+ const h=location.hash;if(h.startsWith('#w=')){WISH=h.slice(3).split('.').filter(i=>ITEMS[i]);if(WISH.length){$('#wishbar').style.display='block';$('#wishbar').innerHTML=`💝 ${L('Sizinlə paylaşılan istək siyahısı','Список желаний, которым с вами поделились')} (${WISH.length}) · <a href="#katalog" onclick="WISH=null;renderGrid();this.parentNode.style.display='none'" style="color:inherit">${L('Hamısını göstər','Показать все')}</a>`;setTimeout(()=>$('#katalog').scrollIntoView(),400)}}
+ if(h.startsWith('#p=')&&ITEMS[h.slice(3)])setTimeout(()=>openQV(h.slice(3)),500);
+ $$('[data-rq]').forEach(b=>b.onclick=()=>{$('#remn').value=b.textContent.trim();$('#remd').focus()});
+ $('#remadd')&&($('#remadd').onclick=()=>{const n=$('#remn').value.trim(),d=$('#remd').value;if(!n||!d){toast(L('Ad və tarixi yazın','Укажите имя и дату'));return}ics($('#remadd').dataset.e+' '+n+' — '+C.name,d,L('Sifariş etməyi unutmayın: ','Не забудьте заказать: ')+location.href.split('#')[0],'FREQ=YEARLY','-P3D')});
+ bindCatalog();renderGrid();renderSeen();renderWish();
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});$$('.rv').forEach(e=>io.observe(e));
+ const td=$(`.hours [data-day="${DAYS[new Date().getDay()]}"]`);td&&td.classList.add('today');
+ MOD.init&&MOD.init();applyLang();setInterval(status,60000);
+ if(store.get('last',[]).length&&$('#againw'))$('#againw').style.display='';
+}
+document.addEventListener('DOMContentLoaded',init);
+
+
+(function(){const HOL=[[12, 31, "🎄", "Yeni ilə", "Новый год"], [2, 14, "💝", "Sevgililər gününə", "Дня влюблённых"], [3, 8, "🌷", "8 Marta", "8 Марта"], [3, 20, "🌱", "Novruz bayramına", "Новруза"], [10, 4, "🐾", "Heyvanların Ümumdünya Gününə", "Всемирного дня животных"]];const TOD=new Date();TOD.setHours(0,0,0,0);
+let best=null;HOL.forEach(h=>{let d=new Date(TOD.getFullYear(),h[0]-1,h[1]);if(d<TOD)d=new Date(TOD.getFullYear()+1,h[0]-1,h[1]);const n=Math.round((d-TOD)/864e5);if(!best||n<best.n)best={n,h}});
+function hol(){const x=$('#xhol');if(!x||!best||best.n>45)return;const h=best.h;x.style.display='';x.innerHTML=`<div class="wrap"><div class="n">${best.n||'🎉'}<small>${best.n?L('gün','дн.'):''}</small></div><span>${h[2]} ${best.n?L(h[3]+' '+best.n+' gün qaldı. Hədiyyəni indidən sifariş edin, çatdırılma gününü özünüz seçin.','До '+h[4]+' осталось '+best.n+' дн. Закажите заранее и выберите день доставки.'):L('Bayramınız mübarək! Bu gün də sifariş qəbul edirik.','С праздником! Принимаем заказы и сегодня.')}</span><a href="#katalog">${L('Seç','Выбрать')}</a></div>`}
+const wa=t=>window.open('https://wa.me/'+C.phone+'?text='+encodeURIComponent(t),'_blank');
+function pick(){const b=+$('#xsb').value;$('#xsbv').textContent=b+' ₼';let c=ALL.filter(i=>i.p>0&&i.p<=b&&i.i);c=c.sort(()=>Math.random()-.5).slice(0,3);
+ $('#xsr').innerHTML=c.length?c.map(i=>`<div class="ri"><img src="${i.i}" alt=""><div><b>${esc(i.n)}</b><small>${fmt(i.p)}</small></div><button class="btn o sm" data-id="${i.id}">${L('Bax','Смотреть')}</button></div>`).join(''):`<p class="muted">${L('Bu büdcəyə məhsul tapılmadı, məbləği artırın.','В этом бюджете ничего нет — увеличьте сумму.')}</p>`}
+let CMP=[];try{CMP=JSON.parse(localStorage.getItem(KEY('cmp')))||[]}catch(e){}CMP=CMP.filter(i=>ITEMS[i]);
+function cmpUI(){localStorage.setItem(KEY('cmp'),JSON.stringify(CMP));const b=$('#xcmpb');b.style.display=CMP.length?'':'none';b.textContent='⚖️ '+L('Müqayisə','Сравнение')+' ('+CMP.length+')';
+ const t=$('#xct');t.style.setProperty('--n',Math.max(CMP.length,1));$('#xce').style.display=CMP.length>1?'none':'';
+ t.innerHTML=CMP.map(id=>{const i=ITEMS[id];return `<div class="ci"><img src="${i.i}" alt="" data-id="${id}"><b>${esc(i.n)}</b><span>${fmtI(i.p)}</span><small class="muted">${esc(i.c||'')}</small><small>${esc((i.d||'').slice(0,90))}</small><button class="rm" data-rm="${id}">✕ ${L('çıxar','убрать')}</button></div>`}).join('')}
+document.addEventListener('click',ev=>{const x=ev.target.closest('[data-xs]');if(x){const k=x.dataset.xs;openSheet('xs-'+k);if(k==='surp')pick();if(k==='cmp')cmpUI();return}
+ const g=ev.target.closest('[data-xgo]');if(g){closeSheets();document.getElementById(g.dataset.xgo).scrollIntoView({behavior:'smooth'});return}
+ const r=ev.target.closest('[data-rm]');if(r){CMP=CMP.filter(i=>i!==r.dataset.rm);cmpUI();return}
+ const q=ev.target.closest('#qvb .im img');if(q){const z=$('#xzoom');(z.querySelector('img')||z.insertBefore(document.createElement('img'),z.firstChild)).src=q.src;z.classList.add('on');return}
+ if(ev.target.closest('#xzoom button')||ev.target.id==='xzoom'){$('#xzoom').classList.remove('on')}});
+$('#xcmpb').onclick=()=>{openSheet('xs-cmp');cmpUI()};
+new MutationObserver(()=>{const b=$('#qvb');if(!b||!QV||b.querySelector('.xcb'))return;const a=document.createElement('button');a.className='btn o sm xcb';a.style.marginTop='10px';
+ const set=()=>a.textContent=CMP.includes(QV.id)?'✓ '+L('Müqayisədədir','В сравнении'):'⚖️ '+L('Müqayisəyə əlavə et','Добавить к сравнению');set();
+ a.onclick=()=>{const id=QV.id;if(CMP.includes(id))CMP=CMP.filter(i=>i!==id);else{CMP=[...CMP,id].slice(-3)}cmpUI();set();toast('⚖️ '+L('Müqayisə: ','Сравнение: ')+CMP.length)};
+ (b.querySelector('.pad')||b).appendChild(a)}).observe(document.body,{childList:true,subtree:true});
+$('#xsb')&&($('#xsb').oninput=pick);$('#xsag')&&($('#xsag').onclick=pick);
+if(typeof ALL!=='undefined'&&ALL.length){const mx=Math.max(...ALL.map(i=>i.p||0));const s=$('#xsb');if(s&&mx>0){s.max=Math.ceil(mx/5)*5;const ps=ALL.map(i=>i.p).filter(Boolean).sort((a,b)=>a-b);s.value=Math.ceil((ps[Math.floor(ps.length/2)]||60)/5)*5}}
+$('#xnfs')&&($('#xnfs').onclick=()=>{const t=$('#xnft').value.trim();if(!t){toast(L('Nə axtardığınızı yazın','Опишите, что ищете'));return}wa(L('Salam! Saytda tapa bilmədim, sizdə varmı?','Здравствуйте! Не нашёл на сайте, у вас есть?')+'\n🔎 '+t+($('#xnfb').value?'\n💰 '+L('Büdcə','Бюджет')+': '+$('#xnfb').value+' ₼':''))});
+$('#xnws')&&($('#xnws').onclick=()=>{const c=[...document.querySelectorAll('#xnc input:checked')].map(i=>i.value);wa(L('Salam! Yeni məhsullar və aksiyalar olanda mənə yazın.','Здравствуйте! Напишите мне о новинках и акциях.')+(c.length?'\n'+L('Maraqlandığım','Интересует')+': '+c.join(', '):''))});
+let DP=null;addEventListener('beforeinstallprompt',ev=>{ev.preventDefault();DP=ev;const b=$('#xapi');if(b){b.style.display='';$('#xapios').style.display='none'}});
+$('#xapi')&&($('#xapi').onclick=()=>{if(DP){DP.prompt();DP=null}});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const sl=document.querySelector('.search');
+if(SR&&sl){const m=document.createElement('button');m.className='xmic';m.type='button';m.textContent='🎤';m.setAttribute('aria-label','mic');sl.appendChild(m);
+ m.onclick=()=>{const r=new SR();r.lang=LANG==='ru'?'ru-RU':'az-AZ';r.onresult=e=>{const v=e.results[0][0].transcript;const q=$('#q');q.value=v;q.dispatchEvent(new Event('input'));toast('🎤 '+v)};r.onerror=()=>toast(L('Səs tanınmadı','Не распознано'));r.start();toast(L('Danışın…','Говорите…'))}}
+$('#xrc')&&($('#xrc').oninput=()=>{const c=parseFloat($('#xrc').value.replace(',','.'));if(!(c>35&&c<90)){$('#xrr').textContent='';return}const d=c/Math.PI;const ru=Math.round(d*2)/2;const us=Math.max(1,(d-11.63)/0.8128);
+ $('#xrr').innerHTML=L('Ölçünüz','Ваш размер')+': <b>'+ru+'</b> <small class="muted">(RU/AZ)</small><br><small>EU '+Math.round(c)+' · US '+(Math.round(us*2)/2)+'</small>'});
+$('#xws')&&($('#xws').onclick=()=>{const n=$('#xwn').value||L('Məhsul','Товар');const d=$('#xwd').value;if(!d){toast(L('Alış tarixini seçin','Выберите дату покупки'));return}const e=new Date(d);e.setMonth(e.getMonth()+ +$('#xwm').value);
+ ics(L('Zəmanət bitir: ','Гарантия заканчивается: ')+n,e.toISOString().slice(0,10),C.name+' '+location.href.split('#')[0],null,'-P14D')});
+$('#xkh')&&($('#xkh').oninput=()=>{const h=+$('#xkh').value;const S=[56,62,68,74,80,86,92,98,104,110,116,122,128,134,140,146,152,158,164];if(!(h>40&&h<170)){$('#xkr').textContent='';return}const s=S.find(x=>x>=h)||164;
+ $('#xkr').innerHTML=L('Ölçü','Размер')+': <b>'+s+'</b>'+(S[S.indexOf(s)+1]?'<br><small>'+L('Böyümə üçün','На вырост')+': '+S[S.indexOf(s)+1]+'</small>':'')});
+document.addEventListener('DOMContentLoaded',hol);if(document.readyState!=='loading')hol();cmpUI();})();</script></body></html>
