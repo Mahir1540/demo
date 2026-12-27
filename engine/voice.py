@@ -26,5 +26,5 @@ def hear(x,lang):
     global _w
     k=M+'/sherpa-onnx-whisper-small/'
     r=s.OfflineRecognizer.from_whisper(encoder=k+'small-encoder.int8.onnx',decoder=k+'small-decoder.int8.onnx',tokens=k+'small-tokens.txt',language=lang,num_threads=2) if not _w or _w[0]!=lang else _w[1]
-    _w=(lang,r); st=r.create_stream(); y=np.interp(np.arange(len(x)//3)*3,np.arange(len(x)),x).astype(np.float32)
+    _w=(lang,r); st=r.create_stream(); st.set_option('max_tokens_per_second','14'); y=np.interp(np.arange(len(x)//3)*3,np.arange(len(x)),x).astype(np.float32)
     st.accept_waveform(16000,y); r.decode_stream(st); return st.result.text

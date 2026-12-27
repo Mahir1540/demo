@@ -203,8 +203,9 @@ def build(l,out,shots=None):
         vo*=.6/np.abs(vo).max();e=np.convolve(np.abs(vo)[::480],np.ones(30)/30,'same');e=np.interp(np.arange(n)/480,np.arange(len(e)),e);mu*=1-.6*np.minimum(1,e/.03)
     mix=vo+mu*.8;fo=np.ones(n);fo[-38400:]=np.linspace(1,0,38400);mix*=fo;mix*=.9/np.abs(mix).max()
     w=wave.open(out+'.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(48000);w.writeframes((mix*32767).astype('<i2').tobytes());w.close()
-    pr=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr0 -s {W}x{H} -r {F} -i - -i {out}.wav -af loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000 -c:v libx264 -preset fast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ac 2 -movflags +faststart -shortest {out}'.split(),stdin=subprocess.PIPE)
+    pr=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr0 -s {W}x{H} -r {F} -i - -i {out}.wav -af acompressor=threshold=-18dB:ratio=3:attack=5:release=80:makeup=2,loudnorm=I=-13.7:TP=-1.5:LRA=7,aresample=48000 -c:v libx264 -preset fast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ac 2 -movflags +faststart -shortest {out}'.split(),stdin=subprocess.PIPE)
     for i,s in enumerate(sc):
         for f in range(round(s[3]*F)): frame(i,f/F);sf.flush();pr.stdin.write(sf.get_data())
     pr.stdin.close();print(l,tot,pr.wait())
+# Other stories: put story.py + scenes.py in their own folder; scenes.py imports film and replaces film.scene, film.L['src'], film.music
 if __name__=='__main__': build(sys.argv[1],f'bank-{sys.argv[1]}.mp4',sys.argv[2] if len(sys.argv)>2 else None)
