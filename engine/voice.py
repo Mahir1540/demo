@@ -1,5 +1,5 @@
 import sherpa_onnx as s, numpy as np, os, glob
-M=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','m')
+M=os.environ.get('TTS_MODELS') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','models')  # folder with the three unpacked model archives
 _e=_t=_w=None
 def en():
     global _e
