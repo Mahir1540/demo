@@ -157,3 +157,18 @@ def build(S,out,label=None,hits=(),wipe='#FFD60A',shots=None,times=(.2,.55,.92),
     for i in range(len(S)):
         for f in range(N[i]): frame(i,f/F);sf.flush();pr.stdin.write(sf.get_data())
     pr.stdin.close();print(out,tot,pr.wait());os.remove(wv)
+# --- from 29 December: end card with the WhatsApp number. kind T|E|G|S sets the call
+CALL=dict(T='Dostunuza göndərin',E='Yadda saxlayın',G='Nümunə istəyin',S='Mesaja «SAYT» yazın')
+WA='WhatsApp: 055 850 75 55'
+def endcard2(a,b,kind,deco,call=None):
+    def d(p,t,D):
+        p.bg(a,b);r=random.Random(3)
+        for i in range(30): p.ci(r.random()*W,(r.random()*H-t*40*(1+r.random()))%H,r.choice([4,6,9]),'#FFFFFF',.16)
+        p.at(540,690,k(t,.1),lambda:p.tx('KodUsta',0,0,168,'#FFFFFF',mw=900));y=880
+        if kind=='S':
+            pill(p,540,y,k(t,.35),'150 AZN-dən','#FFD60A','#15172B',700,150,84);p.at(540,y+125,k(t,.5),lambda:p.tx('1 il domen və hostinq daxil',0,0,48,'#FFFFFF',mw=880));y+=250
+        q=k(t,.6)*(1+.02*math.sin(t*6));pill(p,540,y+20,q,WA,'#25C866','#06301A',940,160,62)
+        pill(p,540,y+215,k(t,.9),call or CALL[kind],'#FFFFFF','#15172B',760,130,54)
+        deco(p,t)
+    return d
+def tag(p,txt='Nümunə hekayə',y=486): p.rr(400,y-26,280,52,26,'#0B0F22',.55);p.tx(txt,540,y,28,'#FFFFFF')
