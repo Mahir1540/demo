@@ -10,9 +10,9 @@ def cut(t,d,fr):
         if t<e[i+1] or i==len(e)-2: return i,t-e[i],e[i+1]-e[i]
 def zoom(c,q,a=1.0,b=1.06,x=W/2,y=1000):
     s=a+(b-a)*q;c.translate(x,y);c.scale(s,s);c.translate(-x,-y)
-def chunks(s):
+def chunks(s):  # "~" in a caption = space that must not be split (10~min)
     o=[]
-    for part in re.findall(r'[^.,?!:]+[.,?!:]*',s):
+    for part in re.findall(r'(?:[^.,?!:]|[.,:](?=\d))+[.,?!:]*',s):
         ws=part.split();n=len(ws);cur=[]
         k=max(1,math.ceil(n/4))
         while ws:
@@ -30,7 +30,7 @@ def caption(p,s,t,d,y=1490):
     for i,x in enumerate(cs):
         b=a+w[i]/tot*d
         if t<b or i==len(cs)-1:
-            x=x.rstrip('.,');z=76;p.font(z);ww=p.c.text_extents(x).x_advance
+            x=x.rstrip('.,').replace('~',' ');z=76;p.font(z);ww=p.c.text_extents(x).x_advance
             if ww>880: z*=880/ww;ww=880
             k=.9+.1*pop((t-a)/.18)
             p.at(W/2,y,k,lambda:(p.rr(-ww/2-38,-66,ww+76,132,34,'#05070F',.82),p.tx(x,0,0,z,'#FFFFFF')));return

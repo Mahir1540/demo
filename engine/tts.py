@@ -6,5 +6,5 @@ only=sys.argv[1:]
 for l in('en','tr'):
     for id,h,n in story.S:
         if only and f'{l}:{id}' not in only: continue
-        x=voice.say(getattr(story,'SAY',{}).get((l,id),n[l]),l); o[l,id]=x; print(l,id,round(len(x)/48000,1),'|',voice.hear(x,l),flush=True)
+        x=voice.say(getattr(story,'SAY',{}).get((l,id),n[l]).replace('~',' '),l); o[l,id]=x; print(l,id,round(len(x)/48000,1),'|',voice.hear(x,l),flush=True)
 pickle.dump(o,open('v.pkl','wb'))
