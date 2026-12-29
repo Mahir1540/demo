@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-01",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "T: məsləhət",
+ "mix": "faydalı",
+ "topic": "Yeni ildə mağaza üçün 3 kiçik iş",
+ "hooks": [
+  "Yeni ildə böyük plan yox, 3 kiçik iş",
+  "2027-də mağazanız üçün 1 saatlıq plan",
+  "Bu il mağazada nəyi dəyişirsiniz?"
+ ],
+ "chosen_hook": "Yeni ildə böyük plan yox, 3 kiçik iş",
+ "why_this_hook": "1 yanvarda hamı plan qurur; kiçik iş vədi yorğun satıcını qorxutmur",
+ "opening_test": "B: personajın üzü",
+ "length_seconds": 16.6,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Mağaza sahibi nəhəng plan siyahısının altında qalıb, siyahını kənara atır",
+   "on_screen_text": "Böyük plan yox,\n3 kiçik iş"
+  },
+  {
+   "from": 2.8,
+   "to": 6.2,
+   "visual": "Telefonda 5 məhsul şəkli, hər birinin altında qiymət yazılır",
+   "on_screen_text": "1. 5 məhsula\nqiymət yazın"
+  },
+  {
+   "from": 6.2,
+   "to": 9.6,
+   "visual": "Pəncərə yanında bir məhsulun şəkli yenidən çəkilir, köhnə qaranlıq şəkil silinir",
+   "on_screen_text": "2. Ən zəif şəkli\nyenidən çəkin"
+  },
+  {
+   "from": 9.6,
+   "to": 13.0,
+   "visual": "Ən çox verilən sualın cavabı qeyd dəftərinə yazılır",
+   "on_screen_text": "3. Bir hazır\ncavab yazın"
+  },
+  {
+   "from": 13.0,
+   "to": 16.6,
+   "visual": "Üç iş işarələnir, konfeti; son kart",
+   "on_screen_text": "Hansından\nbaşlayırsınız?"
+  }
+ ],
+ "caption_instagram": "Yeni iliniz mübarək 🎄 Mağaza üçün böyük plan qurmağa ehtiyac yoxdur, üç kiçik işdən başlayın:\n\n1. 5 məhsulun qiymətini yazın\n2. Ən zəif şəkli gündüz yenidən çəkin\n3. Ən çox verilən suala hazır cavab yazın\n\n🔖 Yadda saxlayın, bayramdan sonra lazım olacaq.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #yeniil #kiçikbiznes #onlaynsatış #bakı",
+ "caption_facebook": "Yeni iliniz mübarək 🎄 Mağaza üçün böyük plan qurmağa ehtiyac yoxdur, üç kiçik işdən başlayın:\n\n1. 5 məhsulun qiymətini yazın\n2. Ən zəif şəkli gündüz yenidən çəkin\n3. Ən çox verilən suala hazır cavab yazın\n\n🔖 Yadda saxlayın, bayramdan sonra lazım olacaq.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #yeniil #kiçikbiznes",
+ "keywords": [
+  "yeni il",
+  "kiçik biznes məsləhətləri",
+  "mağaza",
+  "onlayn satış"
+ ],
+ "call_to_action": "Yadda saxla",
+ "score": {
+  "audience_fit": 22,
+  "first_seconds": 16,
+  "usefulness": 18,
+  "shareability": 12,
+  "originality": 7,
+  "business_goal": 6,
+  "total": 81,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "Öz təqvimimizin 1 yanvar mövzusu. Siyahı formatı üçün istinad: brit.rwj, medianından 13,9 dəfə çox",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}

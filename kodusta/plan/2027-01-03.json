@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-03",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "T: hekayə",
+ "mix": "tanınma",
+ "topic": "Tortun qiymətini 10 dəfə soruşdular",
+ "hooks": [
+  "Eyni tort. 10-cu dəfə: «Neçəyədir?»",
+  "Əli xəmirdə, telefon isə susmur",
+  "Tort yandı, çünki cavab yazırdı"
+ ],
+ "chosen_hook": "Eyni tort. 10-cu dəfə: «Neçəyədir?»",
+ "why_this_hook": "Bizim ən yaxşı işləyən ağrı, yeni peşədə; sayğac davam etdiyi üçün son maraqlıdır",
+ "opening_test": "A: çat ekranı",
+ "length_seconds": 16.8,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Tam ekran çat: eyni tort şəklinin altında «Neçəyədir?» mesajları yığılır, sayğac 7, 8, 9, 10",
+   "on_screen_text": "Eyni tort. 10-cu dəfə:\n«Neçəyədir?»"
+  },
+  {
+   "from": 2.8,
+   "to": 6.2,
+   "visual": "Şirniyyatçı Lalə xəmirli əli ilə telefona toxunmağa çalışır",
+   "on_screen_text": "Lalənin əlləri\nxəmirdədir"
+  },
+  {
+   "from": 6.2,
+   "to": 9.6,
+   "visual": "Sobadan tüstü çıxır, Lalə dönüb baxır",
+   "on_screen_text": "Cavab yazana qədər\ntort yandı"
+  },
+  {
+   "from": 9.6,
+   "to": 13.0,
+   "visual": "Telefonda nümunə sayt: tortlar, qiymətlər, WhatsApp-da sifariş düyməsi",
+   "on_screen_text": "Qiymət şəklin\naltında olsa"
+  },
+  {
+   "from": 13.0,
+   "to": 16.8,
+   "visual": "Lalə gülümsəyərək tortu bəzəyir; son kart",
+   "on_screen_text": "Tort bişirən\ndostunuza göndərin"
+  }
+ ],
+ "caption_instagram": "Eyni tort, 10-cu dəfə «Neçəyədir?» 🎂 Əli xəmirdə olan adam telefona necə cavab versin?\nQiymət şəklin altında yazılsa, müştəri soruşmadan seçər.\n\n↗️ Evdə tort bişirib satan dostunuza göndərin.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #tort #evtortu #şirniyyat #bakı",
+ "caption_facebook": "Eyni tort, 10-cu dəfə «Neçəyədir?» 🎂 Əli xəmirdə olan adam telefona necə cavab versin?\nQiymət şəklin altında yazılsa, müştəri soruşmadan seçər.\n\n↗️ Evdə tort bişirib satan dostunuza göndərin.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #tort #evtortu",
+ "keywords": [
+  "ev tortu sifarişi",
+  "tort qiyməti",
+  "şirniyyat",
+  "onlayn sifariş"
+ ],
+ "call_to_action": "Dostuna göndər",
+ "score": {
+  "audience_fit": 23,
+  "first_seconds": 18,
+  "usefulness": 13,
+  "shareability": 14,
+  "originality": 8,
+  "business_goal": 7,
+  "total": 83,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "Bizim 27 dekabr «Neçəyədir?» Reel-i: 102 nəfər, yeganə paylaşılan Reel. reenolabs-da eyni ağrı: medianından 225,8 dəfə çox",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}
