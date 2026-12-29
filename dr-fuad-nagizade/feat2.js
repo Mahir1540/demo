@@ -3,7 +3,7 @@ const CAP = {
   implant: [[0, 'Dişin yeri boş qalıb', 'Зуба нет, место пустое'], [2, 'Titan implant yerinə qoyulur', 'Ставят титановый имплант'], [5, 'Sümüklə birləşir', 'Он срастается с костью'], [7.2, 'Üstünə dayaq bağlanır', 'Сверху крепят опору'], [9, 'Tac taxılır, diş hazırdır', 'Надевают коронку, зуб готов']],
   elayner: [[0, 'Dişlər əyridir', 'Зубы кривые'], [1.4, 'Hər qapaq bir az irəli aparır', 'Каждая капа немного сдвигает'], [6.5, 'Aralıqlar düzəlir', 'Промежутки выравниваются'], [10, 'Dişlər yerindədir', 'Зубы на своих местах']],
   kanal: [[0, 'Dişin içi iltihablanıb', 'Внутри зуба воспаление'], [2, 'Kanal təmizlənir', 'Канал очищают'], [6, 'Boşluq doldurulur', 'Полость заполняют'], [9, 'Tac dişi qoruyur', 'Коронка защищает зуб']],
-  kabinet: [[0, 'Dr. Fuad Nağızadə', 'Доктор Фуад Нагизаде'], [2.6, 'Müalicə işığı', 'Лампа'], [5.4, 'Anesteziya və nəzarət monitoru', 'Анестезия и монитор'], [8.2, 'Təlim sertifikatları', 'Сертификаты'], [11, 'Qəhvə guşəsi', 'Кофейный уголок']]
+  hazir: [[0, 'Dişlər skan olunur', 'Зубы сканируют'], [3.6, 'Model 3D printerdə çıxır', 'Модель печатают на 3D-принтере'], [7.6, 'Şəffaf qapaq hazırdır', 'Прозрачная капа готова']], steril: [[0, 'Alətlər ayrıca paketlənir', 'Инструменты упаковывают отдельно'], [3.6, 'Material hər pasiyentə yeni açılır', 'Материалы открывают новые'], [7.6, 'Həkim qoruyucu ekranla işləyir', 'Врач работает в защитном экране']], kabinet: [[0, 'Müalicə işığı', 'Лампа'], [3.2, 'Anesteziya və nəzarət monitoru', 'Анестезия и монитор'], [6.7, 'Təlim sertifikatları', 'Сертификаты'], [10.2, 'Qəhvə guşəsi', 'Кофейный уголок']]
 };
 document.addEventListener('DOMContentLoaded', () => {
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;

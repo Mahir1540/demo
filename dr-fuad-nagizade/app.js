@@ -9,7 +9,7 @@ function setLang(l){LG=l;try{localStorage.setItem('fn-lang',l)}catch(e){}documen
  $$('[data-ruph]').forEach(e=>{if(e.dataset.azph===undefined)e.dataset.azph=e.placeholder;e.placeholder=l==='ru'?e.dataset.ruph:e.dataset.azph});
  $$('.lang').forEach(b=>{b.textContent=l==='ru'?'AZ':'RU';b.setAttribute('aria-label',l==='ru'?'Azərbaycan dili':'Русский язык')});onLang.forEach(f=>f())}
 /* ---- storage: in the finished site this is the clinic server ---- */
-const DEF={posts:[],hide:[],prices:{},ann:{on:false,az:'İmplantlarda 30% endirim',ru:'Скидка 30% на импланты'},hrs:{from:10,to:22,off:[]},reqs:[]};
+const DEF={posts:[],hide:[],prices:{},ann:{on:false,az:'İmplantlarda 30% endirim',ru:'Скидка 30% на импланты'},hrs:{from:10,to:21,off:[0]},reqs:[]};
 const DB={get(){try{return{...structuredClone(DEF),...JSON.parse(localStorage.getItem('fn-db')||'{}')}}catch(e){return structuredClone(DEF)}},set(p){const d={...this.get(),...p};try{localStorage.setItem('fn-db',JSON.stringify(d))}catch(e){toast(L('Yaddaş doludur','Память заполнена'))}return d}};
 const wa=t=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(t),openWa=t=>window.open(wa(t),'_blank','noopener');
 function toast(t){let e=$('.to');if(!e){e=document.createElement('div');e.className='to';e.setAttribute('role','status');document.body.append(e)}e.textContent=t;e.classList.add('on');clearTimeout(e._);e._=setTimeout(()=>e.classList.remove('on'),2400)}
