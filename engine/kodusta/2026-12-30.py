@@ -38,17 +38,18 @@ def photo(p,x,y,s,r,fn,bg):
 SETS=[(lambda p:bouquet(p,rose,RED),'#FFE1E6'),(lambda p:bouquet(p,tulip,YEL,'#CDE8FF','#3B6FB5'),'#FFF6D2'),(lambda p:box(p),'#E6E2FF'),(lambda p:bouquet(p,daisy,WHT,'#BDE5C8','#2E8B57'),'#D8F0FF'),(pot,'#FFEBD6'),(lambda p:bouquet(p,rose,PNK,'#FFFFFF'),'#DDF5E4')]
 def s1(p,t,d):
     p.bg('#1FA971','#0B5C48');petals(p,t,('#FF86B3','#FFFFFF','#FFCF33'))
-    florist(p,430,1125,1.29+.09*ez(t/1.1),'shock' if t<2.5 else 'worry',t);p.rr(-20,1720,W+40,220,0,'#07382F')
+    florist(p,430+7*math.sin(t*31)*max(0,1-t),1125,1.33+.05*math.sin(t*5),'shock',t,look=math.sin(t*6));p.rr(-20,1720,W+40,220,0,'#07382F')
     # photos fly out one after another
     for i in range(6):
-        u=(t*.55+.62+i/6)%1;f,b=SETS[i];x=180+i*150-40*math.sin(u*3);y=1960-ez(u*1.25)*(420+90*(i%2))
+        u=(t*.95+.62+i/6)%1;f,b=SETS[i];x=180+i*150-40*math.sin(u*3);y=1960-ez(u*1.25)*(420+90*(i%2))
         photo(p,x,y,.74*min(1,(1-u)*9),.12*math.sin(i*2+t*3),lambda:f(p),b)
-    n=min(20,16+int(t*4.5))
+    n=min(20,14+int(t*6))
     def bd():
         for j in range(2): u=(t*.9+j*.5)%1;p.ci(0,0,150+80*u,'#FFD60A',.35*(1-u))
         p.ci(5,12,152,'#000000',.2);p.ci(0,0,152,'#FFFFFF');p.ci(0,0,137,'#FF2D46');p.tx(str(n),0,-18,146,'#FFFFFF');p.tx('şəkil',0,74,46,'#FFFFFF')
     p.grp(880,790,1+.05*abs(math.sin(t*7)),bd,.07*math.sin(t*17))
-    bubble(p,350,608,k(t,-.5),'«Bəs qırmızısı?»',None,'#4C7DFF',w=590,z=40);ku.tag(p,'Nümunə')
+    bubble(p,350,608,k(t,-.5),'«Bəs qırmızısı?»',None,'#4C7DFF',w=590,z=40)
+    bubble(p,330,1590,k(t,.45,.3),'«Bəs ağı?»',None,'#2EB872',w=500,z=42);bubble(p,690,1715,k(t,1.0,.3),'«Daha ucuzu var?»',None,'#FFB020',w=640,z=42);ku.tag(p,'Nümunə')
 def shell(p,x,y,s,fn,colr='#D6336C',title='Gül mağazası'):
     c=p.c;c.save();c.translate(x,y);c.scale(s,s)
     p.rr(-322,-522,660,1080,80,'#000000',.2);p.rr(-330,-535,660,1080,80,'#0B0E1C');p.rr(-302,-507,604,1024,56,'#FFFFFF')
@@ -103,5 +104,6 @@ def s4(p,t,d):
     pill(p,540,1735,k(t,1.5),'Əlavə sual yoxdur','#FFD60A','#15172B',w=640,h=108,z=50);ku.tag(p,'Nümunə')
 def deco(p,t):
     for i in range(5): p.grp(130+i*205,1440-22*abs(math.sin(t*3+i*.8)),k(t,.9+i*.12)*.72,lambda:SETS[(0,1,2,3,5)[i]][0](p))
-S=[(4,'«Başqa buket var?»\n20-ci şəkli göndərirsiniz',s1),(4.8,'Saytda bütün buketlər\nbir səhifədədir',s2),(5.4,'Müştəri rəngi\nözü seçir',s3),(4.4,'Sifariş WhatsApp-a\nhazır gəlir',s4),(4.6,'Sizin mağazanızın saytı\nnecə görünər?',ku.endcard2('#7A1F5C','#2A0E3D','G',deco))]
-if __name__=='__main__': ku.build(S,sys.argv[1],None,hits=(.1,.5,.95,5.0,9.8,10.7,11.6,12.7,14.4),wipe='#FFFFFF',shots=sys.argv[2] if len(sys.argv)>2 else None,times=(.01,.45,.95),key=4,bpm=116,seed=6)
+fast=lambda fn,q:(lambda p,t,d:fn(p,t*q,d*q))
+S=[(2.8,'«Başqa buket var?»\n20-ci şəkli göndərirsiniz',s1),(3.5,'Saytda bütün buketlər\nbir səhifədədir',fast(s2,1.4)),(3.9,'Müştəri rəngi\nözü seçir',fast(s3,1.35)),(3.2,'Sifariş WhatsApp-a\nhazır gəlir',fast(s4,1.3)),(3.8,'Sizin mağazanızın saytı\nnecə görünər?',ku.endcard2('#7A1F5C','#2A0E3D','G',deco))]
+if __name__=='__main__': ku.build(S,sys.argv[1],None,hits=(.1,.45,1.0,3.0,7.04,7.7,8.4,9.2,10.4),wipe='#FFFFFF',shots=sys.argv[2] if len(sys.argv)>2 else None,times=(.01,.45,.95),key=4,bpm=128,seed=6)
