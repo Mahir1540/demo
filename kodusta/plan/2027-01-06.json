@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-06",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "T: məsləhət",
+ "mix": "faydalı",
+ "topic": "Məhsulun adını necə yazmalı",
+ "hooks": [
+  "«Model 7» adlı çantanı kim axtarır?",
+  "Müştəri bu çantanı axtardı və tapmadı",
+  "Məhsulun adı: «Yeni gəldi 🔥»"
+ ],
+ "chosen_hook": "«Model 7» adlı çantanı kim axtarır?",
+ "why_this_hook": "Qısa sual, gülməli tanış səhv, cavabı bilmək üçün baxmaq lazımdır",
+ "opening_test": "B: personajın üzü",
+ "length_seconds": 16.6,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Satıcı əlində qırmızı çanta tutub, üstündə iri etiket: «Model 7». Müştəri çiynini çəkir",
+   "on_screen_text": "«Model 7» adlı çantanı\nkim axtarır?"
+  },
+  {
+   "from": 2.8,
+   "to": 6.2,
+   "visual": "Etiket çevrilir, birinci söz yazılır: «Çanta»",
+   "on_screen_text": "1. Nədir?"
+  },
+  {
+   "from": 6.2,
+   "to": 9.6,
+   "visual": "İkinci söz əlavə olunur: «Qırmızı dəri çanta»",
+   "on_screen_text": "2. Rəngi və\nmaterialı"
+  },
+  {
+   "from": 9.6,
+   "to": 13.0,
+   "visual": "Üçüncü hissə: «Qırmızı dəri çanta, A4 tutur»",
+   "on_screen_text": "3. Müştəriyə\nlazım olan ölçü"
+  },
+  {
+   "from": 13.0,
+   "to": 16.6,
+   "visual": "Əvvəl və sonra yan-yana; son kart",
+   "on_screen_text": "Bu gün 1 məhsulun\nadını dəyişin"
+  }
+ ],
+ "caption_instagram": "«Model 7» sizə tanışdır, müştəriyə yox 👜\nMəhsulun adını üç hissədən yazın: nədir, rəngi və materialı, lazım olan ölçü.\n\n«Model 7» ➜ «Qırmızı dəri çanta, A4 tutur»\n\n🔖 Yadda saxlayın və bu gün bir məhsulda yoxlayın.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #onlaynmağaza #məhsul #kiçikbiznes #bakı",
+ "caption_facebook": "«Model 7» sizə tanışdır, müştəriyə yox 👜\nMəhsulun adını üç hissədən yazın: nədir, rəngi və materialı, lazım olan ölçü.\n\n«Model 7» ➜ «Qırmızı dəri çanta, A4 tutur»\n\n🔖 Yadda saxlayın və bu gün bir məhsulda yoxlayın.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #onlaynmağaza #məhsul",
+ "keywords": [
+  "məhsul adı",
+  "onlayn mağaza",
+  "məhsul təsviri",
+  "Instagram mağaza"
+ ],
+ "call_to_action": "Yadda saxla",
+ "score": {
+  "audience_fit": 21,
+  "first_seconds": 17,
+  "usefulness": 19,
+  "shareability": 11,
+  "originality": 8,
+  "business_goal": 6,
+  "total": 82,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "brit.rwj: kiçik biznesin səhvləri siyahısı, medianından 13,9 dəfə çox. Bizim 28 dekabr məsləhət Reel-i 27 dekabrdakı ilə təxminən eyni əhatə aldı (100 və 102)",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}

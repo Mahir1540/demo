@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-05",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "T: hekayə",
+ "mix": "tanınma",
+ "topic": "Gözəllik salonu: qiymət siyahısının şəkli tapılmır",
+ "hooks": [
+  "Qiymət siyahısının şəkli hanı?",
+  "Qiymət siyahısı telefonda idi. Harada?",
+  "Bir əlində fırça, bir əlində telefon"
+ ],
+ "chosen_hook": "Qiymət siyahısının şəkli hanı?",
+ "why_this_hook": "Tanış axtarış anı, sual açıq qalır; salon sahibi özünü dərhal tanıyır",
+ "opening_test": "B: personajın üzü",
+ "length_seconds": 16.8,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Salon ustası Aysel telefonu sürətlə sürüşdürür, qalereyada yüzlərlə şəkil uçur, saniyəölçən işləyir",
+   "on_screen_text": "Qiymət siyahısının\nşəkli hanı?"
+  },
+  {
+   "from": 2.8,
+   "to": 6.2,
+   "visual": "Kresloda müştəri saçında boya ilə gözləyir, güzgüdən baxır",
+   "on_screen_text": "Kreslodakı müştəri\ngözləyir"
+  },
+  {
+   "from": 6.2,
+   "to": 9.6,
+   "visual": "Çat: «Yaxşı, başqa salona yazdım»",
+   "on_screen_text": "Yazan müştəri\nartıq gedib"
+  },
+  {
+   "from": 9.6,
+   "to": 13.0,
+   "visual": "Telefon ekranında salonun nümunə saytı: xidmətlər və qiymətlər siyahısı, WhatsApp düyməsi",
+   "on_screen_text": "Qiymətlər bir\nsəhifədə olsa"
+  },
+  {
+   "from": 13.0,
+   "to": 16.8,
+   "visual": "Son kart, dostuna göndər işarəsi",
+   "on_screen_text": "Belə bir usta\ntanıyırsınız?"
+  }
+ ],
+ "caption_instagram": "Bir əlində fırça, bir əlində telefon: qiymət siyahısının şəklini axtarır 💇‍♀️ O tapana qədər yazan müştəri başqa salona keçir.\nXidmətlər və qiymətlər bir səhifədə olsa, bir link göndərmək kifayətdir.\n\n↗️ Belə işləyən bir usta tanıyırsınızsa, ona göndərin.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #gözəlliksalonu #salon #bakı #sayt",
+ "caption_facebook": "Bir əlində fırça, bir əlində telefon: qiymət siyahısının şəklini axtarır 💇‍♀️ O tapana qədər yazan müştəri başqa salona keçir.\nXidmətlər və qiymətlər bir səhifədə olsa, bir link göndərmək kifayətdir.\n\n↗️ Belə işləyən bir usta tanıyırsınızsa, ona göndərin.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #gözəlliksalonu #salon",
+ "keywords": [
+  "gözəllik salonu",
+  "salon qiymətləri",
+  "salon üçün sayt",
+  "Bakı"
+ ],
+ "call_to_action": "Dostuna göndər",
+ "score": {
+  "audience_fit": 22,
+  "first_seconds": 17,
+  "usefulness": 14,
+  "shareability": 14,
+  "originality": 8,
+  "business_goal": 7,
+  "total": 82,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "Bizim 27 dekabr Reel-i (qiymət sualı) hesabda paylaşılan yeganə Reel-dir. letsautomit: cizgi hekayə, cavabsız mesajlar, medianından 53 dəfə çox",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}

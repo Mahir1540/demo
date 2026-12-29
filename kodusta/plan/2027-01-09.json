@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-09",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "T: məsləhət",
+ "mix": "faydalı",
+ "topic": "Müştərini qaçıran 3 cavab",
+ "hooks": [
+  "Bu 3 cavab müştərini susdura bilər",
+  "«Qiymət Direct-də» yazırsınız?",
+  "Müştəri niyə birdən susur?"
+ ],
+ "chosen_hook": "Bu 3 cavab müştərini susdura bilər",
+ "why_this_hook": "Rəqəm və itki bir cümlədə; satıcı öz cavabını yoxlamaq istəyir",
+ "opening_test": "A: çat ekranı",
+ "length_seconds": 16.6,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Tam ekran çat, üç cavab ardıcıl düşür, hər birindən sonra «Oxundu» və sükut",
+   "on_screen_text": "Bu 3 cavab müştərini\nsusdura bilər"
+  },
+  {
+   "from": 2.8,
+   "to": 6.2,
+   "visual": "«Qiymət Direct-də» üstündən xətt çəkilir ➜ «35 AZN»",
+   "on_screen_text": "1. «Qiymət Direct-də»\n➜ qiyməti yazın"
+  },
+  {
+   "from": 6.2,
+   "to": 9.6,
+   "visual": "«Bitib» üstündən xətt ➜ «Qırmızı bitib, qara var»",
+   "on_screen_text": "2. «Bitib»\n➜ oxşarını təklif edin"
+  },
+  {
+   "from": 9.6,
+   "to": 13.0,
+   "visual": "«Baxarıq» üstündən xətt ➜ «Saat 6-ya qədər yazacağam»",
+   "on_screen_text": "3. «Baxarıq»\n➜ saat deyin"
+  },
+  {
+   "from": 13.0,
+   "to": 16.6,
+   "visual": "Üç düzgün cavab bir ekranda; son kart",
+   "on_screen_text": "Siz hansını\nyazırsınız?"
+  }
+ ],
+ "caption_instagram": "Müştəri susubsa, son yazdığınız cavaba baxın 👇\n\n❌ «Qiymət Direct-də» ➜ ✅ qiyməti yazın\n❌ «Bitib» ➜ ✅ «Qırmızı bitib, qara var»\n❌ «Baxarıq» ➜ ✅ «Saat 6-ya qədər yazacağam»\n\n🔖 Yadda saxlayın, işçinizə də göndərin.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #onlaynsatış #müştərixidməti #kiçikbiznes #bakı",
+ "caption_facebook": "Müştəri susubsa, son yazdığınız cavaba baxın 👇\n\n❌ «Qiymət Direct-də» ➜ ✅ qiyməti yazın\n❌ «Bitib» ➜ ✅ «Qırmızı bitib, qara var»\n❌ «Baxarıq» ➜ ✅ «Saat 6-ya qədər yazacağam»\n\n🔖 Yadda saxlayın, işçinizə də göndərin.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #onlaynsatış #müştərixidməti",
+ "keywords": [
+  "müştəri cavabı",
+  "qiymət direktdə",
+  "onlayn satış məsləhətləri",
+  "müştəri xidməti"
+ ],
+ "call_to_action": "Yadda saxla və işçiyə göndər",
+ "score": {
+  "audience_fit": 23,
+  "first_seconds": 18,
+  "usefulness": 19,
+  "shareability": 13,
+  "originality": 7,
+  "business_goal": 6,
+  "total": 86,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "rxms30 və brit.rwj formatlarının ortaq cəhəti: tanış cavab və düzəlişi. Nümunə cavablar bizimdir; «susdura bilər» ehtimaldır, statistika deyil",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}

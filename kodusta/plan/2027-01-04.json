@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-04",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "T: məsləhət",
+ "mix": "faydalı",
+ "topic": "«Neçəyədir?» yazana nə cavab verməli",
+ "hooks": [
+  "«Neçəyədir?» yazdı. Siz nə yazırsınız?",
+  "Yalnız qiyməti yazırsınız? Söhbət orada bitir",
+  "«35 AZN» yazdınız, müştəri susdu"
+ ],
+ "chosen_hook": "«35 AZN» yazdınız, müştəri susdu",
+ "why_this_hook": "Mağaza sahibinin hər gün gördüyü an: qiymət yazılır, cavab gəlmir. Sual açıq qalır: niyə susdu?",
+ "opening_test": "A: çat ekranı",
+ "length_seconds": 16.6,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Tam ekran çat. «Neçəyədir?» gəlir, «35 AZN» gedir, «Oxundu» görünür. Yarım saniyədən bir yeni detal",
+   "on_screen_text": "«35 AZN» yazdınız.\nMüştəri susdu"
+  },
+  {
+   "from": 2.8,
+   "to": 6.2,
+   "visual": "Eyni çat, cavab silinir. Birinci sətir yazılır: «35 AZN, çatdırılma ayrıca»",
+   "on_screen_text": "1. Qiymət və\nçatdırılma"
+  },
+  {
+   "from": 6.2,
+   "to": 9.6,
+   "visual": "İkinci sətir: «Qırmızı və qara var»",
+   "on_screen_text": "2. Hazırda\nnə var"
+  },
+  {
+   "from": 9.6,
+   "to": 13.0,
+   "visual": "Üçüncü sətir: «Hansını saxlayım?» Müştəri yazır: «Qara»",
+   "on_screen_text": "3. Bir asan sual"
+  },
+  {
+   "from": 13.0,
+   "to": 16.6,
+   "visual": "Son kart: hazır cavab bütöv görünür, altında WhatsApp nömrəsi",
+   "on_screen_text": "Bu cavabı\nyadda saxlayın"
+  }
+ ],
+ "caption_instagram": "«35 AZN» yazdınız və müştəri susdu? Qiymətin yanına iki şey də əlavə edin: hazırda nə var və bir asan sual.\n\nHazır cavab:\n«35 AZN, çatdırılma ayrıca. Qırmızı və qara var. Hansını saxlayım?»\n\n🔖 Yadda saxlayın, növbəti mesajda lazım olacaq.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #onlaynsatış #instagramsatış #kiçikbiznes #bakı",
+ "caption_facebook": "«35 AZN» yazdınız və müştəri susdu? Qiymətin yanına iki şey də əlavə edin: hazırda nə var və bir asan sual.\n\nHazır cavab:\n«35 AZN, çatdırılma ayrıca. Qırmızı və qara var. Hansını saxlayım?»\n\n🔖 Yadda saxlayın, növbəti mesajda lazım olacaq.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #onlaynsatış #instagramsatış",
+ "keywords": [
+  "müştəriyə cavab",
+  "Instagram-da satış",
+  "neçəyədir",
+  "onlayn satış"
+ ],
+ "call_to_action": "Yadda saxla",
+ "score": {
+  "audience_fit": 23,
+  "first_seconds": 18,
+  "usefulness": 18,
+  "shareability": 12,
+  "originality": 7,
+  "business_goal": 6,
+  "total": 84,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "rxms30 (TikTok): «Te escriben ¿precio?», 875 min baxış, öz medianından 64 dəfə çox. Mövzu eyni ağrıdır, cavab mətni və səhnələr bizimdir",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}

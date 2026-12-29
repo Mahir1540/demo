@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-07",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "G: nümunə sayt",
+ "mix": "güvən",
+ "topic": "Ətir mağazasının nümunə saytı",
+ "hooks": [
+  "Müştəri 5 ətir seçdi. Heç nə yazışmadan",
+  "Ətir mağazasının saytı belə görünə bilər",
+  "«Qiymətləri at» mesajı olmayan ətir mağazası"
+ ],
+ "chosen_hook": "Ətir mağazasının saytı belə görünə bilər",
+ "why_this_hook": "Nə göstərdiyimizi düz deyir, vəd vermir; göz dərhal məhsulu görür",
+ "opening_test": "Test xaricində: məhsul ekranı",
+ "length_seconds": 17.0,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Telefonda ətir kataloqu, flakonlar bir-bir yerinə düşür, hər birinin altında qiymət",
+   "on_screen_text": "Ətir mağazasının saytı\nbelə görünə bilər"
+  },
+  {
+   "from": 2.8,
+   "to": 6.2,
+   "visual": "Kataloq sürüşür, barmaq bir ətirin üstündə dayanır",
+   "on_screen_text": "Bütün məhsullar\nqiyməti ilə"
+  },
+  {
+   "from": 6.2,
+   "to": 9.8,
+   "visual": "İki ətir səbətə düşür, səbətdəki say dəyişir",
+   "on_screen_text": "Müştəri səbətə\nözü yığır"
+  },
+  {
+   "from": 9.8,
+   "to": 13.2,
+   "visual": "WhatsApp-da hazır sifariş mesajı açılır: iki ad, iki qiymət",
+   "on_screen_text": "Sifariş WhatsApp-a\nhazır gəlir"
+  },
+  {
+   "from": 13.2,
+   "to": 17.0,
+   "visual": "Son kart, nömrə və «Nümunə istəyin»",
+   "on_screen_text": "Öz mağazanızı da\nbelə görmək istəyirsiniz?"
+  }
+ ],
+ "caption_instagram": "Ətir mağazası üçün nümunə sayt 🌸 Müştəri məhsulları qiyməti ilə görür, səbətə yığır, sifariş sizin WhatsApp-a hazır mesaj kimi gəlir.\nBu, nümunədir: ad, rəng və məhsullar sizə uyğun qurulur.\n\n👀 Mağazanızın saytının necə görünəcəyi maraqlıdırsa, «Nümunə» yazın.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #ətir #ətirmağazası #onlaynmağaza #saytyaratmaq #bakı",
+ "caption_facebook": "Ətir mağazası üçün nümunə sayt 🌸 Müştəri məhsulları qiyməti ilə görür, səbətə yığır, sifariş sizin WhatsApp-a hazır mesaj kimi gəlir.\nBu, nümunədir: ad, rəng və məhsullar sizə uyğun qurulur.\n\n👀 Mağazanızın saytının necə görünəcəyi maraqlıdırsa, «Nümunə» yazın.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #ətir #ətirmağazası",
+ "keywords": [
+  "ətir mağazası",
+  "onlayn mağaza saytı",
+  "WhatsApp sifariş",
+  "sayt hazırlanması Bakı"
+ ],
+ "call_to_action": "«Nümunə» yaz",
+ "score": {
+  "audience_fit": 22,
+  "first_seconds": 16,
+  "usefulness": 15,
+  "shareability": 10,
+  "originality": 7,
+  "business_goal": 10,
+  "total": 80,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "yasirali.ai: WhatsApp-a sifariş göndərən menyu nümayişi, 68,8 min baxış, medianından 6 dəfə çox. 30 dekabr gül mağazası nümunəsi ilə müqayisə ediləcək",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}

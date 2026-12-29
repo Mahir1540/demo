@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-10",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "S: təklif",
+ "mix": "təklif",
+ "topic": "Start, yoxsa Biznes: sizə hansı lazımdır",
+ "hooks": [
+  "Bir sualla paketinizi tapın",
+  "Mağazanıza hansı sayt lazımdır?",
+  "Artıq pul verməmək üçün 1 sual"
+ ],
+ "chosen_hook": "Mağazanıza hansı sayt lazımdır?",
+ "why_this_hook": "Seçim sualı alıcının öz vəziyyətinə aiddir və cavab videodadır",
+ "opening_test": "Test xaricində: seçim ekranı",
+ "length_seconds": 17.4,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Mağaza sahibi iki qapının qarşısında: «Xidmət göstərirəm» və «Məhsul satıram»",
+   "on_screen_text": "Mağazanıza hansı\nsayt lazımdır?"
+  },
+  {
+   "from": 2.8,
+   "to": 6.4,
+   "visual": "Birinci qapı açılır: xidmətlər, əlaqə, xəritə, WhatsApp düyməsi",
+   "on_screen_text": "Xidmət göstərirsiniz?\nStart"
+  },
+  {
+   "from": 6.4,
+   "to": 10.2,
+   "visual": "İkinci qapı açılır: məhsul kataloqu, WhatsApp sifariş səbəti, qalereya",
+   "on_screen_text": "Məhsul satırsınız?\nBiznes"
+  },
+  {
+   "from": 10.2,
+   "to": 13.6,
+   "visual": "Kartlar yığılır: 1 il domen və hostinq, telefona uyğun dizayn, 2 pulsuz düzəliş",
+   "on_screen_text": "Qiymətlər\n150 AZN-dən"
+  },
+  {
+   "from": 13.6,
+   "to": 17.4,
+   "visual": "Son kart: «SAYT» yazın və nömrə",
+   "on_screen_text": "Mesaja\n«SAYT» yazın"
+  }
+ ],
+ "caption_instagram": "Mağazanıza hansı sayt lazımdır?\n\n🟢 Xidmət göstərirsinizsə, Start: xidmətlər, əlaqə, xəritə, WhatsApp düyməsi\n🟡 Məhsul satırsınızsa, Biznes: məhsul kataloqu, WhatsApp sifariş səbəti, qalereya\n🔴 Bir neçə dil lazımdırsa, Premium: çoxdilli sayt və idarəetmə paneli\n\nQiymətlər 150 AZN-dən başlayır. 1 il domen və hostinq, telefona uyğun dizayn və 2 pulsuz düzəliş daxildir.\n📩 Nə satdığınızı və «SAYT» sözünü yazın, uyğun paketi deyək.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #saytyaratmaq #saytqiyməti #onlaynmağaza #bakı",
+ "caption_facebook": "Mağazanıza hansı sayt lazımdır?\n\n🟢 Xidmət göstərirsinizsə, Start: xidmətlər, əlaqə, xəritə, WhatsApp düyməsi\n🟡 Məhsul satırsınızsa, Biznes: məhsul kataloqu, WhatsApp sifariş səbəti, qalereya\n🔴 Bir neçə dil lazımdırsa, Premium: çoxdilli sayt və idarəetmə paneli\n\nQiymətlər 150 AZN-dən başlayır. 1 il domen və hostinq, telefona uyğun dizayn və 2 pulsuz düzəliş daxildir.\n📩 Nə satdığınızı və «SAYT» sözünü yazın, uyğun paketi deyək.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #saytyaratmaq #saytqiyməti",
+ "keywords": [
+  "sayt qiyməti",
+  "saytların hazırlanması",
+  "onlayn mağaza saytı",
+  "150 AZN sayt"
+ ],
+ "call_to_action": "Mesaja «SAYT» yaz",
+ "score": {
+  "audience_fit": 22,
+  "first_seconds": 16,
+  "usefulness": 17,
+  "shareability": 9,
+  "originality": 7,
+  "business_goal": 10,
+  "total": 81,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "Paketlərin tərkibi KodUsta-nın 18 dekabr postundan, 150 AZN və domen/hostinq yeni postlardan. Biznes və Premium üçün ayrıca qiymət göstərilmir, çünki köhnə postdakı rəqəmlər köhnəlib",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}

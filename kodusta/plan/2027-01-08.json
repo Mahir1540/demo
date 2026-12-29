@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-08",
+ "brand": "KodUsta",
+ "status": "plan",
+ "type": "T: hekayə",
+ "mix": "tanınma",
+ "topic": "Oyuncaq mağazası: sifariş mesajların arasında itdi",
+ "hooks": [
+  "Ad günü bu gün idi. Sifariş dünənki mesajda qalmışdı",
+  "«Hədiyyə harada qaldı?»",
+  "Sifarişi yazmışdı. Siz görmədiniz"
+ ],
+ "chosen_hook": "«Hədiyyə harada qaldı?»",
+ "why_this_hook": "Üç sözlük mesaj gərginlik yaradır, sonra nə baş verdiyi maraqlıdır",
+ "opening_test": "A: çat ekranı",
+ "length_seconds": 17.0,
+ "scenes": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "visual": "Tam ekran çat, qırmızı bildiriş: «Hədiyyə harada qaldı?» Ardınca: «Ad günü başladı»",
+   "on_screen_text": "«Hədiyyə harada\nqaldı?»"
+  },
+  {
+   "from": 2.8,
+   "to": 6.2,
+   "visual": "Satıcı Kamran söhbətləri yuxarı sürüşdürür, onlarla «Neçəyədir?» keçir",
+   "on_screen_text": "Kamran mesajları\naxtarır"
+  },
+  {
+   "from": 6.2,
+   "to": 9.6,
+   "visual": "Dünənki mesaj tapılır: «Qırmızı maşını götürürəm, sabah 15:00». Üstü başqa mesajlarla örtülüb",
+   "on_screen_text": "Sifariş dünəndən\nburada imiş"
+  },
+  {
+   "from": 9.6,
+   "to": 13.2,
+   "visual": "Nümunə: WhatsApp-da ayrıca hazır sifariş mesajı, məhsul və qiyməti ilə",
+   "on_screen_text": "Sifariş ayrıca və\nbütöv gəlsəydi…"
+  },
+  {
+   "from": 13.2,
+   "to": 17.0,
+   "visual": "Uşaq maşını qucaqlayır; son kart",
+   "on_screen_text": "Sizdə də\nbelə olub?"
+  }
+ ],
+ "caption_instagram": "«Hədiyyə harada qaldı?» 🎁 Müştəri sifarişi dünən yazmışdı, mesaj onlarla «Neçəyədir?» sualının altında qalmışdı.\nSaytdan gələn sifariş isə WhatsApp-a ayrıca, hazır mesaj kimi düşür.\n\n💬 Sizdə də mesajların arasında itən sifariş olub? Şərhə yazın.\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #oyuncaqmağazası #sifariş #onlaynsatış #bakı",
+ "caption_facebook": "«Hədiyyə harada qaldı?» 🎁 Müştəri sifarişi dünən yazmışdı, mesaj onlarla «Neçəyədir?» sualının altında qalmışdı.\nSaytdan gələn sifariş isə WhatsApp-a ayrıca, hazır mesaj kimi düşür.\n\n💬 Sizdə də mesajların arasında itən sifariş olub? Şərhə yazın.\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #oyuncaqmağazası #sifariş",
+ "keywords": [
+  "itən sifariş",
+  "oyuncaq mağazası",
+  "WhatsApp sifariş",
+  "onlayn satış"
+ ],
+ "call_to_action": "Şərhə öz təcrübəni yaz",
+ "score": {
+  "audience_fit": 23,
+  "first_seconds": 18,
+  "usefulness": 13,
+  "shareability": 13,
+  "originality": 8,
+  "business_goal": 8,
+  "total": 83,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "evidence": "tagodies: müştəri ilə gecikən cavab səhnəsi, 752,7 min baxış, medianından 119,6 dəfə çox. reenolabs: cavab gecikəndə itən müştəri, 225,8 dəfə",
+ "rules": "Hekayə və ekranlar uydurma nümunədir: hər səhnədə ku.tag ilə «Nümunə» yazın. Müştəri, rəy, rəqəm və təhvil müddəti uydurmayın."
+}
