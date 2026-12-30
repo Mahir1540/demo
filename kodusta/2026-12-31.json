@@ -1,0 +1,24 @@
+{
+ "kind": "T: hekayə",
+ "business": "çərəz mağazası (Vaqif), müştəri Elvin",
+ "topic": "Müştəri ünvanı tapmadı, başqa yerdən aldı",
+ "hooks": [
+  "«20 dəqiqədir sizi axtarıram!»",
+  "50 metr qalmışdı. Tapmadı",
+  "«Yeriniz haradadır?» 5-ci dəfə"
+ ],
+ "chosen_hook": "«20 dəqiqədir sizi axtarıram!»",
+ "score": {
+  "audience_fit": 22,
+  "first_seconds": 17,
+  "usefulness": 14,
+  "shareability": 13,
+  "originality": 8,
+  "business_goal": 8,
+  "total": 82,
+  "note": "Redaksiya qiymətidir, proqnoz deyil"
+ },
+ "caption": "«20 dəqiqədir sizi axtarıram!» 📍 Müştəri mağazanın 50 metrliyində idi, tapmadı və başqa yerdən aldı. Saytda xəritə olsa, bir toxunuşla yolu özü tapar.\n↗️ Belə bir mağaza sahibi tanıyırsınız? Ona göndərin!\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #sayt #bakı #çərəz #xəritə #kiçikbiznes",
+ "caption_facebook": "«20 dəqiqədir sizi axtarıram!» 📍 Müştəri mağazanın 50 metrliyində idi, tapmadı və başqa yerdən aldı. Saytda xəritə olsa, bir toxunuşla yolu özü tapar.\n↗️ Belə bir mağaza sahibi tanıyırsınız? Ona göndərin!\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #sayt #bakı #çərəz #xəritə #kiçikbiznes",
+ "thumb_offset": 1500
+}
