@@ -1,0 +1,24 @@
+{
+ "kind": "G: proses",
+ "business": "saxsı dükanı (kürən saqqallı dulusçu)",
+ "topic": "Sayt üçün sizdən nə lazımdır",
+ "hooks": [
+  "Sayt üçün sizdən bu 3 şey lazımdır",
+  "Sayt sifariş etmək çətindir? Baxın",
+  "Saytı olmayanların çoxu bunu bilmir"
+ ],
+ "chosen_hook": "Sayt üçün sizdən bu 3 şey lazımdır",
+ "score": {
+  "audience_fit": 22,
+  "first_seconds": 15,
+  "usefulness": 18,
+  "shareability": 9,
+  "originality": 7,
+  "business_goal": 10,
+  "total": 81,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "caption": "Sayt sifariş etmək istəyirsiniz, amma nədən başlayacağınızı bilmirsiniz? 🏺 Üç şey lazımdır: məhsulların şəkilləri, adları ilə qiymətləri və sifarişin gələcəyi WhatsApp nömrəsi.\nHər paketdə 2 düzəliş pulsuzdur.\n👀 Əvvəlcə nümunə görmək istəyirsiniz? «Nümunə» yazın!\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #sayt #bakı #saytyaratmaq #onlaynmağaza #kiçikbiznes",
+ "caption_facebook": "Sayt sifariş etmək istəyirsiniz, amma nədən başlayacağınızı bilmirsiniz? 🏺 Üç şey lazımdır: məhsulların şəkilləri, adları ilə qiymətləri və sifarişin gələcəyi WhatsApp nömrəsi.\nHər paketdə 2 düzəliş pulsuzdur.\n👀 Əvvəlcə nümunə görmək istəyirsiniz? «Nümunə» yazın!\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #sayt #bakı #saytyaratmaq #onlaynmağaza #kiçikbiznes",
+ "thumb_offset": 1500
+}
