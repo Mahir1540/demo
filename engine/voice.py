@@ -14,7 +14,7 @@ def tr():
     c=s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(supertonic=s.OfflineTtsSupertonicModelConfig(k+'duration_predictor.int8.onnx',k+'text_encoder.int8.onnx',k+'vector_estimator.int8.onnx',k+'vocoder.int8.onnx',k+'tts.json',k+'unicode_indexer.bin',k+'voice.bin'),num_threads=2))
     _t=s.OfflineTts(c); return _t
 def say(text,lang):
-    if lang=='en': a=en().generate(text,sid=16,speed=1.12)
+    if lang=='en': a=en().generate(text,sid=16,speed=float(os.environ.get('EN_SPEED','1.12')))
     else:
         g=s.GenerationConfig(); g.sid=0; g.speed=1.15; g.num_steps=14; g.extra={'lang':'tr'}
         a=tr().generate(text,g)

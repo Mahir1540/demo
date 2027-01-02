@@ -30,7 +30,7 @@ def caption(p,s,t,d,y=1490):
     for i,x in enumerate(cs):
         b=a+w[i]/tot*d
         if t<b or i==len(cs)-1:
-            x=x.rstrip('.,').replace('~',' ');z=76;p.font(z);ww=p.c.text_extents(x).x_advance
+            x=x.rstrip('.,:').replace('~',' ');z=76;p.font(z);ww=p.c.text_extents(x).x_advance
             if ww>880: z*=880/ww;ww=880
             k=.9+.1*pop((t-a)/.18)
             p.at(W/2,y,k,lambda:(p.rr(-ww/2-38,-66,ww+76,132,34,'#05070F',.82),p.tx(x,0,0,z,'#FFFFFF')));return
@@ -41,6 +41,13 @@ def headline(p,txt,t,big):
         p.rr(-490,-h/2,980,h,40,'#070B1A',.88);y=-h/2+22
         for i,x in enumerate(ls): p.tx(x,0,y+hs[i]/2,zs[i],'#FFD60A' if (i==0 if big else i==len(ls)-1) else '#FFFFFF',mw=900);y+=hs[i]
     p.at(W/2,300 if not big else 320,1 if big else pop(t/.35),d)
+def head_at(h,t,d):
+    """'first|.43:second|.7:third' -> headline shown now and its own time"""
+    r,t0=None,0
+    for x in h.split('|'):
+        f,s=(float(x.split(':',1)[0]),x.split(':',1)[1]) if r is not None else (0,x)
+        if r is None or t>=f*d: r,t0=s,f*d
+    return r,t-t0
 def plan(l,cps=17):
     import story
     v=pickle.load(open('v.pkl','rb'));sc=[]
@@ -53,8 +60,8 @@ def plan(l,cps=17):
 def build(l,out,scene,src,music,sheet=None):
     import story;EX=getattr(story,'EXTRA',{});sc=plan(l);tot=sum(s[3] for s in sc);sf=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H);c=cairo.Context(sf);p=P(c)
     def frame(i,t):
-        id,h,n,d,a=sc[i];c.identity_matrix();c.save();scene(p,id,t,d,l);c.restore();c.identity_matrix()
-        headline(p,h,t,i==0);vd=len(a)/48000 if a is not None else d-.3-EX.get(id,0)
+        id,h,n,d,a=sc[i];h,ht=head_at(h,t,d);c.identity_matrix();c.save();scene(p,id,t,d,l);c.restore();c.identity_matrix()
+        headline(p,h,ht,i==0);vd=len(a)/48000 if a is not None else d-.3-EX.get(id,0)
         caption(p,n,t-.12,vd);p.rr(150,1590,780,44,20,'#05070F',.35);p.tx(src[l],540,1612,24,'#FFFFFF',False,a=.85,mw=750)
     if sheet:
         qs=(.04,.22,.42,.6,.78,.96);k=.22;w,h=int(W*k),int(H*k)
