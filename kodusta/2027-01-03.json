@@ -1,0 +1,24 @@
+{
+ "kind": "T: hekayə",
+ "business": "ev tortları (şirniyyatçı Lalə, iki hörük)",
+ "topic": "Tortun qiymətini 10 dəfə soruşdular",
+ "hooks": [
+  "Eyni tort. 10-cu dəfə: «Neçəyədir?»",
+  "Əli xəmirdə, telefon isə susmur",
+  "Tort yandı, çünki cavab yazırdı"
+ ],
+ "chosen_hook": "Eyni tort. 10-cu dəfə: «Neçəyədir?»",
+ "score": {
+  "audience_fit": 23,
+  "first_seconds": 18,
+  "usefulness": 13,
+  "shareability": 14,
+  "originality": 8,
+  "business_goal": 7,
+  "total": 83,
+  "note": "Redaksiya qiymətidir, nəticə proqnozu deyil"
+ },
+ "caption": "Eyni tort, 10-cu dəfə «Neçəyədir?» 🎂 Əli xəmirdə olan adam telefona necə cavab versin? Qiymət şəklin altında yazılsa, müştəri soruşmadan seçər.\n↗️ Evdə tort bişirib satan dostunuza göndərin!\n📲 WhatsApp: 055 850 75 55\n\n#kodusta #sayt #bakı #tort #evtortu #şirniyyat",
+ "caption_facebook": "Eyni tort, 10-cu dəfə «Neçəyədir?» 🎂 Əli xəmirdə olan adam telefona necə cavab versin? Qiymət şəklin altında yazılsa, müştəri soruşmadan seçər.\n↗️ Evdə tort bişirib satan dostunuza göndərin!\n📲 WhatsApp: https://wa.me/994558507555\n\n#kodusta #sayt #bakı #tort #evtortu #şirniyyat",
+ "thumb_offset": 1700
+}
